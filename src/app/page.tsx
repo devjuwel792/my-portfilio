@@ -17,13 +17,12 @@ export default function Home() {
         <AnimatedBackground />
         <FloatingShapes />
         <CursorTracker />
-
-        <Navbar />
         <GridPattern
           height={30}
           y={-1}
           className="mask-[linear-gradient(to_bottom_right,white,transparent,transparent)]"
         />
+        <Navbar />
       </div>
     </div>
   );
