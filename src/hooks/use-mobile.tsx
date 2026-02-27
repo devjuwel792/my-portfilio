@@ -9,11 +9,10 @@ export default function useMobileDetection() {
   const [isClient, setIsClient] = useState(false);
 
   useEffect(() => {
-
     const checkMobile = () => {
-      if (typeof window !== 'undefined') {
+      if (typeof window !== "undefined") {
         setIsMobile(window.innerWidth <= MOBILE_BREAKPOINT);
-         setIsClient(true);
+        setIsClient(true);
       }
     };
 
