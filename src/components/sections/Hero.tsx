@@ -85,7 +85,7 @@ export function Hero({ data }: { data: HeaderData }) {
         </div>{" "}
         <div className="flex items-center gap-2 text-sm mt-4">
           <MovingElement
-            className="inline-flex justify-center items-center bg-white/20 hover:bg-primary/90 disabled:opacity-50 shadow-sm hover:shadow-md px-4 py-2 rounded-md focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring h-9 font-medium text-primary-foreground text-sm whitespace-nowrap transition-all duration-300 disabled:pointer-events-none"
+            className="inline-flex justify-center items-center bg-primary/10 hover:bg-button-primary-hover hover:text-white disabled:opacity-50 shadow-sm hover:shadow-md px-4 py-2 rounded-md focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring h-9 font-medium text-secondary-foreground text-sm whitespace-nowrap transition-all duration-300 disabled:pointer-events-none"
             change={() => handleChange(data.RESUME)}
             toChange={false}
             ariaLabel="Resume"
@@ -93,7 +93,7 @@ export function Hero({ data }: { data: HeaderData }) {
             Resume
           </MovingElement>
           <MovingElement
-            className="inline-flex justify-center items-center bg-secondary hover:bg-secondary/80 disabled:opacity-50 shadow-sm hover:shadow-md border border-input px-4 py-2 rounded-md focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring h-9 font-medium text-secondary-foreground text-sm whitespace-nowrap transition-all duration-300 disabled:pointer-events-none bg-white/20"
+            className="inline-flex justify-center items-center bg-primary/10  hover:bg-button-primary-hover hover:text-white disabled:opacity-50 shadow-sm hover:shadow-md  border-input px-4 py-2 rounded-md focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring h-9 font-medium text-secondary-foreground text-sm whitespace-nowrap transition-all duration-300 disabled:pointer-events-none"
             change={() => setShowCalendly(true)}
             toChange={false}
             ariaLabel="Book Meeting"
@@ -104,7 +104,7 @@ export function Hero({ data }: { data: HeaderData }) {
             <MovingElement
               change={() => handleChange(data.EMAIL, true)}
               ariaLabel="Email"
-              className="text-muted-foreground hover:text-primary transition-all duration-300 hover:scale-110  bg-white/5"
+              className="text-muted-foreground hover:text-primary transition-all duration-300 hover:scale-110  bg-primary/5 hover:bg-primary/10 "
             >
               <Mail />
             </MovingElement>
@@ -112,14 +112,14 @@ export function Hero({ data }: { data: HeaderData }) {
             <MovingElement
               change={() => handleChange(data.GITHUB)}
               ariaLabel="Github"
-              className="text-muted-foreground hover:text-primary transition-all duration-300 hover:scale-110 bg-white/5"
+              className="text-muted-foreground hover:text-primary transition-all duration-300 hover:scale-110 bg-primary/5 hover:bg-primary/10 "
             >
               <Github />
             </MovingElement>
             <MovingElement
               change={() => handleChange(data.LINKEDIN)}
               ariaLabel="Linkedin"
-              className="text-muted-foreground hover:text-primary transition-all duration-300 hover:scale-110  bg-white/5"
+              className="text-muted-foreground hover:text-primary transition-all duration-300 hover:scale-110  bg-primary/5 hover:bg-primary/10 "
             >
               <Linkedin />
             </MovingElement>
