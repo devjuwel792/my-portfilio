@@ -11,7 +11,6 @@ import { AnimatedText, MovingElement } from "../navbar";
 export function Navbar() {
   const router = useRouter();
   const { setTheme, resolvedTheme } = useTheme();
-  console.log("🚀 ~ Navbar ~ resolvedTheme:", resolvedTheme)
   const [isMounted, setIsMounted] = useState(true);
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const isMobile = useMobileDetection();
@@ -65,7 +64,6 @@ export function Navbar() {
   }, []);
 
   const toggleTheme = () => {
-  
     if (!isMounted) return;
     try {
       const nextTheme = resolvedTheme === "dark" ? "light" : "dark";

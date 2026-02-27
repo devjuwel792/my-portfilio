@@ -1,3 +1,5 @@
+"use client";
+
 import { useEffect, useState } from "react";
 
 const MOBILE_BREAKPOINT = 640;
@@ -7,11 +9,11 @@ export default function useMobileDetection() {
   const [isClient, setIsClient] = useState(false);
 
   useEffect(() => {
-    setIsClient(true);
-    
+
     const checkMobile = () => {
       if (typeof window !== 'undefined') {
         setIsMobile(window.innerWidth <= MOBILE_BREAKPOINT);
+         setIsClient(true);
       }
     };
 
