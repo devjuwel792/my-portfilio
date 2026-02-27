@@ -6,6 +6,7 @@ import { CursorTracker } from "@/components/CursorTracker";
 import GridPattern from "@/components/GridPattern";
 import { ParticleBackground } from "@/components/ParticleBackground";
 import { AboutMe } from "@/components/sections/AboutMe";
+import { Experience } from "@/components/sections/Experience";
 import { Hero } from "@/components/sections/Hero";
 import { Navbar } from "@/components/sections/navbar";
 import useMobileDetection from "@/hooks/use-mobile";
@@ -47,6 +48,53 @@ export default function Home() {
                 "I am a passionate full-stack developer with expertise in building scalable web applications. With a strong foundation in both frontend and backend technologies, I enjoy creating seamless user experiences and efficient server-side solutions.",
               EXPERTISE:
                 "My skill set includes React, Node.js, Express, MongoDB, and more. I am always eager to learn new technologies and take on challenging projects that allow me to grow as a developer.",
+            }}
+          />
+          <Experience
+            data={{
+              "Company A": {
+                WEBSITE: "https://companya.com",
+                ROLES: [
+                  {
+                    POSITION: "Software Engineer",
+                    LOCATION: "Dhaka, Bangladesh",
+                    DURATION: "Jan 2020 - Present",
+                    DESCRIPTION: [
+                      "Developed and maintained web applications using React and Node.js.",
+                      "Collaborated with cross-functional teams to design and implement new features.",
+                      "Optimized application performance, resulting in a 30% reduction in load times.",
+                    ],
+                    TECH_STACK: ["React", "Node.js", "Express", "MongoDB"],
+                  },
+                  {
+                    POSITION: "Junior Developer",
+                    LOCATION: "Dhaka, Bangladesh",
+                    DURATION: "Jun 2018 - Dec 2019",
+                    DESCRIPTION: [
+                      "Assisted in the development of internal tools and applications.",
+                      "Participated in code reviews and contributed to improving code quality.",
+                      "Gained experience in full-stack development and agile methodologies.",
+                    ],
+                    TECH_STACK: ["JavaScript", "HTML", "CSS", "Git"],
+                  },
+                ],
+              },
+              "Company B": {
+                WEBSITE: "https://companyb.com",
+                ROLES: [
+                  {
+                    POSITION: "Intern",
+                    LOCATION: "Dhaka, Bangladesh",
+                    DURATION: "Jan 2018 - May 2018",
+                    DESCRIPTION: [
+                      "Worked on a project to automate data processing tasks.",
+                      "Learned about software development lifecycle and best practices.",
+                      "Contributed to the development of a web application using Python and Flask.",
+                    ],
+                    TECH_STACK: ["Python", "Flask", "SQL"],
+                  },
+                ],
+              },
             }}
           />
         </main>
