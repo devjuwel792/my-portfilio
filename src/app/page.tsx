@@ -9,7 +9,9 @@ import { AboutMe } from "@/components/sections/AboutMe";
 import { Experience } from "@/components/sections/Experience";
 import { Hero } from "@/components/sections/Hero";
 import { Navbar } from "@/components/sections/navbar";
+import { Projects } from "@/components/sections/Project";
 import useMobileDetection from "@/hooks/use-mobile";
+
 
 export default function Home() {
   const isMobileScreen = useMobileDetection();
@@ -96,6 +98,82 @@ export default function Home() {
                 ],
               },
             }}
+          />
+          <Projects
+            data={[
+              {
+                ID: "01",
+                TITLE: "E-Commerce Platform",
+                DESCRIPTION:
+                  "A full-stack e-commerce solution with payment integration",
+                LONG_DESCRIPTION:
+                  "A complete e-commerce platform built with React and Node.js, featuring real-time inventory management, secure payment processing, and user authentication.",
+                FEATURES: [
+                  "Product catalog with advanced filtering",
+                  "Shopping cart with checkout",
+                  "Secure payment integration",
+                  "User dashboard and order history",
+                  "Admin panel for inventory management",
+                ],
+                TECHNOLOGIES: [
+                  "React",
+                  "Node.js",
+                  "MongoDB",
+                  "Stripe",
+                  "Tailwind CSS",
+                ],
+                CATEGORY: "Web Application",
+                IMAGE: "/globe.svg",
+                GITHUB: "https://github.com/devjuwel792/ecommerce-platform",
+                DEMO: "https://ecommerce-demo.example.com",
+                FEATURED: true,
+              },
+              {
+                ID: "02",
+                TITLE: "Task Management App",
+                DESCRIPTION: "Collaborative task management tool for teams",
+                LONG_DESCRIPTION:
+                  "A real-time task management application that allows teams to collaborate on projects with features like task assignment, progress tracking, and notifications.",
+                FEATURES: [
+                  "Real-time collaboration",
+                  "Task assignment and tracking",
+                  "Team notifications",
+                  "Progress analytics",
+                  "File attachments",
+                ],
+                TECHNOLOGIES: ["React", "Firebase", "Tailwind CSS", "Redux"],
+                CATEGORY: "Web Application",
+                IMAGE: "/globe.svg",
+                GITHUB: "https://github.com/devjuwel792/task-management",
+                DEMO: "https://task-app-demo.example.com",
+                FEATURED: true,
+              },
+              {
+                ID: "03",
+                TITLE: "Weather Dashboard",
+                DESCRIPTION:
+                  "Real-time weather application with location services",
+                LONG_DESCRIPTION:
+                  "A weather dashboard application that provides real-time weather updates, forecasts, and location-based services using modern APIs.",
+                FEATURES: [
+                  "Real-time weather updates",
+                  "7-day forecast",
+                  "Location-based services",
+                  "Multiple weather metrics",
+                  "Responsive design",
+                ],
+                TECHNOLOGIES: [
+                  "React",
+                  "OpenWeather API",
+                  "Axios",
+                  "Tailwind CSS",
+                ],
+                CATEGORY: "Web Application",
+                IMAGE: "/globe.svg",
+                GITHUB: "https://github.com/devjuwel792/weather-app",
+                FEATURED: false,
+              },
+            ]}
           />
         </main>
       </div>

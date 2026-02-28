@@ -39,6 +39,7 @@ export function AnimatedBackground() {
     window.addEventListener("resize", updateCanvasSize);
 
     // Particle class
+    // eslint-disable-next-line react-hooks/unsupported-syntax
     class Particle {
       x: number;
       y: number;
