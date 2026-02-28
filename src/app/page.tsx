@@ -7,6 +7,7 @@ import GridPattern from "@/components/GridPattern";
 import { ParticleBackground } from "@/components/ParticleBackground";
 import { AboutMe } from "@/components/sections/AboutMe";
 import { Blogs } from "@/components/sections/Blog";
+import { Contact } from "@/components/sections/Contact";
 import { Education } from "@/components/sections/Education";
 import { Experience } from "@/components/sections/Experience";
 import { Hero } from "@/components/sections/Hero";
@@ -276,6 +277,17 @@ export default function Home() {
               ],
               Databases: ["MongoDB", "PostgreSQL", "MySQL"],
               "Tools & Platforms": ["Git", "Docker", "AWS", "VS Code"],
+            }}
+          />
+          <Contact
+            data={{
+              me: {
+                CONTACT: "Md. Juwel Rana",
+                EMAIL: "developerjuwel792@gmail.com",
+                LINKEDIN: "https://linkedin.com/in/dev-juwel",
+                GITHUB: "https://github.com/devjuwel792",
+                RESUME: "https://example.com/resume.pdf",
+              },
             }}
           />
         </main>
