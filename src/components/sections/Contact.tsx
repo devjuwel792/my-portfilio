@@ -1,6 +1,6 @@
 "use client";
 
-import { FileText, Github, Linkedin, Mail, User ,What } from "lucide-react";
+import { FileText, Github, Linkedin, Mail, User  } from "lucide-react";
 import { FaWhatsapp } from "react-icons/fa";
 interface IContactData {
   CONTACT: string;
