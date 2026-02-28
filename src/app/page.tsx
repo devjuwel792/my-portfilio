@@ -12,6 +12,7 @@ import { Experience } from "@/components/sections/Experience";
 import { Hero } from "@/components/sections/Hero";
 import { Navbar } from "@/components/sections/navbar";
 import { Projects } from "@/components/sections/Project";
+import { Skills } from "@/components/sections/Skills";
 import useMobileDetection from "@/hooks/use-mobile";
 
 export default function Home() {
@@ -256,6 +257,25 @@ export default function Home() {
                   "Lead developer on a team that won first place at XYZ Hackathon for building an AI-based scheduling app.",
                 FEATURED: true,
               },
+            }}
+          />
+          <Skills
+            data={{
+              "Programming Languages": [
+                "JavaScript",
+                "TypeScript",
+                "Python",
+                "Java",
+              ],
+              "Frameworks & Libraries": [
+                "React",
+                "Next.js",
+                "Node.js",
+                "Express",
+                "Tailwind CSS",
+              ],
+              Databases: ["MongoDB", "PostgreSQL", "MySQL"],
+              "Tools & Platforms": ["Git", "Docker", "AWS", "VS Code"],
             }}
           />
         </main>
