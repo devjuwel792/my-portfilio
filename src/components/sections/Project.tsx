@@ -175,7 +175,7 @@ function ProjectCard({ project }: { project: IProjectData }) {
             </div>
           </div>
 
-          <div className="flex-shrink-0 w-48 h-48 relative rounded-lg overflow-hidden">
+          <div className="shrink-0 w-48 h-48 relative rounded-lg overflow-hidden">
             <Image
               src={project.IMAGE}
               alt={project.TITLE}

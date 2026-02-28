@@ -6,12 +6,13 @@ import { CursorTracker } from "@/components/CursorTracker";
 import GridPattern from "@/components/GridPattern";
 import { ParticleBackground } from "@/components/ParticleBackground";
 import { AboutMe } from "@/components/sections/AboutMe";
+import { Blogs } from "@/components/sections/Blog";
+import { Education } from "@/components/sections/Education";
 import { Experience } from "@/components/sections/Experience";
 import { Hero } from "@/components/sections/Hero";
 import { Navbar } from "@/components/sections/navbar";
 import { Projects } from "@/components/sections/Project";
 import useMobileDetection from "@/hooks/use-mobile";
-
 
 export default function Home() {
   const isMobileScreen = useMobileDetection();
@@ -174,6 +175,88 @@ export default function Home() {
                 FEATURED: false,
               },
             ]}
+          />
+          <Education
+            data={{
+              "University of Dhaka": {
+                DEGREE: "Bachelor of Science in Computer Science",
+                LOCATION: "Dhaka, Bangladesh",
+                DURATION: "2018 - 2022",
+                GRADE: "3.85/4.0",
+                ACHIEVEMENTS: [
+                  "Dean's List for Academic Excellence",
+                  "Best Project Award in Software Engineering",
+                  "Competed in National Programming Contest",
+                  "Published research paper on Web Technologies",
+                ],
+                EXTRA_CURRICULARS: [
+                  "President of Computer Science Club",
+                  "Volunteer at Tech Education Initiative",
+                ],
+              },
+              "Online Learning Platforms": {
+                DEGREE: "Full Stack Web Development Certification",
+                LOCATION: "Online",
+                DURATION: "2021 - 2022",
+                GRADE: "A+",
+                ACHIEVEMENTS: [
+                  "Completed advanced React and Node.js courses",
+                  "Built 5+ production-ready projects",
+                  "Earned AWS Certified Cloud Practitioner",
+                ],
+                EXTRA_CURRICULARS: [
+                  "Active member of developer community",
+                  "Contributed to open-source projects",
+                ],
+              },
+              "Institute of Technology": {
+                DEGREE: "Data Structures & Algorithms Specialization",
+                LOCATION: "Certificate Program",
+                DURATION: "2020 - 2021",
+                GRADE: "A",
+                ACHIEVEMENTS: [
+                  "Mastered advanced DSA concepts",
+                  "Solved 150+ LeetCode problems",
+                  "Ranked in top 5% of the program",
+                ],
+              },
+            }}
+          />
+          <Blogs
+            data={{
+              "Google Cloud Certified - Professional Cloud Architect": {
+                TYPE: "certification",
+                DATE: "Mar 2023",
+                LINK: "https://www.credly.com/badges/12345678",
+                DESCRIPTION:
+                  "Achieved Google Cloud Professional Cloud Architect certification demonstrating expertise in designing and managing scalable cloud solutions.",
+                FEATURED: true,
+              },
+              "Coursera Machine Learning Specialization": {
+                TYPE: "specialization",
+                DATE: "Jun 2022",
+                DESCRIPTION:
+                  "Completed the Machine Learning specialization by Stanford University covering regression, classification, and neural networks.",
+                COURSES: [
+                  {
+                    NAME: "Supervised Machine Learning: Regression and Classification",
+                    LINK: "https://www.coursera.org/learn/machine-learning",
+                  },
+                  {
+                    NAME: "Neural Networks and Deep Learning",
+                    LINK: "https://www.coursera.org/learn/neural-networks-deep-learning",
+                  },
+                ],
+                FEATURED: false,
+              },
+              "Hackathon Winner - XYZ Hack 2021": {
+                TYPE: "award",
+                DATE: "Nov 2021",
+                DESCRIPTION:
+                  "Lead developer on a team that won first place at XYZ Hackathon for building an AI-based scheduling app.",
+                FEATURED: true,
+              },
+            }}
           />
         </main>
       </div>
