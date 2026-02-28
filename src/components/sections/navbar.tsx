@@ -13,7 +13,18 @@ export function Navbar() {
   const { setTheme, resolvedTheme } = useTheme();
   const [isMounted, setIsMounted] = useState(true);
   const [isMenuOpen, setIsMenuOpen] = useState(false);
+  const [isSticky, setIsSticky] = useState(false);
   const isMobile = useMobileDetection();
+
+  // change background when scrolled beyond threshold
+  useEffect(() => {
+    const handleScroll = () => {
+      setIsSticky(window.scrollY > 50);
+    };
+
+    window.addEventListener("scroll", handleScroll);
+    return () => window.removeEventListener("scroll", handleScroll);
+  }, []);
 
   useEffect(() => {
     setIsMounted(true);
@@ -119,7 +130,7 @@ export function Navbar() {
 
   return (
     <>
-      <header className="flex justify-between  items-center sticky top-5 left-0 right-0 z-50 px-6  ">
+      <header className={`flex justify-between  items-center sticky top-5 left-0 right-0 z-50 px-6 ${ isSticky && ""  }`}>
         <MovingElement
           change={() => router.push("/")}
           ariaLabel="Navigate to home"
