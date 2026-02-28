@@ -31,7 +31,7 @@ export default function Home() {
           className="mask-[linear-gradient(to_bottom_right,white,transparent,transparent)]"
         />
         <Navbar />
-        <main className="px-4 pb-8">
+        <main className="px-4 pb-8 overflow-hidden">
           <Hero
             data={{
               NAME: "Md. Juwel Rana",
