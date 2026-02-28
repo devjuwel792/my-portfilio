@@ -1,13 +1,15 @@
 "use client";
 
-import { FileText, Github, Linkedin, Mail, User } from "lucide-react";
-
+import { FileText, Github, Linkedin, Mail, User ,What } from "lucide-react";
+import { FaWhatsapp } from "react-icons/fa";
 interface IContactData {
   CONTACT: string;
   EMAIL: string;
   LINKEDIN: string;
   GITHUB: string;
   RESUME: string;
+  WHATSAPP?: string;
+
 }
 
 export function Contact({ data }: { data: Record<string, IContactData> }) {
@@ -96,6 +98,21 @@ export function Contact({ data }: { data: Record<string, IContactData> }) {
                       Resume
                     </a>
                   )}
+                  {
+                    contact.WHATSAPP && (
+                      <a
+                        href={`https://wa.me/${contact.WHATSAPP}`}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        title={`WhatsApp ${label}`}
+                        className="inline-flex items-center px-3 py-1 rounded bg-background/80 border text-xs font-medium hover:opacity-90"
+                        aria-label={`WhatsApp ${label}`}
+                      >
+                        <FaWhatsapp className="w-4 h-4 mr-1" />
+                        WhatsApp
+                      </a>
+                    )
+                  }
                 </div>
               </div>
             ))}

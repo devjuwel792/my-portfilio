@@ -287,6 +287,7 @@ export default function Home() {
                 LINKEDIN: "https://linkedin.com/in/dev-juwel",
                 GITHUB: "https://github.com/devjuwel792",
                 RESUME: "https://example.com/resume.pdf",
+                WHATSAPP:"+8801314204643"
               },
             }}
           />
