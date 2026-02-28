@@ -19,7 +19,7 @@ interface IProjectData {
   FEATURES: string[];
   TECHNOLOGIES: string[];
   CATEGORY: string;
-  IMAGE: StaticImageData;
+  IMAGE: string | StaticImageData;
   GITHUB?: string;
   DEMO?: string;
   FEATURED: boolean;
@@ -51,9 +51,9 @@ export function Projects({ data }: { data: IProjectData[] }) {
         </div>
 
         <div
-          className={`overflow-hidden transition-all duration-500 ease-in-out ${
-            isCollapsed ? "max-h-0 opacity-0" : "max-h-2500 opacity-100"
-          }`}
+        //   className={`overflow-hidden transition-all duration-500 ease-in-out ${
+        //     isCollapsed ? "max-h-0 opacity-0" : "max-h-2500 opacity-100"
+        //   }`}
         >
           <ul className="flex flex-col gap-12 mt-4 font-normal text-primary/90 text-base">
             {data
