@@ -119,7 +119,7 @@ export function Navbar() {
 
   return (
     <>
-      <header className="flex justify-between items-center fixed top-0 left-0 right-0 z-50 px-6 py-4 ">
+      <header className="flex justify-between  items-center sticky top-5 left-0 right-0 z-50 px-6  ">
         <MovingElement
           change={() => router.push("/")}
           ariaLabel="Navigate to home"
@@ -157,83 +157,87 @@ export function Navbar() {
             </MovingElement>
           </>
         </nav>
-      </header>
 
-      {/* Floating Mobile Controls */}
+        {/* Floating Mobile Controls */}
 
-      <div className="fixed md:hidden top-6 right-4 z-50 flex items-center gap-2">
-        {!isMenuOpen && (
+        <div className=" md:hidden  z-50 flex items-center gap-2">
+          {!isMenuOpen && (
+            <MovingElement
+              className="p-2.5 rounded-full bg-background/80 backdrop-blur-md shadow-lg border border-border flex items-center justify-center"
+              change={toggleTheme}
+              ariaLabel={`Switch to ${
+                resolvedTheme === "dark" ? "light" : "dark"
+              } mode`}
+            >
+              {resolvedTheme === "dark" ? (
+                <Moon size={20} />
+              ) : (
+                <Sun size={20} />
+              )}
+            </MovingElement>
+          )}
+
           <MovingElement
             className="p-2.5 rounded-full bg-background/80 backdrop-blur-md shadow-lg border border-border flex items-center justify-center"
-            change={toggleTheme}
-            ariaLabel={`Switch to ${
-              resolvedTheme === "dark" ? "light" : "dark"
-            } mode`}
+            change={toggleMenu}
+            ariaLabel="Toggle menu"
           >
-            {resolvedTheme === "dark" ? <Moon size={20} /> : <Sun size={20} />}
+            <div className="w-5 h-5 flex flex-col justify-center items-center gap-1">
+              <span
+                className={`block h-0.5 w-full bg-current transition-all duration-300 ease-in-out ${
+                  isMenuOpen ? "rotate-45 translate-y-2.5" : ""
+                }`}
+              />
+              <span
+                className={`block h-0.5 w-full bg-current transition-all duration-300 ease-in-out ${
+                  isMenuOpen ? "opacity-0" : ""
+                }`}
+              />
+              <span
+                className={`block h-0.5 w-full bg-current transition-all duration-300 ease-in-out ${
+                  isMenuOpen ? "-rotate-45 -translate-y-2.5" : ""
+                }`}
+              />
+            </div>
           </MovingElement>
-        )}
-
-        <MovingElement
-          className="p-2.5 rounded-full bg-background/80 backdrop-blur-md shadow-lg border border-border flex items-center justify-center"
-          change={toggleMenu}
-          ariaLabel="Toggle menu"
-        >
-          <div className="w-5 h-5 flex flex-col justify-center items-center gap-1">
-            <span
-              className={`block h-0.5 w-full bg-current transition-all duration-300 ease-in-out ${
-                isMenuOpen ? "rotate-45 translate-y-2.5" : ""
-              }`}
-            />
-            <span
-              className={`block h-0.5 w-full bg-current transition-all duration-300 ease-in-out ${
-                isMenuOpen ? "opacity-0" : ""
-              }`}
-            />
-            <span
-              className={`block h-0.5 w-full bg-current transition-all duration-300 ease-in-out ${
-                isMenuOpen ? "-rotate-45 -translate-y-2.5" : ""
-              }`}
-            />
-          </div>
-        </MovingElement>
-      </div>
-
-      {/* Mobile Menu Drawer */}
-
-      <>
-        {/* Backdrop */}
-        <div
-          className={`fixed inset-0 md:hidden bg-black/50 backdrop-blur-sm z-40 transition-opacity duration-300 ${
-            isMenuOpen ? "opacity-100" : "opacity-0 pointer-events-none"
-          }`}
-          onClick={toggleMenu}
-        />
-
-        {/* Drawer */}
-        <div
-          className={`fixed md:hidden top-0 right-0 h-full w-70 bg-background border-l border-border z-50 transition-transform duration-300 ease-in-out ${
-            isMenuOpen ? "translate-x-0" : "translate-x-full"
-          }`}
-        >
-          <div className="flex flex-col h-full p-6">
-            {/* Navigation Links */}
-            <ul className="flex flex-col gap-1 mb-auto pt-4">
-              {navLinks.map((link, index) => (
-                <li key={index}>
-                  <Link
-                    href={`/#${link}`}
-                    onClick={(e) => handleLinkClick(e, link)}
-                    className="block px-4 py-3 rounded-lg hover:bg-accent transition-colors capitalize text-sm"
-                  >
-                    {link}
-                  </Link>
-                </li>
-              ))}
-            </ul>
-          </div>
         </div>
-      </>
+
+        {/* Mobile Menu Drawer */}
+
+        <>
+          {/* Backdrop */}
+          <div
+            className={`fixed inset-0 md:hidden bg-black/50 backdrop-blur-sm z-40 transition-opacity duration-300 ${
+              isMenuOpen ? "opacity-100" : "opacity-0 pointer-events-none"
+            }`}
+            onClick={toggleMenu}
+          />
+
+          {/* Drawer */}
+          <div
+            className={`fixed md:hidden top-0 right-0 h-full w-70 bg-background border-l border-border z-50 transition-transform duration-300 ease-in-out ${
+              isMenuOpen ? "translate-x-0" : "translate-x-full"
+            }`}
+          >
+            <div className="flex flex-col h-full p-6">
+              {/* Navigation Links */}
+              <ul className="flex flex-col gap-1 mb-auto pt-4">
+                {navLinks.map((link, index) => (
+                  <li key={index}>
+                    <Link
+                      href={`/#${link}`}
+                      onClick={(e) => handleLinkClick(e, link)}
+                      className="block px-4 py-3 rounded-lg hover:bg-accent transition-colors capitalize text-sm"
+                    >
+                      {link}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </div>
+        </>
+      </header>
     </>
   );
 }

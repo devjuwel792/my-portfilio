@@ -19,7 +19,7 @@ import useMobileDetection from "@/hooks/use-mobile";
 export default function Home() {
   const isMobileScreen = useMobileDetection();
   return (
-    <div className="mx-auto px-4 pt-6 sm:pt-12 w-full lg:w-250  text-foreground min-h-screen relative">
+    <div className="mx-auto px-4  sm:pt-12 w-full lg:w-250  text-foreground min-h-screen relative ">
       <div className="relative z-10">
         {!isMobileScreen && <ParticleBackground />}
         <AnimatedBackground />
