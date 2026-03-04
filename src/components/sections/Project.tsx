@@ -2,28 +2,12 @@
 
 import { animated, useSpring } from "@react-spring/web";
 import { ArrowUpRight } from "lucide-react";
-import Image, { StaticImageData } from "next/image";
+import Image from "next/image";
 import Link from "next/link";
 import { useState } from "react";
 import { FadeInSection } from "../Animation/FadeInSection";
+import { IProjectData } from "../lib/projects";
 import { MovingElement } from "../navbar";
-// import { FadeInSection } from "../ui/fade-in-section";
-// import { MovingElement } from "../navbar";
-// import { ProjectsModal } from "../ui/projects-modal";
-
-interface IProjectData {
-  ID: string;
-  TITLE: string;
-  DESCRIPTION: string;
-  LONG_DESCRIPTION: string;
-  FEATURES: string[];
-  TECHNOLOGIES: string[];
-  CATEGORY: string;
-  IMAGE: string | StaticImageData;
-  GITHUB?: string;
-  DEMO?: string;
-  FEATURED: boolean;
-}
 
 export function Projects({ data }: { data: IProjectData[] }) {
   const [isCollapsed, setIsCollapsed] = useState(false);
@@ -110,11 +94,14 @@ function ProjectCard({ project }: { project: IProjectData }) {
       onMouseMove={handleMouseMove}
       onMouseLeave={handleMouseLeave}
     >
-      <div className="relative p-6 rounded-lg border border-primary/10 bg-linear-to-br from-muted/30 to-background backdrop-blur-sm overflow-hidden group">
+      <div
+
+        className="relative p-6 rounded-lg border border-primary/10 bg-linear-to-br from-muted/30 to-background backdrop-blur-sm overflow-hidden group"
+      >
         {/* Animated border gradient */}
         <div className="absolute inset-0 rounded-lg bg-linear-to-r from-blue-500/0 via-purple-500/20 to-blue-500/0 opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
 
-        <div className="relative z-10 flex gap-6 items-start">
+        <div className="relative z-10 flex gap-6 items-center">
           <div className="flex-1">
             <div className="flex justify-between items-start mb-3">
               <div>
@@ -163,7 +150,7 @@ function ProjectCard({ project }: { project: IProjectData }) {
               ))}
             </ul>
 
-            <div className="flex flex-wrap items-center gap-2 mt-4">
+            <div className="flex flex-wrap items-center justify-between gap-2 mt-4">
               {project.TECHNOLOGIES.slice(0, 6).map((tech, idx) => (
                 <span
                   key={idx}
@@ -175,14 +162,25 @@ function ProjectCard({ project }: { project: IProjectData }) {
             </div>
           </div>
 
-          <div className="shrink-0 w-48 h-48 relative rounded-lg overflow-hidden">
+          <Link
+            href={`/projects/${project.ID}`}
+            className="shrink-0 w-80 aspect-video relative rounded-lg border border-primary/10 bg-linear-to-br from-muted/30 to-background backdrop-blur-sm overflow-hidden group cursor-pointer"
+          >
             <Image
               src={project.IMAGE}
               alt={project.TITLE}
               fill
-              className="object-cover"
+              quality={90}
+              priority
+              sizes="(max-width: 768px) 100vw, 320px"
+              className="object-cover group-hover:scale-105 transition-transform duration-500"
             />
-          </div>
+            <div className="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end justify-center pb-4">
+              <span className="text-white text-sm font-medium">
+                View Details
+              </span>
+            </div>
+          </Link>
         </div>
       </div>
     </animated.li>
