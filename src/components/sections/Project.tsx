@@ -6,8 +6,8 @@ import Image from "next/image";
 import Link from "next/link";
 import { useState } from "react";
 import { FadeInSection } from "../Animation/FadeInSection";
-import { IProjectData } from "../lib/projects";
 import { MovingElement } from "../navbar";
+import { IProjectData } from "@/lib/projects";
 
 export function Projects({ data }: { data: IProjectData[] }) {
   const [isCollapsed, setIsCollapsed] = useState(false);
