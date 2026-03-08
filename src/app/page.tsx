@@ -240,10 +240,10 @@ export default function Home() {
               "Express",
               "Prisma",
               "ASP.NET Core",
-              "PostgreSQL",
-              "MongoDB",
+              "Entity Framework Core",
               "RESTful APIs",
             ],
+            "Database Management": ["PostgreSQL", "MongoDB"],
             "Version Control": ["Git", "GitHub", "GitLab"],
           }}
         />
