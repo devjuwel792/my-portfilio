@@ -202,7 +202,7 @@ export default function Home() {
               DEGREE: "Diploma in Engineering (Computer Technology)",
               LOCATION: "Dinajpur, Bangladesh",
               DURATION: "2019 – 2023",
-               GRADE: "3.80 out of 4.00",
+              GRADE: "3.80 out of 4.00",
               ACHIEVEMENTS: [
                 "Completed diploma in Computer Technology",
                 "Focused on programming and software development",
@@ -223,21 +223,28 @@ export default function Home() {
         />
         <Skills
           data={{
-            "Programming Languages": [
-              "JavaScript",
+            "Front-End Development": [
+              "JavaScript (ES6)",
               "TypeScript",
-              "Python",
-              "Java",
-            ],
-            "Frameworks & Libraries": [
-              "React",
+              "React.js",
               "Next.js",
-              "Node.js",
-              "Express",
+              "Bootstrap",
               "Tailwind CSS",
+              "Sass",
+              "React Redux Toolkit",
+              "Context API",
             ],
-            Databases: ["MongoDB", "PostgreSQL", "MySQL"],
-            "Tools & Platforms": ["Git", "Docker", "AWS", "VS Code"],
+            "Back-End Development": [
+              "Node.js",
+              "C#",
+              "Express",
+              "Prisma",
+              "ASP.NET Core",
+              "PostgreSQL",
+              "MongoDB",
+              "RESTful APIs",
+            ],
+            "Version Control": ["Git", "GitHub", "GitLab"],
           }}
         />
         <Contact
