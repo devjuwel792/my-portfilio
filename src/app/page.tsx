@@ -22,10 +22,10 @@ export default function Home() {
       <main className="px-4 pb-8 overflow-hidden">
         <Hero
           data={{
-            NAME: "Md. Juwel Rana",
+            NAME: "Juwel Rana",
             AGE: 25,
             PRONOUN: "he/him",
-            HEADLINE: "Full Stack Developer",
+            HEADLINE: "Full Stack Web Developer",
             RESUME: "https://example.com/resume.pdf",
             EMAIL: "developerjuwel792@gmail.com",
             GITHUB: "https://github.com/devjuwel792",
@@ -38,9 +38,9 @@ export default function Home() {
         <AboutMe
           data={{
             INTRO:
-              "I am a passionate full-stack developer with expertise in building scalable web applications. With a strong foundation in both frontend and backend technologies, I enjoy creating seamless user experiences and efficient server-side solutions.",
+              "I'm a passionate Full Stack Web Developer with 2+ years of experience building responsive, user-friendly web applications. I specialize in React.js, Next.js, .NET Core, ASP.NET Core, and PostgreSQL, with a strong foundation in both frontend and backend technologies. I enjoy creating seamless user experiences and efficient server-side solutions, and I'm always eager to learn new technologies and take on challenging projects.",
             EXPERTISE:
-              "My skill set includes React, Node.js, Express, MongoDB, and more. I am always eager to learn new technologies and take on challenging projects that allow me to grow as a developer.",
+              "Frontend: React.js, Next.js, JavaScript, TypeScript, Tailwind CSS, HTML5, CSS3. Backend: C#, ASP.NET Core, Node.js, Express.js, REST API",
           }}
         />
         <Experience
@@ -187,82 +187,36 @@ export default function Home() {
         />
         <Education
           data={{
-            "University of Dhaka": {
-              DEGREE: "Bachelor of Science in Computer Science",
+            "Northern University Bangladesh": {
+              DEGREE: "Bachelor of Science in Computer Science and Engineering",
               LOCATION: "Dhaka, Bangladesh",
-              DURATION: "2018 - 2022",
-              GRADE: "3.85/4.0",
+              DURATION: "2025 – Present",
+              GRADE: "Ongoing",
               ACHIEVEMENTS: [
-                "Dean's List for Academic Excellence",
-                "Best Project Award in Software Engineering",
-                "Competed in National Programming Contest",
-                "Published research paper on Web Technologies",
-              ],
-              EXTRA_CURRICULARS: [
-                "President of Computer Science Club",
-                "Volunteer at Tech Education Initiative",
+                "Pursuing a degree with a focus on software development",
+                "Database management and web technologies",
+                "Learning AI fundamentals",
               ],
             },
-            "Online Learning Platforms": {
-              DEGREE: "Full Stack Web Development Certification",
-              LOCATION: "Online",
-              DURATION: "2021 - 2022",
-              GRADE: "A+",
+            "Dinajpur Polytechnic Institute": {
+              DEGREE: "Diploma in Engineering (Computer Technology)",
+              LOCATION: "Dinajpur, Bangladesh",
+              DURATION: "2019 – 2023",
+               GRADE: "3.80 out of 4.00",
               ACHIEVEMENTS: [
-                "Completed advanced React and Node.js courses",
-                "Built 5+ production-ready projects",
-                "Earned AWS Certified Cloud Practitioner",
-              ],
-              EXTRA_CURRICULARS: [
-                "Active member of developer community",
-                "Contributed to open-source projects",
-              ],
-            },
-            "Institute of Technology": {
-              DEGREE: "Data Structures & Algorithms Specialization",
-              LOCATION: "Certificate Program",
-              DURATION: "2020 - 2021",
-              GRADE: "A",
-              ACHIEVEMENTS: [
-                "Mastered advanced DSA concepts",
-                "Solved 150+ LeetCode problems",
-                "Ranked in top 5% of the program",
+                "Completed diploma in Computer Technology",
+                "Focused on programming and software development",
               ],
             },
           }}
         />
         <Blogs
           data={{
-            "Google Cloud Certified - Professional Cloud Architect": {
+            "Certified ASP.NET Core Developer - Tachsoft Ltd": {
               TYPE: "certification",
-              DATE: "Mar 2023",
-              LINK: "https://www.credly.com/badges/12345678",
+              DATE: "2023",
               DESCRIPTION:
-                "Achieved Google Cloud Professional Cloud Architect certification demonstrating expertise in designing and managing scalable cloud solutions.",
-              FEATURED: true,
-            },
-            "Coursera Machine Learning Specialization": {
-              TYPE: "specialization",
-              DATE: "Jun 2022",
-              DESCRIPTION:
-                "Completed the Machine Learning specialization by Stanford University covering regression, classification, and neural networks.",
-              COURSES: [
-                {
-                  NAME: "Supervised Machine Learning: Regression and Classification",
-                  LINK: "https://www.coursera.org/learn/machine-learning",
-                },
-                {
-                  NAME: "Neural Networks and Deep Learning",
-                  LINK: "https://www.coursera.org/learn/neural-networks-deep-learning",
-                },
-              ],
-              FEATURED: false,
-            },
-            "Hackathon Winner - XYZ Hack 2021": {
-              TYPE: "award",
-              DATE: "Nov 2021",
-              DESCRIPTION:
-                "Lead developer on a team that won first place at XYZ Hackathon for building an AI-based scheduling app.",
+                "Certified ASP.NET Core Developer demonstrating expertise in building modern web applications using .NET Core framework.",
               FEATURED: true,
             },
           }}
