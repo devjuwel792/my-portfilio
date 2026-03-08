@@ -1,23 +1,16 @@
 "use client";
 
-import { AnimatedBackground } from "@/components/Animation/AnimatedBackground";
-import { FloatingShapes } from "@/components/Background/FloatingShapes";
-import { CursorTracker } from "@/components/CursorTracker";
 import GridPattern from "@/components/GridPattern";
-import { ParticleBackground } from "@/components/ParticleBackground";
 import { AboutMe } from "@/components/sections/AboutMe";
 import { Blogs } from "@/components/sections/Blog";
 import { Contact } from "@/components/sections/Contact";
 import { Education } from "@/components/sections/Education";
 import { Experience } from "@/components/sections/Experience";
 import { Hero } from "@/components/sections/Hero";
-import { Navbar } from "@/components/sections/navbar";
 import { Projects } from "@/components/sections/Project";
 import { Skills } from "@/components/sections/Skills";
-import useMobileDetection from "@/hooks/use-mobile";
 
 export default function Home() {
-
   return (
     <div className="">
       <GridPattern
@@ -25,7 +18,7 @@ export default function Home() {
         y={-1}
         className="mask-[linear-gradient(to_bottom_right,white,transparent,transparent)]"
       />
-  
+
       <main className="px-4 pb-8 overflow-hidden">
         <Hero
           data={{
@@ -52,46 +45,75 @@ export default function Home() {
         />
         <Experience
           data={{
-            "Company A": {
-              WEBSITE: "https://companya.com",
+            "Join Venture AI": {
+              WEBSITE: "https://joinventureai.com/",
               ROLES: [
                 {
-                  POSITION: "Software Engineer",
+                  POSITION: "Frontend Developer",
                   LOCATION: "Dhaka, Bangladesh",
-                  DURATION: "Jan 2020 - Present",
+                  DURATION: "Sep 2025 – Present",
                   DESCRIPTION: [
-                    "Developed and maintained web applications using React and Node.js.",
-                    "Collaborated with cross-functional teams to design and implement new features.",
-                    "Optimized application performance, resulting in a 30% reduction in load times.",
+                    "Built responsive, user-friendly interfaces using modern UI practices",
+                    "Developed and maintained frontend for course selling and e-commerce websites",
+                    "Implemented course listings, product pages, cart, and checkout flows",
+                    "Integrated REST APIs for dynamic data (courses, products, users, orders)",
+                    "Created reusable components to improve development efficiency",
+                    "Worked on authentication pages (login/signup) and dashboard",
+                    "Collaborated with backend team to implement new features",
+                    "Fixed bugs and optimized performance for better user experience",
                   ],
-                  TECH_STACK: ["React", "Node.js", "Express", "MongoDB"],
-                },
-                {
-                  POSITION: "Junior Developer",
-                  LOCATION: "Dhaka, Bangladesh",
-                  DURATION: "Jun 2018 - Dec 2019",
-                  DESCRIPTION: [
-                    "Assisted in the development of internal tools and applications.",
-                    "Participated in code reviews and contributed to improving code quality.",
-                    "Gained experience in full-stack development and agile methodologies.",
+                  TECH_STACK: [
+                    "React",
+                    "Next.js",
+                    "Tailwind CSS",
+                    "REST APIs",
+                    "TypeScript",
                   ],
-                  TECH_STACK: ["JavaScript", "HTML", "CSS", "Git"],
                 },
               ],
             },
-            "Company B": {
-              WEBSITE: "https://companyb.com",
+            "Starsoft Ltd": {
+              WEBSITE: "https://starsoft-bd.com/",
               ROLES: [
                 {
-                  POSITION: "Intern",
+                  POSITION: "Full Stack Web Developer",
                   LOCATION: "Dhaka, Bangladesh",
-                  DURATION: "Jan 2018 - May 2018",
+                  DURATION: "January 2025 – September 2025",
                   DESCRIPTION: [
-                    "Worked on a project to automate data processing tasks.",
-                    "Learned about software development lifecycle and best practices.",
-                    "Contributed to the development of a web application using Python and Flask.",
+                    "Created sophisticated Point of Sale (POS) and e-commerce software with React.js for dynamic, responsive front-end interfaces and .NET Core for back-end API development",
+                    "Used ASP.NET Core to design and implement RESTful APIs that support real-time transaction processing and are integrated with PostgreSQL for effective data management",
+                    "Improved user experience through the use of React.js with Tailwind CSS and React Query, which resulted in a 35% increase in POS system application responsiveness",
+                    "Worked with cross-functional teams to integrate inventory management systems and third-party payment gateways",
                   ],
-                  TECH_STACK: ["Python", "Flask", "SQL"],
+                  TECH_STACK: [
+                    "React.js",
+                    ".NET Core",
+                    "ASP.NET Core",
+                    "PostgreSQL",
+                    "Tailwind CSS",
+                    "React Query",
+                  ],
+                },
+              ],
+            },
+            SoftTask: {
+              WEBSITE: "https://softtask.com.bd",
+              ROLES: [
+                {
+                  POSITION: "Full Stack Web Developer",
+                  LOCATION: "Dhaka, Bangladesh",
+                  DURATION: "February 2024 – December 2024",
+                  DESCRIPTION: [
+                    "Used C#, ASP.NET Core, and React.js to develop and maintain web applications with an emphasis on performance and scalability",
+                    "Closely collaborated with product managers and designers to provide enterprise and hospitality applications with dependable back-end solutions and user-friendly interfaces",
+                  ],
+                  TECH_STACK: [
+                    "C#",
+                    "ASP.NET Core",
+                    "React.js",
+                    "TypeScript",
+                    "SQL",
+                  ],
                 },
               ],
             },
