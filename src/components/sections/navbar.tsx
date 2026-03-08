@@ -131,7 +131,7 @@ export function Navbar() {
   return (
     <>
       <header
-        className={`flex justify-between rounded-f items-center sticky top-3 left-0 right-0 z-50 px-6 py-4 transition-all duration-300 ${isSticky ? "bg-background/70 backdrop-blur-sm border-b border-primary/10" : ""}`}
+        className={`flex justify-between rounded-f items-center sticky top-3 left-0 right-0 z-50 px-6 py-4 transition-all duration-300 ${isSticky ? "bg-background/70 backdrop-blur-sm rounded-md border-primary/10" : ""}`}
       >
         <MovingElement
           change={() => router.push("/")}
