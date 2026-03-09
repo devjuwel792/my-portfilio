@@ -9,15 +9,19 @@ import useMobileDetection from "@/hooks/use-mobile";
 import React from "react";
 
 function ClientProvider({ children }: { children: React.ReactNode }) {
-  const isMobileScreen = useMobileDetection();
+ 
   return (
     <div className="mx-auto px-4  sm:pt-12 w-full lg:w-250  text-foreground min-h-screen relative ">
       <div className="relative z-10">
-        {!isMobileScreen && <ParticleBackground />}
+       
         <AnimatedBackground />
         <FloatingShapes />
         <CursorTracker />
-       
+         <GridPattern
+               height={30}
+               y={-1}
+               className="mask-[linear-gradient(to_bottom_right,white,transparent,transparent)]"
+             />
         <Navbar />
         {children}
       </div>

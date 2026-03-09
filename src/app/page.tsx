@@ -1,6 +1,7 @@
 "use client";
 
 import GridPattern from "@/components/GridPattern";
+import { ParticleBackground } from "@/components/ParticleBackground";
 import { AboutMe } from "@/components/sections/AboutMe";
 import { Blogs } from "@/components/sections/Blog";
 import { Contact } from "@/components/sections/Contact";
@@ -9,15 +10,14 @@ import { Experience } from "@/components/sections/Experience";
 import { Hero } from "@/components/sections/Hero";
 import { Projects } from "@/components/sections/Project";
 import { Skills } from "@/components/sections/Skills";
+import useMobileDetection from "@/hooks/use-mobile";
 
 export default function Home() {
+   const isMobileScreen = useMobileDetection();
   return (
     <div className="">
-      <GridPattern
-        height={30}
-        y={-1}
-        className="mask-[linear-gradient(to_bottom_right,white,transparent,transparent)]"
-      />
+       {!isMobileScreen && <ParticleBackground />}
+    
 
       <main className="px-4 pb-8 overflow-hidden">
         <Hero
