@@ -13,11 +13,10 @@ import { Skills } from "@/components/sections/Skills";
 import useMobileDetection from "@/hooks/use-mobile";
 
 export default function Home() {
-   const isMobileScreen = useMobileDetection();
+  const isMobileScreen = useMobileDetection();
   return (
     <div className="">
-       {!isMobileScreen && <ParticleBackground />}
-    
+      {!isMobileScreen && <ParticleBackground />}
 
       <main className="px-4 pb-8 overflow-hidden">
         <Hero
@@ -122,7 +121,7 @@ export default function Home() {
         <Projects
           data={[
             {
-              ID: "02",
+              ID: "01",
               TITLE: "Sakeena Institute Website",
               DESCRIPTION:
                 "A modern educational platform for Islamic psychology and online courses",
@@ -151,7 +150,7 @@ export default function Home() {
               FEATURED: true,
             },
             {
-              ID: "03",
+              ID: "02",
               TITLE: "Centralized Inventory & Multi-Channel Sales System",
               DESCRIPTION:
                 "A full-stack ERP solution for managing complex product lifecycles, automated purchasing, and real-time sales analytics.",
@@ -181,6 +180,41 @@ export default function Home() {
               IMAGE: "/projects/erp-management.png",
               GITHUB: "https://github.com/your-username/erp-solution-bd",
               DEMO: "https://erp-solution-bd.vercel.app/dashboard",
+              FEATURED: true,
+            },
+            {
+              ID: "01",
+              TITLE: "ERP RESOLVE Software",
+              DESCRIPTION:
+                "A comprehensive enterprise ERP solution for managing business operations across finance, procurement, inventory, sales, and more.",
+              LONG_DESCRIPTION:
+                "ERP RESOLVE is a full-featured enterprise resource planning system designed for Trading, Corporate, Construction, and Engineering firms. The system supports both online and offline operations and covers end-to-end business workflows starting from procurement to reporting. It includes advanced modules like Finance, Inventory Logistics, Manufacturing, Project Management, HR & Payroll, Sales & Distribution, POS, and Billing. Built with a scalable architecture, the platform ensures real-time data synchronization, efficient transaction handling, and complete business process automation.",
+              FEATURES: [
+                "Complete Procurement to Reporting workflow",
+                "Advanced Inventory & Logistics management",
+                "Integrated Finance & Accounting system",
+                "Sales & Distribution with quotation and returns",
+                "Manufacturing with raw material tracking",
+                "Project Management with billing and work orders",
+                "HR & Payroll with salary and expense management",
+                "Point of Sale (POS) system for retail operations",
+                "Detailed reporting (Balance Sheet, Profit/Loss, Ledger, etc.)",
+                "Multi-branch and multi-user management",
+                "Offline & Online system support",
+                "Role-based authentication and authorization",
+              ],
+              TECHNOLOGIES: [
+                "ASP.NET Core Web API",
+                "React.js",
+                "Redux Toolkit",
+                "Axios",
+                "Material UI",
+                "SQL Server / PostgreSQL",
+              ],
+              CATEGORY: "Enterprise Web Application",
+              IMAGE: "/projects/erp-resolve.png",
+              GITHUB: "https://github.com/devjuwel792/erp-resolve",
+              DEMO: "https://softtask.com.bd/software/erp-software",
               FEATURED: true,
             },
           ]}
