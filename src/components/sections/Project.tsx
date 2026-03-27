@@ -41,7 +41,7 @@ export function Projects({ data }: { data: IProjectData[] }) {
         >
           <ul className="flex flex-col gap-12 mt-4 font-normal text-primary/90 text-base">
             {data
-              .filter((project) => project.FEATURED)
+              // .filter((project) => project.FEATURED)
               .map((value) => (
                 <ProjectCard key={value.ID} project={value} />
               ))}

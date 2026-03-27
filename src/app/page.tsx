@@ -183,7 +183,7 @@ export default function Home() {
               FEATURED: true,
             },
             {
-              ID: "01",
+              ID: "03",
               TITLE: "ERP RESOLVE Software",
               DESCRIPTION:
                 "A comprehensive enterprise ERP solution for managing business operations across finance, procurement, inventory, sales, and more.",
@@ -209,13 +209,44 @@ export default function Home() {
                 "Redux Toolkit",
                 "Axios",
                 "Material UI",
-                "SQL Server / PostgreSQL",
+                "SQL Server",
               ],
               CATEGORY: "Enterprise Web Application",
               IMAGE: "/projects/erp-resolve.png",
               GITHUB: "https://github.com/devjuwel792/erp-resolve",
               DEMO: "https://softtask.com.bd/software/erp-software",
               FEATURED: true,
+            },
+            {
+              ID: "04",
+              TITLE: "Retail ERP Dashboard System (Backend Contribution)",
+              DESCRIPTION:
+                "A retail ERP dashboard system where I contributed as a backend developer, focusing on API development, bug fixing, and feature enhancements.",
+              LONG_DESCRIPTION:
+                "This project is a retail ERP dashboard system designed to manage sales, purchases, inventory, and financial operations for a store environment. I worked as a backend developer using ASP.NET Core Web API and PostgreSQL. My responsibilities included developing and optimizing APIs, fixing critical bugs, improving performance, and adding new features based on business requirements. The system integrates with a Flutter-based frontend UI and supports real-time business insights through dashboards, reports, and transaction tracking.",
+              FEATURES: [
+                "Dashboard with real-time business insights",
+                "Sales and Purchase management system",
+                "Inventory and stock tracking",
+                "Cash flow monitoring (Cash In / Cash Out)",
+                "Customer and supplier management",
+                "Backend API optimization and bug fixing",
+                "New feature implementation based on requirements",
+                "PostgreSQL database integration",
+                "Secure and scalable API architecture",
+              ],
+              TECHNOLOGIES: [
+                "ASP.NET Core Web API",
+                "PostgreSQL",
+                "Flutter (Frontend Integration)",
+                "REST API",
+                "JWT Authentication",
+              ],
+              CATEGORY: "Enterprise / Retail ERP System",
+              IMAGE: "/projects/retail-erp-dashboard.png",
+              GITHUB: "",
+              DEMO: "",
+              FEATURED: false,
             },
           ]}
         />
