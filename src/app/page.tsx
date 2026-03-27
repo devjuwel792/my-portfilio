@@ -37,7 +37,7 @@ export default function Home() {
         <AboutMe
           data={{
             INTRO:
-              "I'm a passionate Full Stack Web Developer with 2+ years of experience building responsive, user-friendly web applications. I specialize in React.js, Next.js, .NET Core, ASP.NET Core, and PostgreSQL, with a strong foundation in both frontend and backend technologies. I enjoy creating seamless user experiences and efficient server-side solutions, and I'm always eager to learn new technologies and take on challenging projects.",
+              "I'm a passionate Full Stack Web Developer with 2+ years of experience building responsive, user-friendly web applications. I specialize in Express.js, React.js, Next.js, .NET Core, ASP.NET Core, and PostgreSQL, with a strong foundation in both frontend and backend technologies. I enjoy creating seamless user experiences and efficient server-side solutions, and I'm always eager to learn new technologies and take on challenging projects.",
             EXPERTISE:
               "Frontend: React.js, Next.js, JavaScript, TypeScript, Tailwind CSS, HTML5, CSS3. Backend: C#, ASP.NET Core, Node.js, Express.js, REST API",
           }}
