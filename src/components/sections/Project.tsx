@@ -24,7 +24,7 @@ export function Projects({ data }: { data: IProjectData[] }) {
             ariaLabel="Toggle projects section"
             className="flex items-center gap-2 group cursor-pointer transition-all duration-300 hover:scale-105"
           >
-            <h2 className="font-medium text-primary/90 text-base group-hover:text-primary transition-colors animate-in fade-in slide-in-from-left-2 duration-500">
+             <h2 className="font-medium text-[#e92063] text-xl ">
               projects.
             </h2>
           </MovingElement>
@@ -105,7 +105,7 @@ function ProjectCard({ project }: { project: IProjectData }) {
           <div className="flex-1">
             <div className="flex justify-between items-start mb-3">
               <div>
-                <h3 className="text-primary/90 text-lg font-semibold mb-1 bg-linear-to-r from-primary via-blue-400 to-purple-400 bg-clip-text">
+                <h3 className=" text-lg font-semibold mb-1 bg-linear-to-r from-[#e92063] via-pink-400 to-pink-300 bg-clip-text text-transparent">
                   {project.TITLE}
                 </h3>
 
@@ -175,7 +175,7 @@ function ProjectCard({ project }: { project: IProjectData }) {
               sizes="(max-width: 768px) 100vw, 320px"
               className="object-cover group-hover:scale-105 transition-transform duration-500"
             />
-            <div className="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end justify-center pb-4">
+            <div className="absolute inset-0 bg-linear-to-t from-black/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end justify-center pb-4">
               <span className="text-white text-sm font-medium">
                 View Details
               </span>

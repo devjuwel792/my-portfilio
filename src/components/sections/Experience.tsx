@@ -33,15 +33,11 @@ export function Experience({
         className={`transition-all duration-300 ${isCollapsed ? "py-4" : "py-10"}`}
       >
         <div className="flex items-center justify-between">
-          <MovingElement
-            change={() => setIsCollapsed(!isCollapsed)}
-            ariaLabel="Toggle experience section"
-            className="flex items-center gap-2 group cursor-pointer transition-all duration-300 hover:scale-105"
-          >
-            <h2 className="font-medium text-primary/90 text-base group-hover:text-primary transition-colors animate-in fade-in slide-in-from-left-2 duration-500">
+         
+           <h2 className="font-medium text-[#e92063] text-xl ">
               experience.
             </h2>
-          </MovingElement>
+         
           <ChevronDown
             className={`w-4 h-4 text-primary/70 transition-transform duration-300 cursor-pointer ${isCollapsed ? "-rotate-180" : ""}`}
             onClick={() => setIsCollapsed(!isCollapsed)}

@@ -7,6 +7,7 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useEffect, useState } from "react";
 import { AnimatedText, MovingElement } from "../navbar";
+import { FadeInSection } from "../Animation/FadeInSection";
 
 export function Navbar() {
   const router = useRouter();

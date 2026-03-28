@@ -1,6 +1,5 @@
 "use client";
 
-import GridPattern from "@/components/GridPattern";
 import { ParticleBackground } from "@/components/ParticleBackground";
 import { AboutMe } from "@/components/sections/AboutMe";
 import { Blogs } from "@/components/sections/Blog";
@@ -36,8 +35,7 @@ export default function Home() {
         />
         <AboutMe
           data={{
-            INTRO:
-              "I'm a passionate Full Stack Web Developer with 2+ years of experience building responsive, user-friendly web applications. I specialize in Express.js, React.js, Next.js, .NET Core, ASP.NET Core, and PostgreSQL, with a strong foundation in both frontend and backend technologies. I enjoy creating seamless user experiences and efficient server-side solutions, and I'm always eager to learn new technologies and take on challenging projects.",
+            INTRO: `I'm a passionate <strong>Full Stack Web Developer</strong> with<strong> 2+ years of experience </strong> in building functional, user-friendly web applications. I specialize in <strong>Express.js</strong>, <strong>React.js</strong>, <strong>Next.js</strong>, <strong>.NET Core</strong>, <strong>ASP.NET Core</strong>, and <strong>PostgreSQL</strong>, with a strong foundation in both frontend and backend technologies. I enjoy creating seamless user experiences and efficient server-side solutions, and I'm always eager to learn new technologies and take on challenging projects.`,
             EXPERTISE:
               "Frontend: React.js, Next.js, JavaScript, TypeScript, Tailwind CSS, HTML5, CSS3. Backend: C#, ASP.NET Core, Node.js, Express.js, REST API",
           }}

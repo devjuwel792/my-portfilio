@@ -22,19 +22,12 @@ export function Education({ data }: { data: Record<string, IEducationData> }) {
     <FadeInSection direction="up">
       <div id="education" className={`transition-all duration-300 ${isCollapsed ? "py-4" : "py-10"}`}>
         <div className="flex items-center justify-between">
-          <MovingElement
-            // change={() => setIsCollapsed(!isCollapsed)}
-            ariaLabel="Toggle education section"
-            className="flex items-center gap-2 group cursor-pointer transition-all duration-300 hover:scale-105"
-          >
-            <h2 className="font-medium text-primary/90 text-base group-hover:text-primary transition-colors animate-in fade-in slide-in-from-left-2 duration-500">
+      
+            <h2 className="font-medium text-[#e92063] text-xl ">
               education.
             </h2>
-          </MovingElement>
-          {/* <ChevronDown
-            className={`w-4 h-4 text-primary/70 transition-transform duration-300 cursor-pointer ${isCollapsed ? "-rotate-180" : ""}`}
-            onClick={() => setIsCollapsed(!isCollapsed)}
-          /> */}
+       
+       
         </div>      <div
           className={`overflow-hidden transition-all duration-500 ease-in-out ${isCollapsed ? "max-h-0 opacity-0" : "max-h-[10000px] opacity-100"
             }`}
