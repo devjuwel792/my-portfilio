@@ -1,5 +1,6 @@
 "use client";
 import { AnimatedBackground } from "@/components/Animation/AnimatedBackground";
+import { LoadingScreen } from "@/components/Animation/Loading";
 import { FloatingShapes } from "@/components/Background/FloatingShapes";
 import { CursorTracker } from "@/components/CursorTracker";
 import GridPattern from "@/components/GridPattern";
@@ -9,19 +10,18 @@ import useMobileDetection from "@/hooks/use-mobile";
 import React from "react";
 
 function ClientProvider({ children }: { children: React.ReactNode }) {
- 
   return (
     <div className="mx-auto px-4  sm:pt-12 w-full lg:w-250  text-foreground min-h-screen relative ">
       <div className="relative z-10">
-       
         <AnimatedBackground />
         <FloatingShapes />
         <CursorTracker />
-         <GridPattern
-               height={30}
-               y={-1}
-               className="mask-[linear-gradient(to_bottom_right,white,transparent,transparent)]"
-             />
+        <LoadingScreen />
+        <GridPattern
+          height={30}
+          y={-1}
+          className="mask-[linear-gradient(to_bottom_right,white,transparent,transparent)]"
+        />
         <Navbar />
         {children}
       </div>

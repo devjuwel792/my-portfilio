@@ -22,10 +22,6 @@ export function Skills({ data }: { data: Record<string, string[]> }) {
               technical skills.
             </h2>
           </MovingElement>
-          <ChevronDown
-            className={`w-4 h-4 text-primary/70 transition-transform duration-300 cursor-pointer ${isCollapsed ? "-rotate-180" : ""}`}
-            onClick={() => setIsCollapsed(!isCollapsed)}
-          />
         </div>
 
       <div

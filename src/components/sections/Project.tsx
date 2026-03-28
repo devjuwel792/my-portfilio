@@ -19,19 +19,7 @@ export function Projects({ data }: { data: IProjectData[] }) {
         // className={`transition-all duration-300 ${isCollapsed ? "py-4" : "py-10"}`}
       >
         <div className="flex items-center justify-between">
-          <MovingElement
-            // change={() => setIsCollapsed(!isCollapsed)}
-            ariaLabel="Toggle projects section"
-            className="flex items-center gap-2 group cursor-pointer transition-all duration-300 hover:scale-105"
-          >
-             <h2 className="font-medium text-[#e92063] text-xl ">
-              projects.
-            </h2>
-          </MovingElement>
-          {/* <ChevronDown
-            className={`w-4 h-4 text-primary/70 transition-transform duration-300 cursor-pointer ${isCollapsed ? "-rotate-180" : ""}`}
-            onClick={() => setIsCollapsed(!isCollapsed)}
-          /> */}
+          <h2 className="font-medium text-[#e92063] text-xl ">projects.</h2>
         </div>
 
         <div
@@ -41,7 +29,6 @@ export function Projects({ data }: { data: IProjectData[] }) {
         >
           <ul className="flex flex-col gap-12 mt-4 font-normal text-primary/90 text-base">
             {data
-              // .filter((project) => project.FEATURED)
               .map((value) => (
                 <ProjectCard key={value.ID} project={value} />
               ))}
@@ -94,10 +81,7 @@ function ProjectCard({ project }: { project: IProjectData }) {
       onMouseMove={handleMouseMove}
       onMouseLeave={handleMouseLeave}
     >
-      <div
-
-        className="relative p-6 rounded-lg border border-primary/10 bg-linear-to-br from-muted/30 to-background backdrop-blur-sm overflow-hidden group"
-      >
+      <div className="relative p-6 rounded-lg border border-primary/10 bg-linear-to-br from-muted/30 to-background backdrop-blur-sm overflow-hidden group">
         {/* Animated border gradient */}
         <div className="absolute inset-0 rounded-lg bg-linear-to-r from-blue-500/0 via-purple-500/20 to-blue-500/0 opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
 

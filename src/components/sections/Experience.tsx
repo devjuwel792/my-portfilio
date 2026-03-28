@@ -37,11 +37,6 @@ export function Experience({
            <h2 className="font-medium text-[#e92063] text-xl ">
               experience.
             </h2>
-         
-          <ChevronDown
-            className={`w-4 h-4 text-primary/70 transition-transform duration-300 cursor-pointer ${isCollapsed ? "-rotate-180" : ""}`}
-            onClick={() => setIsCollapsed(!isCollapsed)}
-          />
         </div>
 
         <div
