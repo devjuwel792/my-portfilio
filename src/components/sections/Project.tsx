@@ -22,16 +22,11 @@ export function Projects({ data }: { data: IProjectData[] }) {
           <h2 className="font-medium text-[#e92063] text-xl ">projects.</h2>
         </div>
 
-        <div
-        //   className={`overflow-hidden transition-all duration-500 ease-in-out ${
-        //     isCollapsed ? "max-h-0 opacity-0" : "max-h-2500 opacity-100"
-        //   }`}
-        >
+        <div>
           <ul className="flex flex-col gap-12 mt-4 font-normal text-primary/90 text-base">
-            {data
-              .map((value) => (
-                <ProjectCard key={value.ID} project={value} />
-              ))}
+            {data.map((value) => (
+              <ProjectCard key={value.ID} project={value} />
+            ))}
           </ul>
 
           <div className="flex justify-center mt-8">
