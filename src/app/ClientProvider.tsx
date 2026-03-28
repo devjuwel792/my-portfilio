@@ -4,19 +4,25 @@ import { LoadingScreen } from "@/components/Animation/Loading";
 import { FloatingShapes } from "@/components/Background/FloatingShapes";
 import { CursorTracker } from "@/components/CursorTracker";
 import GridPattern from "@/components/GridPattern";
-import { ParticleBackground } from "@/components/ParticleBackground";
 import { Navbar } from "@/components/sections/navbar";
-import useMobileDetection from "@/hooks/use-mobile";
-import React from "react";
+import React, { useEffect, useState } from "react";
 
 function ClientProvider({ children }: { children: React.ReactNode }) {
+  const [isLoading, setIsLoading] = useState(true);
+
+  useEffect(() => {
+    // Hide loader immediately after mount for faster initial hide
+    const timer = setTimeout(() => setIsLoading(false), 100);
+    return () => clearTimeout(timer);
+  }, []);
+
   return (
-    <div className="mx-auto px-4  sm:pt-12 w-full lg:w-250  text-foreground min-h-screen relative ">
+    <div className="mx-auto px-4 sm:pt-12 w-full lg:w-250 text-foreground min-h-screen relative">
       <div className="relative z-10">
         <AnimatedBackground />
         <FloatingShapes />
         <CursorTracker />
-        <LoadingScreen />
+        <LoadingScreen isLoading={isLoading} />
         <GridPattern
           height={30}
           y={-1}
