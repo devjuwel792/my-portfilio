@@ -131,14 +131,14 @@ export function Navbar() {
   return (
     <>
       <header
-        className={`flex justify-between rounded-f items-center sticky top-3 left-0 right-0 z-50 px-6 py-4 transition-all duration-300 ${isSticky ? "bg-background/70 backdrop-blur-sm rounded-md border-primary/10" : ""}`}
+        className={`flex justify-between rounded-f items-center sticky top-3 left-0 right-0 z-50  py-4 transition-all duration-300 ${isSticky ?  "bg-background/70 px-6 backdrop-blur-sm rounded-md border-primary/10" : ""}`}
       >
         <MovingElement
           change={() => router.push("/")}
           ariaLabel="Navigate to home"
-          className="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm font-medium ring-offset-background transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&_svg]:pointer-events-none [&_svg]:size-4 [&_svg]:shrink-0 h-10 px-4 py-2"
+          className={`inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm font-medium ring-offset-background transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&_svg]:pointer-events-none [&_svg]:size-4 [&_svg]:shrink-0 h-10 ${isSticky ? "px-4 py-2" : ""}`}
         >
-          <Link href={"/"} className="font-bold text-xl tracking-tighter">
+          <Link href={"/"} className="font-bold text-xl  tracking-tighter">
             Juwel.
           </Link>
         </MovingElement>
