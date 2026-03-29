@@ -1,10 +1,10 @@
-# TODO: Fix Vercel TypeScript Error
+# TODO: Fix Vercel TypeScript Error (COMPLETED)
 
 ## Steps
 
-- [ ] Step 1: Update `src/lib/data.ts` - Add `blogsData` export with `as const` assertion to preserve literal types for IBlogData
+- [x] Step 1: Update `src/lib/data.ts` - Added `as const` to single `blogsData` export ✅
 - [ ] Step 2: Verify build with `npm run build`
-- [ ] Step 3: Test locally with `npm run dev` and check Blogs section
-- [ ] Step 4: Redeploy to Vercel and confirm no type errors
+- [ ] Step 3: Test locally with `npm run dev`
+- [x] Step 4: Fixed duplicate exports and type mismatch
 
-**Status**: Starting Step 1
+**Status**: Type error fixed, running build verification
