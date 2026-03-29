@@ -8,9 +8,12 @@ import { useState } from "react";
 import { FadeInSection } from "../Animation/FadeInSection";
 import { MovingElement } from "../navbar";
 import { IProjectData } from "@/lib/projects";
+import { usePathname } from "next/navigation";
 
 export function Projects({ data }: { data: IProjectData[] }) {
   const [isCollapsed, setIsCollapsed] = useState(false);
+  const pathName = usePathname();
+  console.log("🚀 ~ Projects ~ pathName:", pathName);
 
   return (
     <FadeInSection direction="up">
@@ -28,15 +31,16 @@ export function Projects({ data }: { data: IProjectData[] }) {
               <ProjectCard key={value.ID} project={value} />
             ))}
           </ul>
-
-          <div className="flex justify-center mt-8">
-            <Link
-              href={"/projects"}
-              className="inline-flex justify-center items-center bg-linear-to-r from-blue-500/10 to-purple-600/10 hover:from-blue-500/20 hover:to-purple-600/20 disabled:opacity-50 shadow-sm hover:shadow-md px-6 py-2 border border-primary/20 hover:border-primary/40 rounded-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-purple-500 h-10 font-medium text-primary/90 text-sm whitespace-nowrap transition-all duration-300 transform hover:scale-105 cursor-pointer disabled:pointer-events-none"
-            >
-              View all projects
-            </Link>
-          </div>
+          {pathName !== "/projects" && (
+            <div className="flex justify-center mt-8">
+              <Link
+                href={"/projects"}
+                className="inline-flex justify-center items-center bg-linear-to-r from-blue-500/10 to-purple-600/10 hover:from-blue-500/20 hover:to-purple-600/20 disabled:opacity-50 shadow-sm hover:shadow-md px-6 py-2 border border-primary/20 hover:border-primary/40 rounded-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-purple-500 h-10 font-medium text-primary/90 text-sm whitespace-nowrap transition-all duration-300 transform hover:scale-105 cursor-pointer disabled:pointer-events-none"
+              >
+                View all projects
+              </Link>
+            </div>
+          )}
         </div>
       </div>
     </FadeInSection>

@@ -293,6 +293,119 @@ export const skillsData = {
   "Version Control": ["Git", "GitHub", "GitLab"],
 };
 
+export const productsData: IProjectData[] = [
+  {
+    ID: "01",
+    TITLE: "ERP RESOLVE Enterprise Software",
+    DESCRIPTION:
+      "Comprehensive ERP solution for business operations management",
+    LONG_DESCRIPTION:
+      "Full-featured enterprise resource planning system for Trading, Corporate, Construction, and Engineering firms. Supports complete workflow from procurement to reporting with modules for Finance, Inventory, HR, Sales, POS, and more.",
+    FEATURES: [
+      "Complete procurement to reporting workflow",
+      "Advanced inventory & logistics management",
+      "Integrated finance & accounting system",
+      "Multi-branch and multi-user support",
+      "Offline & online operation",
+      "Role-based access control",
+    ],
+    TECHNOLOGIES: [
+      "ASP.NET Core",
+      "React.js",
+      "SQL Server",
+      "Redux",
+      "Material UI",
+    ],
+    CATEGORY: "Enterprise Software",
+    IMAGE: "/projects/erp-resolve.png",
+    GITHUB: "https://github.com/devjuwel792/erp-resolve",
+    DEMO: "https://softtask.com.bd/software/erp-software",
+    FEATURED: true,
+  },
+  {
+    ID: "02",
+    TITLE: "Retail ERP Dashboard",
+    DESCRIPTION: "Retail management system with real-time business insights",
+    LONG_DESCRIPTION:
+      "Retail ERP dashboard for managing sales, purchases, inventory, and financial operations. Features real-time dashboards, transaction tracking, and scalable API architecture.",
+    FEATURES: [
+      "Real-time business insights dashboard",
+      "Sales and purchase management",
+      "Inventory and stock tracking",
+      "Customer & supplier management",
+      "Cash flow monitoring",
+      "PostgreSQL integration",
+    ],
+    TECHNOLOGIES: [
+      "ASP.NET Core",
+      "PostgreSQL",
+      "Flutter",
+      "REST API",
+      "JWT Auth",
+    ],
+    CATEGORY: "Retail Software",
+    IMAGE: "/projects/retail-erp-dashboard.png",
+    GITHUB: "",
+    DEMO: "",
+    FEATURED: true,
+  },
+  {
+    ID: "03",
+    TITLE: "Centralized Inventory System",
+    DESCRIPTION: "Multi-channel sales and inventory management platform",
+    LONG_DESCRIPTION:
+      "PERN stack solution for enterprise inventory control, supplier management, and sales tracking with advanced analytics and visualizations.",
+    FEATURES: [
+      "End-to-end product lifecycle management",
+      "Purchase lifecycle automation",
+      "Real-time inventory alerts",
+      "Advanced revenue analytics",
+      "Multi-vendor tracking",
+      "Geographic sales insights",
+    ],
+    TECHNOLOGIES: [
+      "React.js",
+      "Next.js",
+      "Express.js",
+      "PostgreSQL",
+      "ApexCharts",
+    ],
+    CATEGORY: "Inventory Management",
+    IMAGE: "/projects/erp-management.png",
+    GITHUB: "https://github.com/devjuwel792/erp-solution-bd",
+    DEMO: "https://erp-solution-bd.vercel.app/dashboard",
+    FEATURED: true,
+  },
+  {
+    ID: "04",
+    TITLE: "Sakeena LMS Platform",
+    DESCRIPTION:
+      "Educational platform for course management and online learning",
+    LONG_DESCRIPTION:
+      "Modern learning management system with course listings, instructor profiles, and enrollment features. Built for optimal performance and SEO.",
+    FEATURES: [
+      "Responsive course catalog",
+      "Instructor management",
+      "Enrollment workflows",
+      "SEO optimized pages",
+      "Fast loading performance",
+      "Vercel deployment",
+    ],
+    TECHNOLOGIES: [
+      "Next.js",
+      "React",
+      "Tailwind CSS",
+      "TypeScript",
+      "RTK Query",
+    ],
+    CATEGORY: "EdTech Software",
+    IMAGE: "/projects/sakeena.png",
+    GITHUB: "https://github.com/devjuwel792/sakeena-institute",
+    DEMO: "https://sakeena-institute.vercel.app/",
+    FEATURED: true,
+  },
+];
+
 export const contactData = {
   me: {
     CONTACT: "Md. Juwel Rana",
