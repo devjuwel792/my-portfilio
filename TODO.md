@@ -1,5 +1,22 @@
-# Task Complete - Original projects page now exists
+# AI Chatbot Upgrade - Juwel Rana Gemini Integration
 
-Projects listing page created at `src/app/projects/page.tsx` using existing `projectsData`.
+## Plan Steps (Approved)
 
-View: `npx next dev --turbo` → `http://localhost:3000/projects`
+### 1. Setup
+
+- [x] Install @google/generative-ai ✅
+- [ ] Create .env.local with GEMINI_API_KEY placeholder
+
+### 2. Backend API
+
+- [x] Create src/app/api/chat/route.ts (Gemini 1.5-flash, Juwel system prompt, streaming) ✅
+
+### 3. Frontend Enhancements
+
+- [x] Edit src/components/sections/chatbot.tsx (localStorage ✅, initial message ✅, error message ✅)
+
+### 4. Testing
+
+- [ ] Run `npm run dev`
+- [ ] Test chat: persistence, streaming, errors, mobile, dark mode
+- [ ] Complete task ✅

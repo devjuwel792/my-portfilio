@@ -4,6 +4,7 @@ import { LoadingScreen } from "@/components/Animation/Loading";
 import { FloatingShapes } from "@/components/Background/FloatingShapes";
 import { CursorTracker } from "@/components/CursorTracker";
 import GridPattern from "@/components/GridPattern";
+import { ChatBot } from "@/components/sections/Chatbot";
 import { Navbar } from "@/components/sections/navbar";
 import React, { useEffect, useState } from "react";
 
@@ -23,6 +24,7 @@ function ClientProvider({ children }: { children: React.ReactNode }) {
         <FloatingShapes />
         <CursorTracker />
         <LoadingScreen isLoading={isLoading} />
+        <ChatBot />
         <GridPattern
           height={30}
           y={-1}
