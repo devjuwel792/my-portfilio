@@ -13,7 +13,7 @@ import { usePathname } from "next/navigation";
 export function Projects({ data }: { data: IProjectData[] }) {
   const [isCollapsed, setIsCollapsed] = useState(false);
   const pathName = usePathname();
-  console.log("🚀 ~ Projects ~ pathName:", pathName);
+
 
   return (
     <FadeInSection direction="up">
@@ -47,7 +47,7 @@ export function Projects({ data }: { data: IProjectData[] }) {
   );
 }
 
-function ProjectCard({ project }: { project: IProjectData }) {
+export const ProjectCard = ({ project }: { project: IProjectData }) => {
   const [{ scale, boxShadow }, api] = useSpring(() => ({
     scale: 1,
     rotateX: 0,
