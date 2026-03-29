@@ -7,7 +7,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/dev-juwel)
 [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/devjuwel792)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:developerjuwel792@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-4285F4?style=for-the-badge&logo=react&logoColor=white)](https://your-portfolio-link.vercel.app)
+[![Portfolio](https://img.shields.io/badge/Portfolio-4285F4?style=for-the-badge&logo=react&logoColor=white)](https://my-portfilio.vercel.app)
 
 ## 👨‍💻 About Me
 
@@ -76,13 +76,11 @@ Tools: Git, GitHub, Prisma, React Query, Redux Toolkit
 **Northern University Bangladesh**  
 **Dhaka, Bangladesh** • **2025 – Present**
 
-
 ### Diploma in Engineering (Computer Technology)
 
 **Dinajpur Polytechnic Institute**  
 **Dinajpur, Bangladesh** • **2019 – 2023**  
 **GPA: 3.80/4.00**
-
 
 ## 🏆 Certifications
 
@@ -136,8 +134,8 @@ Git, GitHub, GitLab, Vercel, Railway
 📧 Email: developerjuwel792@gmail.com
 📱 WhatsApp: +8801314204643
 💼 LinkedIn: linkedin.com/in/dev-juwel
-🌐 Portfolio: your-portfolio-link.vercel.app
-📄 Resume: [Download PDF](https://example.com/resume.pdf)
+🌐 Portfolio: https://my-portfilio.vercel.app
+📄 Resume: [Download PDF](https://github.com/devjuwel792/my-portfolio/raw/main/public/resume.pdf)
 ```
 
 </div>
@@ -153,3 +151,12 @@ I'm actively looking for **Full Stack Developer** opportunities. Feel free to re
 </div>
 
 _Built with ❤️ using Next.js & Tailwind CSS_
+
+## 🚀 Quick Start
+
+```bash
+npm install
+npm run dev
+```
+
+Open [http://localhost:3000](http://localhost:3000) to view the portfolio.
