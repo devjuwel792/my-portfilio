@@ -406,6 +406,16 @@ export const productsData: IProjectData[] = [
   },
 ];
 
+export const blogsData = {
+  "Certified ASP.NET Core Developer - Tachsoft Ltd": {
+    TYPE: "certification",
+    DATE: "2023",
+    DESCRIPTION:
+      "Certified ASP.NET Core Developer demonstrating expertise in building modern web applications using .NET Core framework.",
+    FEATURED: true,
+  },
+} as const;
+
 export const contactData = {
   me: {
     CONTACT: "Md. Juwel Rana",
