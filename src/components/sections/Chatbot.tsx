@@ -48,7 +48,7 @@ export function ChatBot() {
             {
               role: "assistant" as const,
               content:
-                "Hi! Let's talk about Juwel's skills and projects. He's an expert in Next.js, React, and more. What would you like to know?",
+                "Hi! Let's talk about Juwel's skills and projects. He's an expert in Node js , Express js,asp.net core and more. What would you like to know?",
             },
           ]);
         }
@@ -57,7 +57,7 @@ export function ChatBot() {
           {
             role: "assistant" as const,
             content:
-              "Hi! Let's talk about Juwel's skills and projects. He's an expert in Next.js, React, and more. What would you like to know?",
+              "Hi! Let's talk about Juwel's skills and projects. He's an expert in Node js , Express js,asp.net core and more. What would you like to know?",
           },
         ]);
       }
