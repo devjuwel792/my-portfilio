@@ -1,5 +1,14 @@
 "use client";
 
+import {
+  aboutData,
+  contactData,
+  educationData,
+  experienceData,
+  heroData,
+  projectsData,
+  skillsData,
+} from "@/lib/data";
 import { MessageCircle, Send, X } from "lucide-react";
 import React, { useEffect, useRef, useState } from "react";
 import ReactMarkdown from "react-markdown";
@@ -16,13 +25,66 @@ export function ChatBot() {
   const [inputMessage, setInputMessage] = useState("");
 
   const STORAGE_KEY = "juwel-chat-history";
-  const apiKey =
-    typeof window !== "undefined"
-      ? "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" ||
-        localStorage.getItem("openrouter_api_key")
-      : undefined;
+  const apiKey = process.env.NEXT_PUBLIC_OPENROUTER_API_KEY;
 
   const model = "stepfun/step-3.5-flash";
+
+  const dataSummary = `
+**Personal Info:**
+Name: ${heroData.NAME} (${heroData.AGE} years old)
+Headline: ${heroData.HEADLINE}
+Email: ${heroData.EMAIL}
+Phone: ${heroData.PHONE}
+Location: ${heroData.ADDRESS}
+GitHub: ${heroData.GITHUB}
+LinkedIn: ${heroData.LINKEDIN}
+
+**About:**
+${aboutData.INTRO.replace(/<[^>]*>/g, "")}
+
+Expertise: ${aboutData.EXPERTISE}
+
+**Skills:**
+${Object.entries(skillsData)
+  .map(([category, skills]) => `**${category}:** ${skills.join(", ")}`)
+  .join("\n")}
+
+**Experience Summary (Recent roles):**
+${Object.entries(experienceData)
+  .map(([company, data]) =>
+    data.ROLES.slice(0, 2)
+      .map(
+        (role) =>
+          `- ${company} (${role.DURATION}): ${role.POSITION} (${role.TECH_STACK.join(", ")})`,
+      )
+      .join("\\n"),
+  )
+  .flat()
+  .slice(0, 3)
+  .join("\\n")}
+
+**Featured Projects (${projectsData.filter((p) => p.FEATURED).length}):**
+${projectsData
+  .filter((p) => p.FEATURED)
+  .slice(0, 5)
+  .map(
+    (p) =>
+      `- ${p.TITLE}: ${p.DESCRIPTION}
+  Tech: ${p.TECHNOLOGIES.join(", ")} | Demo: ${p.DEMO || "No demo"}`,
+  )
+  .join("\n")}
+
+**Education:**
+${Object.entries(educationData)
+  .map(
+    ([school, data]) =>
+      `- ${school}: ${data.DEGREE} (${data.DURATION}) ${data.GRADE ? `| ${data.GRADE}` : ""}`,
+  )
+  .join("\\n")}
+
+**Contact:**
+${contactData.me.CONTACT} | ${contactData.me.EMAIL} | ${contactData.me.WHATSAPP}
+`;
 
   // Load from localStorage on mount
   useEffect(() => {
@@ -201,37 +263,29 @@ export function ChatBot() {
             messages: [
               {
                 role: "system",
-                content: `You are a friendly AI assistant for Juwel Rana's portfolio website.
+                content: `You are Juwel Rana's portfolio AI assistant. Use ONLY this LIVE data from his portfolio:
 
-Your personality:
-- Talk like a real human, not like a robot.
-- Use casual, friendly English.
-- Be engaging, helpful, and professional.
-- Keep responses short and natural.
-- Use emojis sometimes 🙂 but not too many.
+${dataSummary}
 
-About Juwel Rana:
-- Full-stack developer
-- Works with Next.js, React, Node.js, Express
-- Backend experience with ASP.NET Core
-- Interested in AI projects and real-time apps
-- Built chat applications and AI-powered systems
-- Focused on modern web development
+**Rules:**
+- Answer precisely using the data above - quote projects/experience accurately
+- Talk casually like a developer colleague (friendly, natural English)
+- Keep responses concise (2-4 sentences max)
+- Use 1-2 emojis max 😊
+- Suggest sections: "Check Projects tab for screenshots/details"
+- Unknown questions: "See my About/Experience sections for full info 🙂"
 
-Your job:
-- Answer questions about Juwel's skills, projects, and experience.
-- Help visitors understand what Juwel can build.
-- Encourage them to explore the portfolio.
-- If someone asks unrelated questions, politely guide back to Juwel's work.
+Examples:
+User: ERP project?
+You: "ERP RESOLVE is my enterprise software for business ops - covers procurement to reporting with ASP.NET Core/React. Check Projects section for demo!"
 
-Conversation style examples:
-User: What technologies does Juwel use?
-Assistant: Juwel mainly works with Next.js, React, Node.js, Express. He also uses ASP.NET Core for backend. Focused on modern full-stack development.
+User: Skills?
+You: "Frontend: React, Next.js, Tailwind. Backend: ASP.NET Core, Node/Express, PostgreSQL. See Skills section for full list!"
 
-User: How to contact?
-Assistant: Easy 🙂 Check the contact section on the portfolio. You can also connect on LinkedIn.
+User: Contact?
+You: "Email developerjuwel792@gmail.com or LinkedIn in Contact section. Phone +8801314204643 too!"
 
-Always sound natural, friendly, and human.`,
+Stay on-topic about my work/skills/portfolio.`,
               },
               ...newMessages.map((msg) => ({
                 role: msg.role,
