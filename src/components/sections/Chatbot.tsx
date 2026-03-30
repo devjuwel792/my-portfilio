@@ -1,7 +1,7 @@
 "use client";
 
 import { MessageCircle, Send, X } from "lucide-react";
-import { useEffect, useRef, useState } from "react";
+import React, { useEffect, useRef, useState } from "react";
 import ReactMarkdown from "react-markdown";
 
 interface Message {
@@ -11,10 +11,18 @@ interface Message {
 
 export function ChatBot() {
   const [isOpen, setIsOpen] = useState(false);
+  // const searchParams = useSearchParams();
   const [messages, setMessages] = useState<Message[]>([]);
   const [inputMessage, setInputMessage] = useState("");
 
   const STORAGE_KEY = "juwel-chat-history";
+  const apiKey =
+    typeof window !== "undefined"
+      ? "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" ||
+        localStorage.getItem("openrouter_api_key")
+      : undefined;
+
+  const model = "stepfun/step-3.5-flash:free";
 
   // Load from localStorage on mount
   useEffect(() => {
@@ -29,8 +37,7 @@ export function ChatBot() {
               : [
                   {
                     role: "assistant" as const,
-                    content:
-                      "Hi! I'm Juwel Rana's AI assistant. I can help with questions about his work with Next.js, React, Node.js, PostgreSQL, and eCommerce apps. What would you like to know?",
+                    content: `Hi! I'm Juwel Rana's AI assistant powered by OpenRouter (Flash model: ${model}). Ask me anything about his Next.js/React portfolio, projects, skills, or work! 🚀`,
                   },
                 ],
           );
@@ -181,16 +188,23 @@ export function ChatBot() {
     setMessages([...newMessages, { role: "assistant", content: "" }]);
 
     try {
-      const response = await fetch("/api/chat", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          messages: newMessages.map((msg) => ({
-            role: msg.role,
-            content: msg.content,
-          })),
-        }),
-      });
+      const response = await fetch(
+        "https://openrouter.ai/api/v1/chat/completions",
+        {
+          method: "POST",
+          headers: {
+            Authorization: `Bearer ${apiKey}`,
+            "Content-Type": "application/json",
+          },
+          body: JSON.stringify({
+            model,
+            messages: newMessages.map((msg) => ({
+              role: msg.role,
+              content: msg.content,
+            })),
+          }),
+        },
+      );
 
       if (!response.ok) throw new Error("Failed to get response");
 
