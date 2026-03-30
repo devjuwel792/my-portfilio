@@ -22,7 +22,7 @@ export function ChatBot() {
         localStorage.getItem("openrouter_api_key")
       : undefined;
 
-  const model = "stepfun/step-3.5-flash:free";
+  const model = "stepfun/step-3.5-flash";
 
   // Load from localStorage on mount
   useEffect(() => {
@@ -208,25 +208,14 @@ export function ChatBot() {
 
       if (!response.ok) throw new Error("Failed to get response");
 
-      const reader = response.body?.getReader();
-      const decoder = new TextDecoder();
-      let accumulatedContent = "";
+      const data = await response.json();
+      const assistantContent = data.choices[0].message.content;
 
-      if (reader) {
-        while (true) {
-          const { done, value } = await reader.read();
-          if (done) {
-            setIsLoading(false);
-            break;
-          }
-          const chunk = decoder.decode(value, { stream: true });
-          accumulatedContent += chunk;
-          setMessages([
-            ...newMessages,
-            { role: "assistant", content: accumulatedContent },
-          ]);
-        }
-      }
+      setMessages([
+        ...newMessages,
+        { role: "assistant", content: assistantContent },
+      ]);
+      setIsLoading(false);
     } catch (error) {
       console.error("Chat error:", error);
       setMessages([
