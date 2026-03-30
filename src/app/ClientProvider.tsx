@@ -24,7 +24,7 @@ function ClientProvider({ children }: { children: React.ReactNode }) {
         <FloatingShapes />
         <CursorTracker />
         <LoadingScreen isLoading={isLoading} />
-        {/* <ChatBot /> */}
+        <ChatBot />
         <GridPattern
           height={30}
           y={-1}

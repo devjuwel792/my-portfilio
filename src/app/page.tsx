@@ -38,7 +38,7 @@ export default function Home() {
         <Blogs data={blogsData} />
         <Skills data={skillsData} />
         <Contact data={contactData} />
-        <ChatBot />
+      
       </main>
     </div>
   )
