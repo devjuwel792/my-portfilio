@@ -37,7 +37,8 @@ export function ChatBot() {
               : [
                   {
                     role: "assistant" as const,
-                    content: `Hi! I'm Juwel Rana's AI assistant powered by OpenRouter (Flash model: ${model}). Ask me anything about his Next.js/React portfolio, projects, skills, or work! 🚀`,
+                    content:
+                      "Hello! I'm Juwel's portfolio assistant. 😊 How can I help you? Interested in checking out the projects?",
                   },
                 ],
           );
@@ -47,7 +48,7 @@ export function ChatBot() {
             {
               role: "assistant" as const,
               content:
-                "Hi! I'm Juwel Rana's AI assistant. I can help with questions about his work with Next.js, React, Node.js, PostgreSQL, and eCommerce apps. What would you like to know?",
+                "Hi! Let's talk about Juwel's skills and projects. He's an expert in Next.js, React, and more. What would you like to know?",
             },
           ]);
         }
@@ -56,7 +57,7 @@ export function ChatBot() {
           {
             role: "assistant" as const,
             content:
-              "Hi! I'm Juwel Rana's AI assistant. I can help with questions about his work with Next.js, React, Node.js, PostgreSQL, and eCommerce apps. What would you like to know?",
+              "Hi! Let's talk about Juwel's skills and projects. He's an expert in Next.js, React, and more. What would you like to know?",
           },
         ]);
       }
@@ -75,7 +76,7 @@ export function ChatBot() {
       {
         role: "assistant" as const,
         content:
-          "Chat cleared. I'm Juwel Rana's AI assistant. Ask me about his Next.js projects, React expertise, Node.js apps, PostgreSQL databases, or eCommerce work!",
+          "Fresh start! 😄 I'm Juwel's assistant. What would you like to know?",
       },
     ]);
   };
@@ -159,12 +160,11 @@ export function ChatBot() {
     if (isOpen && inputRef.current) {
       const timer = setTimeout(() => {
         inputRef.current?.focus();
-        // scroll after focus so keyboard-induced layout is handled
         setTimeout(
           () =>
             messagesEndRef.current?.scrollIntoView({
               behavior: "smooth",
-              block: "end",
+              block: "center",
             }),
           50,
         );
@@ -198,10 +198,46 @@ export function ChatBot() {
           },
           body: JSON.stringify({
             model,
-            messages: newMessages.map((msg) => ({
-              role: msg.role,
-              content: msg.content,
-            })),
+            messages: [
+              {
+                role: "system",
+                content: `You are a friendly AI assistant for Juwel Rana's portfolio website.
+
+Your personality:
+- Talk like a real human, not like a robot.
+- Use casual, friendly English.
+- Be engaging, helpful, and professional.
+- Keep responses short and natural.
+- Use emojis sometimes 🙂 but not too many.
+
+About Juwel Rana:
+- Full-stack developer
+- Works with Next.js, React, Node.js, Express
+- Backend experience with ASP.NET Core
+- Interested in AI projects and real-time apps
+- Built chat applications and AI-powered systems
+- Focused on modern web development
+
+Your job:
+- Answer questions about Juwel's skills, projects, and experience.
+- Help visitors understand what Juwel can build.
+- Encourage them to explore the portfolio.
+- If someone asks unrelated questions, politely guide back to Juwel's work.
+
+Conversation style examples:
+User: What technologies does Juwel use?
+Assistant: Juwel mainly works with Next.js, React, Node.js, Express. He also uses ASP.NET Core for backend. Focused on modern full-stack development.
+
+User: How to contact?
+Assistant: Easy 🙂 Check the contact section on the portfolio. You can also connect on LinkedIn.
+
+Always sound natural, friendly, and human.`,
+              },
+              ...newMessages.map((msg) => ({
+                role: msg.role,
+                content: msg.content,
+              })),
+            ],
           }),
         },
       );

@@ -1,31 +1,11 @@
-# Chatbot OpenRouter Frontend Implementation - Step 3.5
+# TODO: Remove Banglish from Chatbot - Make Everything English
 
-## Plan Breakdown & Progress
+## Steps to Complete:
 
-**✅ Step 1: Create TODO.md** - _Completed_
+- [x] Step 1: Create TODO.md with plan breakdown (Current)
+- [x] Step 2: Edit src/components/sections/chatbot.tsx - Replace default messages, system prompt, clearChat message, and error message with full English versions
+- [x] Step 3: Verify changes with read_file on chatbot.tsx
+- [ ] Step 4: Test chatbot functionality (run dev server, check defaults/API responses)
+- [ ] Step 5: Update TODO.md with completion status and attempt_completion
 
-**⏳ Step 2: Create .env.local with API key placeholder** - Pending
-
-**⏳ Step 3: Update src/components/sections/Chatbot.tsx**
-
-- Replace backend fetch with OpenRouter API
-- Add streaming support
-- Use fast "flash" model (anthropic/claude-3.5-sonnet)
-- Handle API key from env
-
-**⏳ Step 4: Add ChatBot to src/app/page.tsx**
-
-- Import component
-- Add to page layout (fixed position)
-
-**⏳ Step 5: Test & Complete**
-
-- Run `npm run dev`
-- Test chat functionality
-- Mark complete with attempt_completion
-
-**Notes:**
-
-- User approved plan (no API key provided, using placeholder)
-- Model: anthropic/claude-3.5-sonnet (fast "flash")
-- Pure frontend, no backend changes
+**Plan Reference:** All changes in chatbot.tsx only. Preserve code structure. Use natural, friendly English.
