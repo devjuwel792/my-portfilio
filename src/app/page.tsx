@@ -4,7 +4,7 @@ import Home from "./pages/Home";
 
 export const metadata: Metadata = {
   ...defaultMetadata,
-  title: `Home | ${defaultMetadata.title?.default}`,
+  title: 'Juwel Rana - Full Stack Developer | Portfolio',
   description: SITE_DESCRIPTION,
 };
 

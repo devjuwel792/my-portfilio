@@ -49,7 +49,7 @@ export const defaultMetadata: Metadata = {
         alt: `${SITE_NAME} - Full Stack Developer`,
       },
     ],
-    email: heroData.EMAIL,
+    emails: [heroData.EMAIL],
   },
   twitter: {
     card: "summary_large_image",
@@ -72,9 +72,6 @@ export const defaultMetadata: Metadata = {
   },
   verification: {
     google: "OqSF-DrltczDAlmkP--KNbtkC1LJjZw2ZcXTt__V8t4",
-  },
-  alternates: {
-    canonical: "https://juwel.vercel.app",
   },
 };
 
@@ -101,6 +98,8 @@ export const personSchema = {
     addressCountry: "BD",
   },
 };
+
+import type { IProjectData } from "./projects";
 
 export function getProjectMetadata(
   projectId: string,

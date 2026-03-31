@@ -1,4 +1,4 @@
-import ProjectDetailsComponent from "@/app/pages/ProjectDetails"; // renamed to avoid conflict
+import ProjectDetails from "@/app/pages/ProjectDetails";
 import { getProjectById, projectsData } from "@/lib/projects";
 import { defaultMetadata } from "@/lib/seo-config";
 import { Metadata } from "next";
@@ -38,7 +38,7 @@ export default function ProjectDetailPage({ params }: { params: { id: string } }
   }
   return (
     <div className="p-4 max-w-6xl mx-auto">
-      <ProjectDetailsComponent projectId={params.id} />
+      <ProjectDetails />
     </div>
   );
 }
