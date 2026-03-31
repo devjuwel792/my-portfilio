@@ -73,7 +73,7 @@ export function ProjectCard({ project }: ProjectCardProps) {
                       rel="noopener noreferrer"
                     >
                       {project.GITHUB.includes("youtube.com") ||
-                      project.GITHUB.includes("youtu.be")
+                        project.GITHUB.includes("youtu.be")
                         ? "video"
                         : "github"}{" "}
                       <ArrowUpRight size={16} />
@@ -113,7 +113,7 @@ export function ProjectCard({ project }: ProjectCardProps) {
           >
             <Image
               src={project.IMAGE}
-              alt={project.TITLE}
+              alt={`${project.TITLE} - Project screenshot by Juwel Rana`}
               fill
               quality={90}
               priority

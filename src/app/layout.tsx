@@ -1,3 +1,4 @@
+import { defaultMetadata, personSchema } from "@/lib/seo-config";
 import type { Metadata } from "next";
 import { ThemeProvider } from "next-themes";
 import { Geist, Geist_Mono } from "next/font/google";
@@ -14,10 +15,7 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
-export const metadata: Metadata = {
-  title: "Juwel Rana",
-  description: "Full Stack Developer",
-};
+export const metadata: Metadata = defaultMetadata;
 
 export default function RootLayout({
   children,
@@ -35,7 +33,13 @@ export default function RootLayout({
           enableSystem
           disableTransitionOnChange
         >
-          <ClientProvider>{children}</ClientProvider>
+          <ClientProvider>
+            <script
+              type="application/ld+json"
+              dangerouslySetInnerHTML={{ __html: JSON.stringify(personSchema) }}
+            />
+            {children}
+          </ClientProvider>
         </ThemeProvider>
       </body>
     </html>
