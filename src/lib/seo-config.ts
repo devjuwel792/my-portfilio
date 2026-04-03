@@ -71,7 +71,7 @@ export const defaultMetadata: Metadata = {
     },
   },
   verification: {
-    google: "OqSF-DrltczDAlmkP--KNbtkC1LJjZw2ZcXTt__V8t4",
+    google: "b_88D19YPd8UK3zLPS2D4iHGtkeDEVcj8TkCQFva_0A",
   },
 };
 
