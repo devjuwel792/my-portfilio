@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Juwel Rana - Resume</title>
+    <style>
+        /* CSS Reset and Base Styles */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif;
+            background-color: #e5e7eb;
+            /* Light grey background for the screen */
+            color: #111;
+            line-height: 1.4;
+            -webkit-font-smoothing: antialiased;
+            padding: 20px;
+        }
+
+        /* Container for print alignment */
+        .page-container {
+            max-width: 8.5in;
+            margin: 0 auto;
+            background-color: #fff;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+        }
+
+        /* The actual resume content area with .5in margin inside the white box */
+        .resume {
+            padding: 0.5in;
+            padding-top: .25in;
+        }
+
+        /* Header Styles */
+        header {
+            text-align: center;
+            margin-bottom: 5px;
+            margin-top: 0px;
+        }
+
+        .name {
+            font-size: 32px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            margin-bottom: 5px;
+            color: #222;
+            line-height: 1.1;
+        }
+
+        .title {
+            font-size: 16px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 8px;
+            color: #444;
+        }
+
+        .contact-info {
+            font-size: 12px;
+            color: #444;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 5px;
+            margin-bottom: 4px;
+        }
+
+        .contact-info a {
+            color: #0066cc;
+            text-decoration: none;
+        }
+
+        .contact-info a:hover {
+            text-decoration: underline;
+        }
+
+        .address {
+            font-size: 11px;
+            color: #555;
+            text-align: center;
+            margin-bottom: 12px;
+        }
+
+        /* Section Separators */
+        .divider {
+            height: 1px;
+            background-color: #000;
+            margin: 15px 0;
+            opacity: 0.8;
+        }
+
+        /* Sections */
+        section {
+            margin-bottom: 15px;
+        }
+
+        .section-title {
+            font-size: 14px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin-bottom: 10px;
+            color: #222;
+        }
+
+        /* Paragraphs */
+        p {
+            font-size: 12px;
+            text-align: justify;
+            margin-bottom: 8px;
+        }
+
+        /* Lists */
+        ul {
+            padding-left: 25px;
+            margin-bottom: 10px;
+        }
+
+        li {
+            font-size: 12px;
+            margin-bottom: 5px;
+        }
+
+        /* Technical Skills specifically */
+        .skills-list {
+            list-style-type: disc;
+        }
+
+        .skills-list strong {
+            font-weight: 600;
+            color: #333;
+        }
+
+        /* Experience and Education entries */
+        .entry {
+            margin-bottom: 15px;
+        }
+
+        .entry-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            margin-bottom: 5px;
+        }
+
+        .entry-title {
+            font-weight: 600;
+            font-size: 13px;
+            color: #222;
+        }
+
+        .entry-company {
+            font-weight: 600;
+            font-size: 13px;
+        }
+
+        .entry-title-company-wrapper {
+            display: flex;
+            gap: 8px;
+            align-items: baseline;
+            font-weight: bold;
+        }
+
+        .entry-date {
+            font-size: 12px;
+            font-weight: 600;
+            color: #444;
+        }
+
+        .entry-subtitle {
+            font-size: 12px;
+            font-style: italic;
+            color: #555;
+            margin-bottom: 6px;
+        }
+
+        /* Download Button Styles */
+        .actions-toolbar {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .btn-download {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 12px 24px;
+            background-color: #0f172a;
+            color: white;
+            font-size: 16px;
+            font-weight: 600;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            transition: background-color 0.2s ease, transform 0.1s ease;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        .btn-download:hover {
+            background-color: #1e293b;
+        }
+
+        .btn-download:active {
+            transform: scale(0.98);
+        }
+
+        .btn-download svg {
+            width: 20px;
+            height: 20px;
+            fill: currentColor;
+        }
+
+        /* Print settings */
+        @media print {
+            body {
+                background-color: white;
+                padding: 0;
+            }
+
+            .page-container {
+                box-shadow: none;
+                max-width: 100%;
+                margin: 0;
+            }
+
+            .actions-toolbar {
+                display: none;
+            }
+
+            @page {
+                size: A4;
+                margin: 0.4in 0.5in;
+                /* Use @page margin to ensure every printed page (including page 2) has margins */
+            }
+
+            .resume {
+                padding: 0 !important; /* Let @page margin handle the spacing for print */
+            }
+
+            /* Add some explicit space if printed abruptly without margins */
+            .page-container {
+                padding-top: 0;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Non-print toolbar -->
+    <div class="actions-toolbar">
+        <button class="btn-download" onclick="window.print()">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                <path d="M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z" />
+            </svg>
+            Download / Print Resume (A4)
+        </button>
+    </div>
+
+    <!-- Resume Start -->
+    <div class="page-container">
+        <div class="resume">
+            <header>
+                <div class="name">Juwel Rana</div>
+                <div class="title">Full Stack Web Developer</div>
+
+                <div class="contact-info ">
+                    <span><a href="mailto:developerjuwel792@gmail.com">developerjuwel792@gmail.com</a></span>
+                    <span>|</span>
+                    <span>+8801314204643</span>
+                    <span>|</span>
+                    <span><a href="https://linkedin.com/in/dev-juwel"
+                            target="_blank">linkedin.com/in/dev-juwel</a></span>
+                    <span>|</span>
+                    <span><a href="https:juwel.vercel.app" target="_blank">juwel.vercel.app</a></span>
+                    <span>|</span>
+                    <span><a href="https://github.com/devjuwel792" target="_blank">github.com/devjuwel792</a></span>
+                </div>
+
+                <div class="address">
+                    Khilkhet Dhaka, Bangladesh
+                </div>
+            </header>
+
+            <div class="divider"></div>
+
+            <section>
+                <h2 class="section-title">SUMMARY</h2>
+                <p>
+                    I'm a passionate Full Stack Web Developer with 2+ years of experience in building functional,
+                    user-friendly web applications. I specialize in Express.js, React.js, Next.js, .NET Core, ASP.NET
+                    Core, and PostgreSQL, with a strong foundation in both frontend and backend technologies. I enjoy
+                    creating seamless user experiences and efficient server-side solutions, and I'm always eager to
+                    learn new technologies and take on challenging projects.
+                </p>
+            </section>
+
+            <div class="divider"></div>
+
+            <section>
+                <h2 class="section-title">WORK EXPERIENCE</h2>
+
+                <div class="entry">
+                    <div class="entry-header">
+                        <div class="entry-title-company-wrapper">
+                            <span class="entry-title">Frontend Developer</span>
+                            <span style="color: #666;">|</span>
+                            <span class="entry-company">Join Venture AI</span>
+                        </div>
+                        <span class="entry-date">Sep 2025 &ndash; Present</span>
+                    </div>
+                    <ul>
+                        <li>Built responsive, user-friendly interfaces using modern UI practices (React, Next.js,
+                            Tailwind CSS).</li>
+                        <li>Developed and maintained frontend for course selling and e-commerce websites including
+                            product pages, cart, and checkout flows.</li>
+                        <li>Integrated REST APIs for dynamic data and collaborated with backend teams to implement new
+                            features.</li>
+                        <li>Worked on authentication pages and dashboards, fixing bugs and optimizing UI performance.
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="entry">
+                    <div class="entry-header">
+                        <div class="entry-title-company-wrapper">
+                            <span class="entry-title">Full Stack Web Developer</span>
+                            <span style="color: #666;">|</span>
+                            <span class="entry-company">Starsoft Ltd</span>
+                        </div>
+                        <span class="entry-date">Jan 2025 &ndash; Sep 2025</span>
+                    </div>
+                    <ul>
+                        <li>Created sophisticated Point of Sale (POS) and e-commerce software with React.js for dynamic
+                            front-end interfaces and .NET Core for back-end API development.</li>
+                        <li>Designed and implemented RESTful APIs that support real-time transaction processing, fully
+                            integrated with PostgreSQL.</li>
+                        <li>Improved user experience using React Query, resulting in a 35% increase in POS system
+                            application responsiveness.</li>
+                        <li>Collaborated transparently with cross-functional teams to integrate inventory systems and
+                            third-party payment gateways.</li>
+                    </ul>
+                </div>
+
+                <div class="entry">
+                    <div class="entry-header">
+                        <div class="entry-title-company-wrapper">
+                            <span class="entry-title">Full Stack Web Developer</span>
+                            <span style="color: #666;">|</span>
+                            <span class="entry-company">SoftTask</span>
+                        </div>
+                        <span class="entry-date">Feb 2024 &ndash; Dec 2024</span>
+                    </div>
+                    <ul>
+                        <li>Using C#, ASP.NET Core, and React.js, developed and maintained scalable enterprise and
+                            hospitality web applications.</li>
+                        <li>Closely collaborated with product managers and designers to provide dependable back-end
+                            solutions and user-friendly interfaces.</li>
+                    </ul>
+                </div>
+            </section>
+
+            <div class="divider"></div>
+
+            <section>
+                <h2 class="section-title">EDUCATION</h2>
+
+                <div class="entry">
+                    <div class="entry-header">
+                        <span class="entry-title">Bachelor of Science in Computer Science and Engineering</span>
+                        <span class="entry-date">2025 &ndash; Present</span>
+                    </div>
+                    <div class="entry-subtitle">Northern University Bangladesh, Dhaka, Bangladesh</div>
+
+                </div>
+
+                <div class="entry">
+                    <div class="entry-header">
+                        <span class="entry-title">Diploma in Engineering (Computer Technology)</span>
+
+                        <span class="entry-date">2019 &ndash; 2023</span>
+                    </div>
+                    <div class="entry-header">
+                        <div class="entry-subtitle">Dinajpur Polytechnic Institute, Dinajpur, Bangladesh</div>
+                        <span class="entry-date" style="font-weight: bold;">3.80 / 4.00</span>
+                    </div>
+
+
+                </div>
+            </section>
+
+            <div class="divider"></div>
+
+            <section>
+                <h2 class="section-title">PROJECTS</h2>
+                <ul>
+                    <li><strong>Sakeena Institute Website:</strong> A modern educational platform for Islamic psychology
+                        and online courses built with Next.js, Tailwind CSS, and RTK Query. Features course listings,
+                        instructor profiles, and enrollment workflows.</li>
+                    <li><strong>Centralized Inventory & Multi-Channel Sales System:</strong> A full-stack PERN
+                        (PostgreSQL, Express, React, Node.js) ERP solution tracking complex product lifecycles,
+                        real-time sales analytics, and automated purchasing.</li>
+                    <li><strong>ERP RESOLVE Software:</strong> An enterprise ERP solution built with ASP.NET Core and
+                        React.js for managing end-to-end business operations across finance, procurement, sales, and
+                        manufacturing.</li>
+                    <li><strong>Retail ERP Dashboard System:</strong> A collaborative project focusing on backend
+                        development with ASP.NET Core and PostgreSQL, developing scalable APIs for sales and inventory
+                        tracking.</li>
+                </ul>
+            </section>
+
+            <div class="divider"></div>
+
+            <section>
+                <h2 class="section-title">SKILLS</h2>
+                <ul class="skills-list">
+                    <li><strong>Front-End Development:</strong> JavaScript (ES6), TypeScript, React.js, Next.js,
+                        Bootstrap, Tailwind CSS, Sass, React Redux Toolkit, Context API</li>
+                    <li><strong>Back-End Development:</strong> Node.js, C#, Express, Prisma, ASP.NET Core, Entity
+                        Framework Core, RESTful APIs</li>
+                    <li><strong>Database Management:</strong> PostgreSQL, MongoDB</li>
+                    <li><strong>Version & Tools:</strong> Git, GitHub, GitLab</li>
+                </ul>
+            </section>
+
+        </div>
+    </div>
+
+</body>
+
+</html>

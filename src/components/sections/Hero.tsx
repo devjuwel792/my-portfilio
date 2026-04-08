@@ -93,6 +93,14 @@ export function Hero({ data }: { data: HeaderData }) {
             Resume
           </MovingElement>
           <MovingElement
+            className="inline-flex justify-center items-center bg-primary/10 hover:bg-button-primary-hover hover:text-white disabled:opacity-50 shadow-sm hover:shadow-md px-4 py-2 rounded-md focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring h-9 font-medium text-secondary-foreground text-sm whitespace-nowrap transition-all duration-300 disabled:pointer-events-none"
+            change={() => handleChange("/resume.html")}
+            toChange={false}
+            ariaLabel="View my CV"
+          >
+            View my CV
+          </MovingElement>
+          <MovingElement
             className="inline-flex justify-center items-center bg-primary/10  hover:bg-button-primary-hover hover:text-white disabled:opacity-50 shadow-sm hover:shadow-md  border-input px-4 py-2 rounded-md focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring h-9 font-medium text-secondary-foreground text-sm whitespace-nowrap transition-all duration-300 disabled:pointer-events-none"
             change={() => setShowCalendly(true)}
             toChange={false}
