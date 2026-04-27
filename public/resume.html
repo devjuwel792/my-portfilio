@@ -241,7 +241,8 @@
             }
 
             .resume {
-                padding: 0 !important; /* Let @page margin handle the spacing for print */
+                padding: 0 !important;
+                /* Let @page margin handle the spacing for print */
             }
 
             /* Add some explicit space if printed abruptly without margins */
@@ -256,182 +257,292 @@
 
     <!-- Non-print toolbar -->
     <div class="actions-toolbar">
-        <button class="btn-download" onclick="window.print()">
+        <button class="btn-download" id="print-btn" onclick="window.print()">
             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
                 <path d="M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z" />
             </svg>
-            Download / Print Resume (A4)
+            <span id="print-btn-label"></span>
         </button>
     </div>
 
     <!-- Resume Start -->
     <div class="page-container">
-        <div class="resume">
-            <header>
-                <div class="name">Juwel Rana</div>
-                <div class="title">Full Stack Web Developer</div>
-
-                <div class="contact-info ">
-                    <span><a href="mailto:developerjuwel792@gmail.com">developerjuwel792@gmail.com</a></span>
-                    <span>|</span>
-                    <span>+8801314204643</span>
-                    <span>|</span>
-                    <span><a href="https://linkedin.com/in/dev-juwel"
-                            target="_blank">linkedin.com/in/dev-juwel</a></span>
-                    <span>|</span>
-                    <span><a href="https:juwel.vercel.app" target="_blank">https://juwel.vercel.app</a></span>
-                    <span>|</span>
-                    <span><a href="https://github.com/devjuwel792" target="_blank">github.com/devjuwel792</a></span>
-                </div>
-
-                <div class="address">
-                    Khilkhet Dhaka, Bangladesh
-                </div>
-            </header>
-
-            <div class="divider"></div>
-
-            <section>
-                <h2 class="section-title">SUMMARY</h2>
-                <p>
-                    I'm a passionate Full Stack Web Developer with 2+ years of experience in building functional,
-                    user-friendly web applications. I specialize in Express.js, React.js, Next.js, .NET Core, ASP.NET
-                    Core, and PostgreSQL, with a strong foundation in both frontend and backend technologies. I enjoy
-                    creating seamless user experiences and efficient server-side solutions, and I'm always eager to
-                    learn new technologies and take on challenging projects.
-                </p>
-            </section>
-
-            <div class="divider"></div>
-
-            <section>
-                <h2 class="section-title">WORK EXPERIENCE</h2>
-
-                <div class="entry">
-                    <div class="entry-header">
-                        <div class="entry-title-company-wrapper">
-                            <span class="entry-title">Frontend Developer</span>
-                            <span style="color: #666;">|</span>
-                            <span class="entry-company">Join Venture AI</span>
-                        </div>
-                        <span class="entry-date">Sep 2025 &ndash; Present</span>
-                    </div>
-                    <ul>
-                        <li>Built responsive, user-friendly interfaces using modern UI practices (React, Next.js,
-                            Tailwind CSS).</li>
-                        <li>Developed and maintained frontend for course selling and e-commerce websites including
-                            product pages, cart, and checkout flows.</li>
-                        <li>Integrated REST APIs for dynamic data and collaborated with backend teams to implement new
-                            features.</li>
-                        <li>Worked on authentication pages and dashboards, fixing bugs and optimizing UI performance.
-                        </li>
-                    </ul>
-                </div>
-
-                <div class="entry">
-                    <div class="entry-header">
-                        <div class="entry-title-company-wrapper">
-                            <span class="entry-title">Full Stack Web Developer</span>
-                            <span style="color: #666;">|</span>
-                            <span class="entry-company">Starsoft Ltd</span>
-                        </div>
-                        <span class="entry-date">Jan 2025 &ndash; Sep 2025</span>
-                    </div>
-                    <ul>
-                        <li>Created sophisticated Point of Sale (POS) and e-commerce software with React.js for dynamic
-                            front-end interfaces and .NET Core for back-end API development.</li>
-                        <li>Designed and implemented RESTful APIs that support real-time transaction processing, fully
-                            integrated with PostgreSQL.</li>
-                        <li>Improved user experience using React Query, resulting in a 35% increase in POS system
-                            application responsiveness.</li>
-                        <li>Collaborated transparently with cross-functional teams to integrate inventory systems and
-                            third-party payment gateways.</li>
-                    </ul>
-                </div>
-
-                <div class="entry">
-                    <div class="entry-header">
-                        <div class="entry-title-company-wrapper">
-                            <span class="entry-title">Full Stack Web Developer</span>
-                            <span style="color: #666;">|</span>
-                            <span class="entry-company">SoftTask</span>
-                        </div>
-                        <span class="entry-date">Feb 2024 &ndash; Dec 2024</span>
-                    </div>
-                    <ul>
-                        <li>Using C#, ASP.NET Core, and React.js, developed and maintained scalable enterprise and
-                            hospitality web applications.</li>
-                        <li>Closely collaborated with product managers and designers to provide dependable back-end
-                            solutions and user-friendly interfaces.</li>
-                    </ul>
-                </div>
-            </section>
-
-            <div class="divider"></div>
-
-            <section>
-                <h2 class="section-title">EDUCATION</h2>
-
-                <div class="entry">
-                    <div class="entry-header">
-                        <span class="entry-title">Bachelor of Science in Computer Science and Engineering</span>
-                        <span class="entry-date">2025 &ndash; Present</span>
-                    </div>
-                    <div class="entry-subtitle">Northern University Bangladesh, Dhaka, Bangladesh</div>
-
-                </div>
-
-                <div class="entry">
-                    <div class="entry-header">
-                        <span class="entry-title">Diploma in Engineering (Computer Technology)</span>
-
-                        <span class="entry-date">2019 &ndash; 2023</span>
-                    </div>
-                    <div class="entry-header">
-                        <div class="entry-subtitle">Dinajpur Polytechnic Institute, Dinajpur, Bangladesh</div>
-                        <span class="entry-date" style="font-weight: bold;">3.80 / 4.00</span>
-                    </div>
-
-
-                </div>
-            </section>
-
-            <div class="divider"></div>
-
-            <section>
-                <h2 class="section-title">PROJECTS</h2>
-                <ul>
-                    <li><strong>Sakeena Institute Website:</strong> A modern educational platform for Islamic psychology
-                        and online courses built with Next.js, Tailwind CSS, and RTK Query. Features course listings,
-                        instructor profiles, and enrollment workflows.</li>
-                    <li><strong>Centralized Inventory & Multi-Channel Sales System:</strong> A full-stack PERN
-                        (PostgreSQL, Express, React, Node.js) ERP solution tracking complex product lifecycles,
-                        real-time sales analytics, and automated purchasing.</li>
-                    <li><strong>ERP RESOLVE Software:</strong> An enterprise ERP solution built with ASP.NET Core and
-                        React.js for managing end-to-end business operations across finance, procurement, sales, and
-                        manufacturing.</li>
-                    <li><strong>Retail ERP Dashboard System:</strong> A collaborative project focusing on backend
-                        development with ASP.NET Core and PostgreSQL, developing scalable APIs for sales and inventory
-                        tracking.</li>
-                </ul>
-            </section>
-
-            <div class="divider"></div>
-
-            <section>
-                <h2 class="section-title">SKILLS</h2>
-                <ul class="skills-list">
-                    <li><strong>Front-End Development:</strong> JavaScript (ES6), TypeScript, React.js, Next.js,
-                        Bootstrap, Tailwind CSS, Sass, React Redux Toolkit, Context API</li>
-                    <li><strong>Back-End Development:</strong> Node.js, C#, Express, Prisma, ASP.NET Core, Entity
-                        Framework Core, RESTful APIs</li>
-                    <li><strong>Database Management:</strong> PostgreSQL, MongoDB</li>
-                    <li><strong>Version & Tools:</strong> Git, GitHub, GitLab</li>
-                </ul>
-            </section>
-
+        <div class="resume" id="resume-root">
         </div>
     </div>
+
+    <script>
+        const resumeData = {
+            pageTitle: "Juwel Rana - Resume",
+            printButtonLabel: "Download / Print Resume (A4)",
+            sectionTitles: {
+                summary: "SUMMARY",
+                experience: "WORK EXPERIENCE",
+                education: "EDUCATION",
+                projects: "PROJECTS",
+                skills: "SKILLS"
+            },
+            header: {
+                name: "Juwel Rana",
+                title: "Full Stack Web Developer",
+                address: "Khilkhet Dhaka, Bangladesh",
+                contacts: [
+                    { label: "developerjuwel792@gmail.com", href: "mailto:developerjuwel792@gmail.com" },
+                    { label: "+8801314204643" },
+                    { label: "linkedin.com/in/dev-juwel", href: "https://linkedin.com/in/dev-juwel" },
+                    { label: "https://juwel.vercel.app", href: "https://juwel.vercel.app" },
+                    { label: "github.com/devjuwel792", href: "https://github.com/devjuwel792" }
+                ]
+            },
+            summary:
+                "I am a full stack web developer with 2+ years of experience building fast, reliable web products. I work with React, Next.js, Node.js, ASP.NET Core, and PostgreSQL, and I focus on clean code, real user needs, and practical business impact.",
+            experience: [
+                {
+                    role: "Frontend Developer",
+                    company: "Join Venture AI",
+                    date: "Sep 2025 - Present",
+                    bullets: [
+                        "Build and maintain responsive interfaces with React, Next.js, and Tailwind CSS for course and e-commerce platforms.",
+                        "Integrated REST APIs and worked closely with backend developers to deliver new features on time.",
+                        "Improved authentication flows and dashboard performance by fixing UI issues and reducing unnecessary re-renders."
+                    ]
+                },
+                {
+                    role: "Full Stack Web Developer",
+                    company: "Starsoft Ltd",
+                    date: "Jan 2025 - Sep 2025",
+                    bullets: [
+                        "Developed POS and e-commerce solutions using React.js on the frontend and .NET Core on the backend.",
+                        "Designed RESTful APIs for real-time transaction workflows and integrated them with PostgreSQL.",
+                        "Used React Query to optimize data fetching and improved POS application responsiveness by around 35%.",
+                        "Collaborated with product, design, and operations teams to connect inventory modules and payment gateways."
+                    ]
+                },
+                {
+                    role: "Full Stack Web Developer",
+                    company: "SoftTask",
+                    date: "Feb 2024 - Dec 2024",
+                    bullets: [
+                        "Built and maintained enterprise and hospitality web applications using C#, ASP.NET Core, and React.js.",
+                        "Partnered with product managers and designers to ship dependable backend services and intuitive interfaces."
+                    ]
+                }
+            ],
+            education: [
+                {
+                    degree: "Bachelor of Science in Computer Science and Engineering",
+                    date: "2025 - Present",
+                    institute: "Northern University Bangladesh, Dhaka, Bangladesh"
+                },
+                {
+                    degree: "Diploma in Engineering (Computer Technology)",
+                    date: "2019 - 2023",
+                    institute: "Dinajpur Polytechnic Institute, Dinajpur, Bangladesh",
+                    gpa: "3.80 / 4.00"
+                }
+            ],
+            projects: [
+                {
+                    name: "Sakeena Institute Website",
+                    description:
+                        "Built a modern learning platform for Islamic psychology and online courses using Next.js, Tailwind CSS, and RTK Query, including course browsing, instructor profiles, and smooth enrollment flows."
+                },
+                {
+                    name: "Centralized Inventory & Multi-Channel Sales System",
+                    description:
+                        "Developed a full-stack PERN ERP solution to manage product lifecycles, track multi-channel sales in real time, and automate purchasing decisions."
+                },
+                {
+                    name: "Retail ERP Dashboard System",
+                    description:
+                        "Contributed to backend architecture using ASP.NET Core and PostgreSQL, building scalable APIs for sales reporting and inventory tracking in a retail ERP dashboard."
+                }
+            ],
+            skills: [
+                {
+                    category: "Front-End Development",
+                    items: "JavaScript (ES6), TypeScript, React.js, Next.js, Tailwind CSS, Bootstrap, Sass, Redux Toolkit, Context API"
+                },
+                {
+                    category: "Back-End Development",
+                    items: "Node.js, Express.js, C#, ASP.NET Core, Prisma, Entity Framework Core, RESTful APIs"
+                },
+                {
+                    category: "Database Management",
+                    items: "PostgreSQL, MongoDB"
+                },
+                {
+                    category: "Version & Tools",
+                    items: "Git, GitHub, GitLab, Postman, VS Code"
+                }
+            ]
+        };
+
+        const makeElement = (tag, className, text) => {
+            const el = document.createElement(tag);
+            if (className) {
+                el.className = className;
+            }
+            if (typeof text === "string") {
+                el.textContent = text;
+            }
+            return el;
+        };
+
+        const addDivider = (root) => {
+            root.appendChild(makeElement("div", "divider"));
+        };
+
+        const renderHeader = (root) => {
+            const header = makeElement("header");
+            header.appendChild(makeElement("div", "name", resumeData.header.name));
+            header.appendChild(makeElement("div", "title", resumeData.header.title));
+
+            const contactInfo = makeElement("div", "contact-info");
+            resumeData.header.contacts.forEach((contact, index) => {
+                const wrapper = makeElement("span");
+                if (contact.href) {
+                    const link = makeElement("a", "", contact.label);
+                    link.href = contact.href;
+                    link.target = "_blank";
+                    link.rel = "noopener noreferrer";
+                    wrapper.appendChild(link);
+                } else {
+                    wrapper.textContent = contact.label;
+                }
+
+                contactInfo.appendChild(wrapper);
+
+                if (index < resumeData.header.contacts.length - 1) {
+                    contactInfo.appendChild(makeElement("span", "", "|"));
+                }
+            });
+
+            header.appendChild(contactInfo);
+            header.appendChild(makeElement("div", "address", resumeData.header.address));
+            root.appendChild(header);
+        };
+
+        const renderSummary = (root) => {
+            const section = makeElement("section");
+            section.appendChild(makeElement("h2", "section-title", resumeData.sectionTitles.summary));
+            section.appendChild(makeElement("p", "", resumeData.summary));
+            root.appendChild(section);
+        };
+
+        const renderExperience = (root) => {
+            const section = makeElement("section");
+            section.appendChild(makeElement("h2", "section-title", resumeData.sectionTitles.experience));
+
+            resumeData.experience.forEach((job) => {
+                const entry = makeElement("div", "entry");
+                const header = makeElement("div", "entry-header");
+                const titleCompany = makeElement("div", "entry-title-company-wrapper");
+
+                titleCompany.appendChild(makeElement("span", "entry-title", job.role));
+                const separator = makeElement("span", "", "|");
+                separator.style.color = "#666";
+                titleCompany.appendChild(separator);
+                titleCompany.appendChild(makeElement("span", "entry-company", job.company));
+
+                header.appendChild(titleCompany);
+                header.appendChild(makeElement("span", "entry-date", job.date));
+                entry.appendChild(header);
+
+                const bulletList = makeElement("ul");
+                job.bullets.forEach((bullet) => {
+                    bulletList.appendChild(makeElement("li", "", bullet));
+                });
+                entry.appendChild(bulletList);
+
+                section.appendChild(entry);
+            });
+
+            root.appendChild(section);
+        };
+
+        const renderEducation = (root) => {
+            const section = makeElement("section");
+            section.appendChild(makeElement("h2", "section-title", resumeData.sectionTitles.education));
+
+            resumeData.education.forEach((item) => {
+                const entry = makeElement("div", "entry");
+                const header = makeElement("div", "entry-header");
+                header.appendChild(makeElement("span", "entry-title", item.degree));
+                header.appendChild(makeElement("span", "entry-date", item.date));
+                entry.appendChild(header);
+
+                if (item.gpa) {
+                    const secondHeader = makeElement("div", "entry-header");
+                    secondHeader.appendChild(makeElement("div", "entry-subtitle", item.institute));
+                    const gpa = makeElement("span", "entry-date", item.gpa);
+                    gpa.style.fontWeight = "bold";
+                    secondHeader.appendChild(gpa);
+                    entry.appendChild(secondHeader);
+                } else {
+                    entry.appendChild(makeElement("div", "entry-subtitle", item.institute));
+                }
+
+                section.appendChild(entry);
+            });
+
+            root.appendChild(section);
+        };
+
+        const renderProjects = (root) => {
+            const section = makeElement("section");
+            section.appendChild(makeElement("h2", "section-title", resumeData.sectionTitles.projects));
+
+            const projectList = makeElement("ul");
+            resumeData.projects.forEach((project) => {
+                const item = makeElement("li");
+                const title = makeElement("strong", "", `${project.name}:`);
+                item.appendChild(title);
+                item.appendChild(document.createTextNode(` ${project.description}`));
+                projectList.appendChild(item);
+            });
+
+            section.appendChild(projectList);
+            root.appendChild(section);
+        };
+
+        const renderSkills = (root) => {
+            const section = makeElement("section");
+            section.appendChild(makeElement("h2", "section-title", resumeData.sectionTitles.skills));
+
+            const skillsList = makeElement("ul", "skills-list");
+            resumeData.skills.forEach((skill) => {
+                const item = makeElement("li");
+                const category = makeElement("strong", "", `${skill.category}:`);
+                item.appendChild(category);
+                item.appendChild(document.createTextNode(` ${skill.items}`));
+                skillsList.appendChild(item);
+            });
+
+            section.appendChild(skillsList);
+            root.appendChild(section);
+        };
+
+        const initResume = () => {
+            document.title = resumeData.pageTitle;
+            document.getElementById("print-btn-label").textContent = resumeData.printButtonLabel;
+
+            const root = document.getElementById("resume-root");
+            renderHeader(root);
+            addDivider(root);
+            renderSummary(root);
+            addDivider(root);
+            renderExperience(root);
+            addDivider(root);
+            renderEducation(root);
+            addDivider(root);
+            renderProjects(root);
+            addDivider(root);
+            renderSkills(root);
+        };
+
+        initResume();
+    </script>
 
 </body>
 
