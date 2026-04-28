@@ -295,7 +295,7 @@
                 ]
             },
             summary:
-                "I am a full stack web developer with 2+ years of experience building fast, reliable web products. I work with React, Next.js, Node.js, ASP.NET Core, and PostgreSQL, and I focus on clean code, real user needs, and practical business impact.",
+                "I am a full stack web developer with 2+ years of experience building fast, reliable web products. I work with ASP.NET Core, MS SQL Sever, React, Next.js, Node.js,  and PostgreSQL, and I focus on clean code, real user needs, and practical business impact.",
             experience: [
                 {
                     role: "Frontend Developer",
@@ -369,7 +369,7 @@
                 },
                 {
                     category: "Database Management",
-                    items: "PostgreSQL, MongoDB"
+                    items: "PostgreSQL, Microsoft SQL Server"
                 },
                 {
                     category: "Version & Tools",
@@ -532,13 +532,15 @@
             addDivider(root);
             renderSummary(root);
             addDivider(root);
-            renderExperience(root);
-            addDivider(root);
             renderEducation(root);
+            addDivider(root);
+            renderSkills(root);
             addDivider(root);
             renderProjects(root);
             addDivider(root);
-            renderSkills(root);
+
+            renderExperience(root);
+
         };
 
         initResume();
