@@ -97,7 +97,7 @@ export default function Hero({ onNavigate }: HeroProps) {
           </motion.p>
 
           {/* Heading — each line staggers in */}
-          <h1 className="display-font text-5xl md:text-6xl font-semibold leading-[1.08] mb-6 tracking-tight overflow-hidden">
+          <h1 className="display-font text-5xl md:text-6xl  leading-[1.08] mb-6 tracking-tight overflow-hidden">
             <motion.span
               className="block"
               initial={{ opacity: 0, y: 40 }}
@@ -107,12 +107,12 @@ export default function Hero({ onNavigate }: HeroProps) {
               I build digital
             </motion.span>
             <motion.span
-              className="block grad-text"
+              className="block"
               initial={{ opacity: 0, y: 40 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.7, ease: [0.22, 1, 0.36, 1], delay: 0.32 }}
             >
-              experiences
+              <span className="grad-text"> experiences </span>   that{" "}
             </motion.span>
             <motion.span
               className="block"
@@ -120,7 +120,7 @@ export default function Hero({ onNavigate }: HeroProps) {
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.7, ease: [0.22, 1, 0.36, 1], delay: 0.44 }}
             >
-              that{" "}
+
               <span className="grad-text">inspire</span>
             </motion.span>
           </h1>
@@ -173,7 +173,7 @@ export default function Hero({ onNavigate }: HeroProps) {
           animate={{ opacity: 1, scale: 1 }}
           transition={{ duration: 1, ease: [0.22, 1, 0.36, 1], delay: 0.15 }}
         >
-       
+
 
           {/* Floating Info Card */}
           <motion.div
