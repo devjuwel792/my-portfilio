@@ -28,17 +28,17 @@ export default function Header({ activeSection, onNavigate }: HeaderProps) {
     <header className="max-w-7xl mx-auto flex justify-between py-6">
       {/* Brand Logo & Name */}
       <div className="flex items-center gap-3">
-        <div 
-          onClick={() => handleLinkClick("home")} 
+        <div
+          onClick={() => handleLinkClick("home")}
           className="lg:hidden w-9 h-9 rounded-lg bg-gradient-to-br from-violet-500 to-fuchsia-500 flex items-center justify-center font-bold text-sm select-none cursor-pointer"
         >
           SS
         </div>
-        <span 
-          onClick={() => handleLinkClick("home")} 
+        <span
+          onClick={() => handleLinkClick("home")}
           className="font-semibold tracking-[0.15em] text-sm cursor-pointer hover:opacity-85 select-none"
         >
-          SABBIR HOSSAIN
+          JUWEL RANA
         </span>
       </div>
 
@@ -66,7 +66,7 @@ export default function Header({ activeSection, onNavigate }: HeaderProps) {
 
       {/* CTA Button & Mobile Menu Toggle */}
       <div className="flex items-center gap-4">
-        <button 
+        <button
           onClick={() => handleLinkClick("contact")}
           className="glass flex items-center gap-2 pl-5 pr-1.5 py-1.5 rounded-full text-xs font-semibold hover:bg-white/5 transition group"
         >

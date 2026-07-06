@@ -104,7 +104,7 @@ export default function Hero({ onNavigate }: HeroProps) {
       </motion.div>
 
       {/* Main grid */}
-      <div className="relative z-10 w-7xl mx-auto ">
+      <div className="relative z-10 max-w-7xl w-full mx-auto ">
         {/* Left Content */}
         <div className="grid lg:grid-cols-2 gap-10 items-center pt-2 pb-16">
 
@@ -327,10 +327,7 @@ export default function Hero({ onNavigate }: HeroProps) {
         <StatsBar />
       </div>
 
-      {/* Tech Stack */}
-      {/* <div className="relative hidden md:block z-10">
-        <TechStack />
-      </div> */}
+      <div className="block sm:hidden"></div>
     </section>
   );
 }
