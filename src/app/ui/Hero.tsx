@@ -9,6 +9,10 @@ import Header from "./Header";
 import ShinyText from "./reactbits/ShinyText";
 import BlurText from "./reactbits/BlurText";
 import RotatingText from "./reactbits/RotatingText";
+import GradientText from "@/components/GradientText";
+import AnimatedContent from "@/components/AnimatedContent";
+import GlassSurface from "@/components/GlassSurface";
+import Magnet from "@/components/Magnet";
 
 interface HeroProps {
   onNavigate: (sectionId: string) => void;
