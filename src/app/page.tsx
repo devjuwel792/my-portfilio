@@ -4,7 +4,7 @@ import PortfolioHome from "@/app/ui/PortfolioHome";
 
 export const metadata: Metadata = {
   ...defaultMetadata,
-  title: "Sabbir Hossain | Full Stack Developer",
+  title: "Juwel Rana | Full Stack Developer",
   description: SITE_DESCRIPTION,
 };
 

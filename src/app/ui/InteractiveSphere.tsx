@@ -121,25 +121,4 @@ function SphereScene() {
   );
 }
 
-export default function InteractiveSphere() {
-  return (
-    <div className="w-full h-[420px] md:h-[560px] relative select-none">
-      {/* Ambient glow under canvas */}
-      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[360px] h-[360px] bg-purple-600/20 rounded-full blur-[110px] pointer-events-none" />
-      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[240px] h-[240px] bg-fuchsia-600/12 rounded-full blur-[80px] pointer-events-none" />
 
-      <Canvas
-        camera={{ position: [0, 0, 5.8], fov: 42 }}
-        gl={{ antialias: true, alpha: true }}
-        dpr={[1, 1.5]}
-      >
-        <ambientLight intensity={0.5} />
-        <pointLight position={[5, 5, 5]} intensity={2.0} color="#c084fc" />
-        <pointLight position={[-5, -4, 3]} intensity={1.0} color="#6366f1" />
-        <pointLight position={[0, 0, 3.5]} intensity={1.4} color="#f472b6" />
-        <directionalLight position={[0, 8, 0]} intensity={0.4} />
-        <SphereScene />
-      </Canvas>
-    </div>
-  );
-}
