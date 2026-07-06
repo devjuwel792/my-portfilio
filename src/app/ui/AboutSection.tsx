@@ -144,10 +144,10 @@ export default function AboutSection() {
                     <div className="glass-card rounded-xl p-5 hover:border-violet-500/20 transition-all duration-300">
                       <div className="flex flex-wrap justify-between items-start gap-2 mb-3">
                         <div>
-                          <h4 className="font-semibold text-sm text-white group-hover:text-violet-400 transition-colors">
+                          <h4 className="font-semibold text-sm bg-gradient-to-r from-violet-400 to-fuchsia-400 bg-clip-text text-transparent">
                             {exp.role}
                           </h4>
-                          <p className="text-xs text-gray-400 font-medium">{exp.company}</p>
+                          <p className="text-xs font-medium bg-gradient-to-r from-cyan-400 to-blue-400 bg-clip-text text-transparent">{exp.company}</p>
                         </div>
                         <div className="flex flex-col items-end text-[10px] text-gray-500">
                           <span className="flex items-center gap-1"><Calendar size={10} /> {exp.duration}</span>

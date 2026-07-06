@@ -6,6 +6,7 @@ type BlurTextProps = {
   text?: string;
   delay?: number;
   className?: string;
+  spanClassName?: string;
   animateBy?: "words" | "letters";
   direction?: "top" | "bottom";
   threshold?: number;
@@ -34,6 +35,7 @@ export default function BlurText({
   text = "",
   delay = 200,
   className = "",
+  spanClassName = "",
   animateBy = "words",
   direction = "top",
   threshold = 0.1,
@@ -105,6 +107,7 @@ export default function BlurText({
         return (
           <motion.span
             key={index}
+            className={spanClassName}
             initial={fromSnapshot}
             animate={inView ? animateKeyframes : fromSnapshot}
             transition={spanTransition}
