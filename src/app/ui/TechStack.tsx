@@ -133,7 +133,7 @@ export default function TechStack() {
   return (
     <motion.section
       ref={sectionRef}
-      className="glass-card rounded-2xl max-w-7xl mx-auto py-6 md:py-7 mb-10 overflow-hidden"
+      className="glass-card rounded-2xl lg:max-w-7xl mx-auto py-6 md:py-7 mb-10 overflow-hidden"
       initial={{ opacity: 0, y: 24 }}
       animate={isInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 24 }}
       transition={{ duration: 0.6 }}

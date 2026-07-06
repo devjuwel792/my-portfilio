@@ -23,7 +23,7 @@ export default function StatsBar() {
 
   return (
     <motion.section
-      className="glass-card rounded-2xl max-w-7xl mx-auto px-6 lg:px-24 py-6 md:px-8 md:py-7 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-8 items-center mb-6"
+      className="glass-card rounded-2xl lg:max-w-7xl mx-auto px-6 lg:px-24 py-6 md:px-8 md:py-7 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-8 items-center mb-6"
       variants={containerVariants}
       initial="hidden"
       whileInView="visible"

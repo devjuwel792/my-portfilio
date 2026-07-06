@@ -1,13 +1,10 @@
 "use client";
 import React, { useEffect, useState } from "react";
-import dynamic from "next/dynamic";
 import { ArrowRight, Play, ArrowUpRight } from "lucide-react";
 import { motion } from "framer-motion";
 import StatsBar from "./StatsBar";
 import TechStack from "./TechStack";
 import Header from "./Header";
-
-
 
 interface HeroProps {
   onNavigate: (sectionId: string) => void;
@@ -64,18 +61,20 @@ export default function Hero({ onNavigate }: HeroProps) {
     visible: (i: number) => ({
       opacity: 1,
       y: 0,
-      transition: { duration: 0.4, delay: 0.8 + i * 0.12, ease: "easeOut" },
+      transition: { duration: 0.4, delay: 0.8 + i * 0.12, ease: [0.4, 0, 0.2, 1] as [number, number, number, number] },
     }),
   };
 
   return (
     <section id="home" style={{
       background: "url('hero-bg.png')",
-      backgroundPosition: "right",
-      backgroundSize: "cover",
-    }} className="bg-no-repeat min-h-[calc(100vh-80px)]">
+      backgroundPosition: "right 20%",
+      backgroundSize: "100%",
+    }} className="bg-no-repeat min-h-[calc(100vh-80px)] relative overflow-hidden">
+
       {/* Header fades in from top */}
       <motion.div
+        className="relative z-10"
         initial={{ opacity: 0, y: -20 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.6, ease: "easeOut" }}
@@ -84,7 +83,7 @@ export default function Hero({ onNavigate }: HeroProps) {
       </motion.div>
 
       {/* Main grid */}
-      <div className="relative max-w-7xl mx-auto grid lg:grid-cols-2 gap-10 items-center pt-2 pb-16">
+      <div className="relative z-10 max-w-7xl mx-auto grid lg:grid-cols-2 gap-10 items-center pt-2 pb-16">
 
         {/* ── Left Text Content ── */}
         <div>
@@ -168,7 +167,7 @@ export default function Hero({ onNavigate }: HeroProps) {
 
         {/* ── Right Column: 3D Orb + Floating Card ── */}
         <motion.div
-          className="relative flex justify-center items-center min-h-[480px]"
+          className="relative hidden md:flex justify-center items-center min-h-[480px]"
           initial={{ opacity: 0, scale: 0.85 }}
           animate={{ opacity: 1, scale: 1 }}
           transition={{ duration: 1, ease: [0.22, 1, 0.36, 1], delay: 0.15 }}
@@ -177,7 +176,7 @@ export default function Hero({ onNavigate }: HeroProps) {
 
           {/* Floating Info Card */}
           <motion.div
-            className="glass-card absolute right-4 md:right-0 bottom-6 w-64 rounded-2xl p-5 shadow-2xl z-20"
+            className="glass-card absolute right-4 md:right-0 bottom-10 w-50 rounded-2xl p-5 shadow-2xl z-20"
             initial={{ opacity: 0, y: 30, scale: 0.95 }}
             animate={{ opacity: 1, y: 0, scale: 1 }}
             transition={{ duration: 0.7, ease: [0.22, 1, 0.36, 1], delay: 0.6 }}
@@ -240,10 +239,14 @@ export default function Hero({ onNavigate }: HeroProps) {
       </div>
 
       {/* Stats Bar metrics */}
-      <StatsBar />
+      <div className="relative hidden md:block z-10">
+        <StatsBar />
+      </div>
 
       {/* Tech Stack list */}
-      <TechStack />
+      <div className="relative hidden md:block  z-10">
+        <TechStack />
+      </div>
     </section>
   );
 }

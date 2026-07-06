@@ -9,6 +9,7 @@ import AboutSection from "./AboutSection";
 import ProjectsSection from "./ProjectsSection";
 import ServicesSection from "./ServicesSection";
 import ContactSection from "./ContactSection";
+import DotBackground from "./DotBackground";
 
 export default function PortfolioHome() {
   const [activeSection, setActiveSection] = useState("home");
@@ -45,6 +46,9 @@ export default function PortfolioHome() {
 
   return (
     <div className="flex min-h-screen bg-[#060608] text-white">
+      {/* ── Global dot background (fixed, covers entire page) ── */}
+      <DotBackground />
+
       {/* Sticky Left Sidebar Navigation */}
       <Sidebar activeSection={activeSection} onNavigate={scrollToSection} />
 

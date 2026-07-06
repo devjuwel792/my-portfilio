@@ -18,14 +18,8 @@ const navItems = [
 
 export default function Sidebar({ activeSection, onNavigate }: SidebarProps) {
   return (
-    <aside className="hidden lg:flex flex-col items-center w-24 min-h-screen py-8 border-r border-white/5 relative bg-[#060608]/80 backdrop-blur-md sticky top-0 h-screen z-50">
-      {/* Logo */}
-      <div 
-        className="w-11 h-11 rounded-xl bg-gradient-to-br from-violet-500 to-fuchsia-500 flex items-center justify-center font-bold text-lg mb-14 shadow-lg shadow-violet-900/40 select-none cursor-pointer" 
-        onClick={() => onNavigate("home")}
-      >
-        SS
-      </div>
+  <aside className="hidden fixed top-1/6 left-16 lg:flex flex-col items-center px-3  rounded-full  py-8 border border-white/5  bg-[#060608]/80 backdrop-blur-md  z-50">
+  
 
       {/* Nav List */}
       <nav className="flex flex-col gap-4">
@@ -46,13 +40,7 @@ export default function Sidebar({ activeSection, onNavigate }: SidebarProps) {
         })}
       </nav>
 
-      {/* Scroll Down */}
-      <div className="mt-auto flex flex-col items-center gap-4 text-[10px] tracking-widest text-gray-500 select-none">
-        <span className="rotate-180" style={{ writingMode: "vertical-rl" }}>
-          SCROLL DOWN
-        </span>
-        <ArrowDown size={14} className="animate-bounce text-violet-400 mt-1" />
-      </div>
+    
     </aside>
   );
 }

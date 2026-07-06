@@ -70,12 +70,12 @@ export default function AboutSection() {
   };
 
   return (
-    <section id="about" className="py-20 border-t border-white/5 relative">
+    <section id="about" className="py-20 bg-[#020210] relative">
       {/* Background glow effects */}
       <div className="absolute top-1/3 left-0 w-[400px] h-[400px] bg-violet-700/5 rounded-full blur-[120px] pointer-events-none" />
 
       <motion.div
-        className="max-w-6xl mx-auto"
+        className="lg:max-w-6xl w-full mx-auto px-6 md:px-0"
         variants={containerVariants}
         initial="hidden"
         whileInView="visible"
