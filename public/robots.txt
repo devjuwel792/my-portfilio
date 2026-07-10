@@ -1,5 +1,5 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://juwelrana.com/sitemap.xml
+Sitemap: https://juwel.vercel.app/sitemap.xml
 

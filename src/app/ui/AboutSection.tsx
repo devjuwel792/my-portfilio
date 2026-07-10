@@ -2,6 +2,7 @@
 import React from "react";
 import { motion } from "framer-motion";
 import { Briefcase, GraduationCap, Calendar, MapPin } from "lucide-react";
+import Image from "next/image";
 
 const experiences = [
   {
@@ -96,6 +97,7 @@ export default function AboutSection() {
           <motion.div className="lg:col-span-5 flex flex-col gap-8" variants={itemVariants}>
             <div className="glass-card rounded-2xl p-6 md:p-8 flex flex-col gap-6 h-full justify-between">
               <div>
+                <Image src={'/profile.jpeg'} alt="Profile Picture" width={520} height={520} className="w-full mb-4" />
                 <h3 className="text-xl font-semibold mb-4 text-white">Who I Am</h3>
                 <p className="text-gray-400 text-sm leading-relaxed mb-4">
                   I'm a passionate <strong>Full Stack Web Developer</strong> with a strong track record of crafting 

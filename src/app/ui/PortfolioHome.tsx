@@ -47,7 +47,7 @@ export default function PortfolioHome() {
   return (
     <div className="flex min-h-screen bg-[#060608] text-white">
       {/* ── Global dot background (fixed, covers entire page) ── */}
-      <DotBackground />
+      {/* <DotBackground /> */}
 
       {/* Sticky Left Sidebar Navigation */}
       <Sidebar activeSection={activeSection} onNavigate={scrollToSection} />
