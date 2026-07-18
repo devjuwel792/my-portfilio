@@ -67,7 +67,8 @@ export default function PortfolioHome() {
           {/* Hero Section */}
           <Hero onNavigate={scrollToSection} />
 
-    
+          {/* Tech Stack Logo Loop */}
+          <TechStack />
 
           {/* Detail sections */}
           <AboutSection />
