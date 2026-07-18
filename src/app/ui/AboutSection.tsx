@@ -144,77 +144,78 @@ export default function AboutSection() {
               - ElectricBorder: animated purple lightning frame
               - GlareHover: specular light follows mouse cursor
             */}
-            <ElectricBorder
-              color="#7df9ff"
-              speed={1}
-              chaos={0.12}
-              borderRadius={16}
-              className="rounded-2xl"
+            <GlareHover
+              borderRadius="1rem"
+              glareColor="168,85,247"
+              glareOpacity={0.18}
+              glareSize={55}
+              className="glass-card rounded-2xl p-6 md:p-8 flex flex-col gap-6 h-full justify-between"
             >
-              <GlareHover
-                borderRadius="1rem"
-                glareColor="168,85,247"
-                glareOpacity={0.18}
-                glareSize={55}
-                className="glass-card rounded-2xl p-6 md:p-8 flex flex-col gap-6 h-full justify-between"
-              >
-                {/* Profile photo */}
-                <div>
+              {/* Profile photo */}
+              <div>
+                <ElectricBorder
+                  color="#7DF9FF"
+                  speed={1}
+                  chaos={0.12}
+                  borderRadius={16}
+                  style={{}}
+                  className="rounded-2xl"
+                >
                   <Image
                     src="/profile.jpeg"
                     alt="Juwel Rana — Full Stack Web Developer"
                     width={520}
                     height={520}
-                    className="w-full mb-4 rounded-xl"
+                    className="w-full rounded-xl"
                     priority
                   />
+                </ElectricBorder>
 
-                  {/* "Who I Am" heading */}
-                  <h3 className="text-xl font-semibold mb-4 text-white">Who I Am</h3>
+                {/* "Who I Am" heading */}
+                <h3 className="text-xl font-semibold mb-4 text-white mt-4">Who I Am</h3>
 
-                  {/* Body text revealed paragraph by paragraph on scroll */}
-                  <ScrollReveal direction="up" distance={30} duration={0.5} delay={0.05} threshold={0.1}>
-                    <p className="text-gray-400 text-sm leading-relaxed mb-4">
-                      I&apos;m a passionate{" "}
-                      <strong className="text-white">Full Stack Web Developer</strong> with a strong
-                      track record of crafting responsive, clean, and highly performant web
-                      applications. My background spans enterprise-level ERP solutions, e-learning
-                      management platforms, and highly optimized backend microservices.
-                    </p>
-                  </ScrollReveal>
+                {/* Body text revealed paragraph by paragraph on scroll */}
+                <ScrollReveal direction="up" distance={30} duration={0.5} delay={0.05} threshold={0.1}>
+                  <p className="text-gray-400 text-sm leading-relaxed mb-4">
+                    I&apos;m a passionate{" "}
+                    <strong className="text-white">Full Stack Web Developer</strong> with a strong
+                    track record of crafting responsive, clean, and highly performant web
+                    applications. My background spans enterprise-level ERP solutions, e-learning
+                    management platforms, and highly optimized backend microservices.
+                  </p>
+                </ScrollReveal>
 
-                  <ScrollReveal direction="up" distance={30} duration={0.5} delay={0.1} threshold={0.1}>
-                    <p className="text-gray-400 text-sm leading-relaxed">
-                      I specialize in bridging the gap between elegant client interfaces
-                      (React / Next.js) and robust, high-volume server infrastructures
-                      (ASP.NET Core / Node.js).
-                    </p>
-                  </ScrollReveal>
+                <ScrollReveal direction="up" distance={30} duration={0.5} delay={0.1} threshold={0.1}>
+                  <p className="text-gray-400 text-sm leading-relaxed">
+                    I specialize in bridging the gap between elegant client interfaces
+                    (React / Next.js) and robust, high-volume server infrastructures
+                    (ASP.NET Core / Node.js).
+                  </p>
+                </ScrollReveal>
+              </div>
+
+              {/* Skill badges wrapped in Magnet for subtle hover pull */}
+              <div className="border-t border-white/5 pt-6">
+                <h4 className="text-xs font-semibold uppercase tracking-wider text-gray-500 mb-3">
+                  Core Expertise
+                </h4>
+                <div className="flex flex-wrap gap-2">
+                  {skills.map((skill) => (
+                    <Magnet
+                      key={skill}
+                      padding={40}
+                      magnetStrength={4}
+                      activeTransition="transform 0.25s ease-out"
+                      inactiveTransition="transform 0.4s ease-in-out"
+                    >
+                      <span className="text-[11px] font-semibold bg-violet-500/10 text-violet-400 border border-violet-500/20 px-2.5 py-1 rounded-full cursor-default select-none">
+                        {skill}
+                      </span>
+                    </Magnet>
+                  ))}
                 </div>
-
-                {/* Skill badges wrapped in Magnet for subtle hover pull */}
-                <div className="border-t border-white/5 pt-6">
-                  <h4 className="text-xs font-semibold uppercase tracking-wider text-gray-500 mb-3">
-                    Core Expertise
-                  </h4>
-                  <div className="flex flex-wrap gap-2">
-                    {skills.map((skill) => (
-                      <Magnet
-                        key={skill}
-                        padding={40}
-                        magnetStrength={4}
-                        activeTransition="transform 0.25s ease-out"
-                        inactiveTransition="transform 0.4s ease-in-out"
-                      >
-                        <span className="text-[11px] font-semibold bg-violet-500/10 text-violet-400 border border-violet-500/20 px-2.5 py-1 rounded-full cursor-default select-none">
-                          {skill}
-                        </span>
-                      </Magnet>
-                    ))}
-                  </div>
-                </div>
-              </GlareHover>
-            </ElectricBorder>
+              </div>
+            </GlareHover>
           </AnimatedContent>
 
           {/* ── Right Timelines Column ───────────────────────────────────── */}
