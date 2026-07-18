@@ -1,5 +1,24 @@
 import { StaticImageData } from "next/image";
 
+export interface IProjectFeature {
+  title: string;
+  description: string;
+  iconName: string;
+}
+
+export interface IProjectMetric {
+  value: string;
+  label: string;
+  description: string;
+}
+
+export interface IClientFeedback {
+  quote: string;
+  name: string;
+  role: string;
+  avatar?: string;
+}
+
 export interface IProjectData {
   ID: string;
   TITLE: string;
@@ -12,6 +31,20 @@ export interface IProjectData {
   GITHUB?: string;
   DEMO?: string;
   FEATURED: boolean;
+  
+  // Dynamic details page fields
+  SUBTITLE?: string;
+  CLIENT?: string;
+  DATE?: string;
+  DURATION?: string;
+  STATUS?: string;
+  MOCKUP_IMAGE?: string;
+  KEY_FEATURES_LIST?: IProjectFeature[];
+  RESULTS_METRICS?: IProjectMetric[];
+  CLIENT_FEEDBACK?: IClientFeedback;
+  PREV_PROJECT?: { ID: string; TITLE: string };
+  NEXT_PROJECT?: { ID: string; TITLE: string };
+  GALLERY?: string[];
 }
 
 export const projectsData: IProjectData[] = [
@@ -43,6 +76,22 @@ export const projectsData: IProjectData[] = [
     GITHUB: "https://github.com/devjuwel792/sakeena-institute",
     DEMO: "https://sakeena-institute.vercel.app/",
     FEATURED: true,
+    CLIENT: "Sakeena Institute",
+    DATE: "Aug 2024",
+    DURATION: "2 Months",
+    STATUS: "Completed",
+    KEY_FEATURES_LIST: [
+      { title: "Course Catalog", description: "Interactive listing of Islamic psychology courses.", iconName: "book-open" },
+      { title: "Instructor Profiles", description: "Dedicated spaces showing scholars' and teachers' backgrounds.", iconName: "users" },
+      { title: "Inquiry System", description: "Structured contact and enrollment questionnaires.", iconName: "mail" },
+      { title: "SEO Ready", description: "Search engine friendly structure to reach broader audiences.", iconName: "search" }
+    ],
+    RESULTS_METRICS: [
+      { value: "20K+", label: "Monthly Visits", description: "Significant increase in engagement after migrating to the new Next.js site." },
+      { value: "4.8/5", label: "Student Rating", description: "Highly positive feedback on user interface and readability." }
+    ],
+    PREV_PROJECT: { ID: "portfolio-website", TITLE: "Portfolio Website - Personal Branding" },
+    NEXT_PROJECT: { ID: "02", TITLE: "Centralized Inventory & Sales" }
   },
   {
     ID: "02",
@@ -75,6 +124,21 @@ export const projectsData: IProjectData[] = [
     GITHUB: "https://github.com/devjuwel792/erp-solution-bd",
     DEMO: "https://erp-solution-bd.vercel.app/dashboard",
     FEATURED: true,
+    CLIENT: "ERP Solution BD",
+    DATE: "Nov 2024",
+    DURATION: "4 Months",
+    STATUS: "Completed",
+    KEY_FEATURES_LIST: [
+      { title: "Product Attributes", description: "Detailed catalogs with categories, attributes, and brand matrices.", iconName: "database" },
+      { title: "Purchase Lifecycle", description: "Seamless workflows from initial supplier quotation to returns.", iconName: "shopping-bag" },
+      { title: "Visual Analytics", description: "Advanced charts showing revenues, store hits, and distributions.", iconName: "bar-chart-2" }
+    ],
+    RESULTS_METRICS: [
+      { value: "40%", label: "Time Saved", description: "Automated replenishment workflows reduced manual entry significantly." },
+      { value: "10K+", label: "Products Managed", description: "Smooth search indexing even with complex relational product assets." }
+    ],
+    PREV_PROJECT: { ID: "01", TITLE: "Sakeena Institute Website" },
+    NEXT_PROJECT: { ID: "03", TITLE: "ERP RESOLVE Software" }
   },
   {
     ID: "03",
@@ -110,6 +174,21 @@ export const projectsData: IProjectData[] = [
     GITHUB: "https://github.com/devjuwel792/erp-resolve",
     DEMO: "https://softtask.com.bd/software/erp-software",
     FEATURED: true,
+    CLIENT: "SoftTask BD",
+    DATE: "Jun 2024",
+    DURATION: "6 Months",
+    STATUS: "Completed",
+    KEY_FEATURES_LIST: [
+      { title: "Financial Ledger", description: "Highly reliable accounting with automated sheet balancing.", iconName: "shield-check" },
+      { title: "POS & Billing", description: "Point of sale terminals with offline cache and sync.", iconName: "smartphone" },
+      { title: "Role Management", description: "Granular administrative privileges and security policies.", iconName: "users" }
+    ],
+    RESULTS_METRICS: [
+      { value: "99.9%", label: "Sync Accuracy", description: "Flawless database consistency across multi-branch synchronization." },
+      { value: "50+", label: "Corporate Clients", description: "Deployed successfully for enterprise operations management." }
+    ],
+    PREV_PROJECT: { ID: "02", TITLE: "Centralized Inventory & Sales" },
+    NEXT_PROJECT: { ID: "04", TITLE: "Retail ERP Dashboard System" }
   },
   {
     ID: "04",
@@ -141,7 +220,139 @@ export const projectsData: IProjectData[] = [
     GITHUB: "https://github.com/devjuwel792/retail-erp",
     DEMO: "https://retail-erp-demo.example.com",
     FEATURED: false,
+    CLIENT: "Retail Brand Ltd",
+    DATE: "Feb 2024",
+    DURATION: "5 Months",
+    STATUS: "Completed",
+    RESULTS_METRICS: [
+      { value: "1.2s", label: "Query Speedup", description: "Re-indexed transactional query responses by optimizing backend logic." },
+      { value: "100%", label: "Secure APIs", description: "Robust authentication and token encryption." }
+    ],
+    PREV_PROJECT: { ID: "03", TITLE: "ERP RESOLVE Software" },
+    NEXT_PROJECT: { ID: "nexshop", TITLE: "NexShop E-Commerce Platform" }
   },
+  {
+    ID: "nexshop",
+    TITLE: "NexShop E-Commerce Platform",
+    SUBTITLE: "FEATURED PROJECT",
+    DESCRIPTION: "A modern, high-performance e-commerce platform built with ASP.NET Core & Next.js. It delivers a seamless shopping experience with real-time analytics, secure payments, and powerful admin management.",
+    LONG_DESCRIPTION: "NexShop is a full-featured e-commerce platform designed to provide a smooth and secure shopping experience. The platform includes a modern storefront, advanced product search, real-time inventory management, secure checkout, and an intuitive admin dashboard. It is built with performance, scalability, and SEO in mind to ensure the best user experience and business growth.",
+    CATEGORY: "E-Commerce",
+    CLIENT: "NexShop LTD",
+    DATE: "Dec 2024",
+    DURATION: "3 Months",
+    STATUS: "Completed",
+    IMAGE: "/projects/nexshop_mockup.png",
+    MOCKUP_IMAGE: "/projects/nexshop_mockup.png",
+    GITHUB: "https://github.com/devjuwel792/nexshop-ecommerce",
+    DEMO: "https://nexshop-demo.vercel.app/",
+    FEATURED: true,
+    TECHNOLOGIES: [
+      "ASP.NET Core",
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "SQL Server",
+      "Redis",
+      "Stripe"
+    ],
+    FEATURES: [
+      "Product Management: Add, update, and manage products easily with advanced options.",
+      "Secure Payments: Integrated with Stripe & SSL for safe transactions.",
+      "Order Tracking: Real-time order tracking and updates.",
+      "Advanced Search: AI-powered search with filters, suggestions & categories.",
+      "Admin Dashboard: Analytics, reports, and real-time business insights.",
+      "Responsive Design: Fully responsive and optimized for all devices."
+    ],
+    KEY_FEATURES_LIST: [
+      {
+        title: "Product Management",
+        description: "Add, update, and manage products easily with advanced options.",
+        iconName: "shopping-bag"
+      },
+      {
+        title: "Secure Payments",
+        description: "Integrated with Stripe & SSL for safe transactions.",
+        iconName: "shield-check"
+      },
+      {
+        title: "Order Tracking",
+        description: "Real-time order tracking and updates.",
+        iconName: "activity"
+      },
+      {
+        title: "Advanced Search",
+        description: "AI-powered search with filters, suggestions & categories.",
+        iconName: "search"
+      },
+      {
+        title: "Admin Dashboard",
+        description: "Analytics, reports, and real-time business insights.",
+        iconName: "bar-chart-2"
+      },
+      {
+        title: "Responsive Design",
+        description: "Fully responsive and optimized for all devices.",
+        iconName: "smartphone"
+      }
+    ],
+    RESULTS_METRICS: [
+      { value: "150K+", label: "Total Users", description: "The platform has significantly improved user engagement and business efficiency." },
+      { value: "35%", label: "Increase in Sales", description: "Sales increased by 35% within the first 3 months of launch." },
+      { value: "99.9%", label: "Uptime", description: "Highly resilient cloud infrastructure ensuring uninterrupted customer access and operations." },
+      { value: "50%", label: "Faster Performance", description: "Sub-second response times through Edge caching and optimized database queries." }
+    ],
+    CLIENT_FEEDBACK: {
+      quote: "Juwel and his team delivered an outstanding e-commerce platform that exceeded our expectations. The performance, UI/UX, and code quality are top-notch!",
+      name: "John Smith",
+      role: "CEO, NexShop LTD",
+      avatar: "/projects/feedback-client.png"
+    },
+    PREV_PROJECT: { ID: "taskflow", TITLE: "TaskFlow - Project Management Tool" },
+    NEXT_PROJECT: { ID: "portfolio-website", TITLE: "Portfolio Website - Personal Branding" },
+    GALLERY: [
+      "/projects/nexshop_mockup.png",
+      "/projects/sakeena.png",
+      "/projects/erp-management.png",
+      "/projects/erp-resolve.png",
+      "/projects/retail-erp-dashboard.png"
+    ]
+  },
+  {
+    ID: "taskflow",
+    TITLE: "TaskFlow - Project Management Tool",
+    DESCRIPTION: "An intuitive project management tool for modern teams, helping them plan, collaborate, and track progress.",
+    LONG_DESCRIPTION: "TaskFlow is a collaborative project management workspace designed to help remote teams execute tasks efficiently. It features kanban boards, real-time activity feeds, task nesting, time tracking, and customizable dashboards. Built with Next.js, Tailwind CSS, and Node.js.",
+    CATEGORY: "Productivity",
+    IMAGE: "/projects/erp-management.png",
+    FEATURED: false,
+    TECHNOLOGIES: ["Next.js", "React", "TypeScript", "Node.js", "Express", "MongoDB"],
+    FEATURES: ["Kanban board view", "Time tracking", "Collaboration features"],
+    CLIENT: "TaskFlow Inc",
+    DATE: "Jan 2024",
+    DURATION: "4 Months",
+    STATUS: "Completed",
+    PREV_PROJECT: { ID: "nexshop", TITLE: "NexShop E-Commerce Platform" },
+    NEXT_PROJECT: { ID: "portfolio-website", TITLE: "Portfolio Website" }
+  },
+  {
+    ID: "portfolio-website",
+    TITLE: "Portfolio Website - Personal Branding",
+    DESCRIPTION: "A premium personal branding website showcasing developer expertise, selected works, and achievements.",
+    LONG_DESCRIPTION: "A state-of-the-art personal developer portfolio featuring elegant glassmorphism, responsive sidebar layout, interactive particles, smooth Framer Motion animations, and dark modes. Built with Next.js 16, Tailwind CSS v4, and React 19.",
+    CATEGORY: "Web Development",
+    IMAGE: "/projects/sakeena.png",
+    FEATURED: false,
+    TECHNOLOGIES: ["Next.js", "React", "Tailwind CSS", "Framer Motion", "TypeScript"],
+    FEATURES: ["Stunning dark design", "Responsive sidebar navigation", "Interactive components"],
+    CLIENT: "Personal Project",
+    DATE: "Ongoing",
+    DURATION: "1 Month",
+    STATUS: "Completed",
+    PREV_PROJECT: { ID: "taskflow", TITLE: "TaskFlow - Project Management Tool" },
+    NEXT_PROJECT: { ID: "01", TITLE: "Sakeena Institute Website" }
+  }
 ];
 
 export function getProjectById(id: string): IProjectData | undefined {

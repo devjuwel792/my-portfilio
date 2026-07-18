@@ -1,11 +1,11 @@
 "use client";
 import React, { useEffect, useState } from "react";
+import SplashCursor from "@/components/SplashCursor";
 
 function ClientProvider({ children }: { children: React.ReactNode }) {
   const [isLoading, setIsLoading] = useState(true);
 
   useEffect(() => {
-    // Hide loader immediately after mount for faster initial hide
     const timer = setTimeout(() => setIsLoading(false), 100);
     return () => clearTimeout(timer);
   }, []);
@@ -15,6 +15,10 @@ function ClientProvider({ children }: { children: React.ReactNode }) {
       <div className="relative z-10">
         {children}
       </div>
+      <SplashCursor
+        RAINBOW_MODE={false}
+        COLOR="#A855F7"
+      />
     </div>
   );
 }
