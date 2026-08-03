@@ -66,12 +66,7 @@ export default function Hero({ onNavigate }: HeroProps) {
   return (
     <section
       id="home"
-      style={{
-        background: "url('hero-bg.png')",
-        backgroundPosition: "right 20%",
-        backgroundSize: "100%",
-      }}
-      className="min-h-[calc(100vh)] px-5 flex flex-col w-full justify-between  relative overflow-hidden"
+      className="hero-bg min-h-[calc(100vh)] px-5 flex flex-col w-full justify-between relative overflow-hidden"
     >
       {/* animated gradient orbs */}
       <div className="pointer-events-none  absolute inset-0 overflow-hidden">
@@ -126,14 +121,14 @@ export default function Hero({ onNavigate }: HeroProps) {
             </motion.div>
 
             {/* BlurText heading lines */}
-            <h1 className="display-font text-5xl md:text-6xl leading-[1.08] mb-6 tracking-tight overflow-hidden">
+            <h1 className="display-font text-4xl sm:text-5xl md:text-6xl leading-[1.08] mb-6 tracking-tight overflow-hidden">
               <BlurText
                 text="I build digital"
                 delay={150}
                 direction="top"
                 animateBy="letters"
                 stepDuration={0.5}
-                className="block text-5xl md:text-6xl"
+                className="block text-4xl sm:text-5xl md:text-6xl"
               />
               <div className="flex flex-wrap">
                 <BlurText
@@ -142,7 +137,7 @@ export default function Hero({ onNavigate }: HeroProps) {
                   direction="top"
                   animateBy="letters"
                   stepDuration={0.45}
-                  className="block text-5xl md:text-6xl  "
+                  className="block text-4xl sm:text-5xl md:text-6xl  "
                   spanClassName="bg-gradient-to-r from-blue-400 via-blue-700 to-purple-600 bg-clip-text text-transparent"
                 />
                 <BlurText
@@ -151,7 +146,7 @@ export default function Hero({ onNavigate }: HeroProps) {
                   direction="top"
                   animateBy="letters"
                   stepDuration={0.95}
-                  className="sm:block hidden text-5xl md:text-6xl  "
+                  className="sm:block hidden text-4xl sm:text-5xl md:text-6xl  "
 
                 />
               </div>
@@ -162,7 +157,7 @@ export default function Hero({ onNavigate }: HeroProps) {
                   direction="top"
                   animateBy="letters"
                   stepDuration={0.45}
-                  className="block sm:hidden text-5xl md:text-6xl  "
+                  className="block sm:hidden text-4xl sm:text-5xl md:text-6xl  "
 
                 />
                 <BlurText
@@ -171,7 +166,7 @@ export default function Hero({ onNavigate }: HeroProps) {
                   direction="top"
                   animateBy="letters"
                   stepDuration={0.4}
-                  className="block text-5xl md:text-6xl"
+                  className="block text-4xl sm:text-5xl md:text-6xl"
                   spanClassName="bg-gradient-to-r from-blue-400 via-blue-700 to-purple-600 bg-clip-text text-transparent"
                 />
               </div>

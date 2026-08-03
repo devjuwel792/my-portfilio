@@ -32,7 +32,7 @@ export default function Header({ activeSection, onNavigate }: HeaderProps) {
           onClick={() => handleLinkClick("home")}
           className="lg:hidden w-9 h-9 rounded-lg bg-gradient-to-br from-violet-500 to-fuchsia-500 flex items-center justify-center font-bold text-sm select-none cursor-pointer"
         >
-          SS
+          JR
         </div>
         <span
           onClick={() => handleLinkClick("home")}
@@ -68,9 +68,9 @@ export default function Header({ activeSection, onNavigate }: HeaderProps) {
       <div className="flex items-center gap-4">
         <button
           onClick={() => handleLinkClick("contact")}
-          className="glass flex items-center gap-2 pl-5 pr-1.5 py-1.5 rounded-full text-xs font-semibold hover:bg-white/5 transition group"
+          className="glass flex items-center gap-2 p-1.5 sm:pl-5 sm:pr-1.5 rounded-full text-xs font-semibold hover:bg-white/5 transition group"
         >
-          <span>Let's Talk</span>
+          <span className="hidden sm:inline">Let's Talk</span>
           <span className="grad-btn w-7 h-7 rounded-full flex items-center justify-center group-hover:scale-105 transition-transform">
             <ArrowUpRight size={13} className="text-white" strokeWidth={3} />
           </span>

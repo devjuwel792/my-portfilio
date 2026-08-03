@@ -130,6 +130,20 @@ h1, h2, h3, h4, h5, h6, .display-font {
   color: transparent;
 }
 
+/* Hero background — covers the full hero on mobile, keeps full width on desktop */
+.hero-bg {
+  background-image: url("/hero-bg.png");
+  background-position: right 20%;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+@media (min-width: 1024px) {
+  .hero-bg {
+    background-size: 100% auto;
+  }
+}
+
 .grad-btn {
   background: linear-gradient(90deg, #7c6dfb 0%, #c76bf0 100%);
   transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);

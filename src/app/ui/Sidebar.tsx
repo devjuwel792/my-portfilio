@@ -18,7 +18,7 @@ const navItems = [
 
 export default function Sidebar({ activeSection, onNavigate }: SidebarProps) {
   return (
-  <aside className="hidden fixed top-1/6 left-16 lg:flex flex-col items-center px-3  rounded-full  py-8 border border-white/5  bg-[#060608]/80 backdrop-blur-md  z-50">
+  <aside className="hidden fixed top-1/2 -translate-y-1/2 left-16 lg:flex flex-col items-center px-3 rounded-full py-8 border border-white/5 bg-[#060608]/80 backdrop-blur-md z-50">
   
 
       {/* Nav List */}

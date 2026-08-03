@@ -10,6 +10,9 @@ export interface IProjectData {
   FEATURED: boolean;
   CLIENT?: string;
   DATE?: string;
+  LONG_DESCRIPTION?: string;
+  FEATURES?: string[];
+  NO_DETAILS?: boolean;
 }
 
 export const projectsData: IProjectData[] = [
@@ -85,6 +88,7 @@ export const projectsData: IProjectData[] = [
     CATEGORY: "Web Application",
     IMAGE: "/projects/retail-erp-dashboard.png",
     DEMO: "https://order.sipbite.be/",
+    NO_DETAILS: true,
     FEATURED: false,
     CLIENT: "narekgalstya839",
     DATE: "2025",
@@ -104,6 +108,7 @@ export const projectsData: IProjectData[] = [
     CATEGORY: "Web Application",
     IMAGE: "/projects/erp-management.png",
     DEMO: "https://primepathstaff.com/",
+    NO_DETAILS: true,
     FEATURED: false,
     CLIENT: "adam805",
     DATE: "2025",
@@ -123,6 +128,7 @@ export const projectsData: IProjectData[] = [
     CATEGORY: "E-Commerce",
     IMAGE: "/projects/nexshop_mockup.png",
     DEMO: "https://graftonflowersqatar.com/",
+    NO_DETAILS: true,
     FEATURED: false,
     CLIENT: "monuaf",
     DATE: "2025",
@@ -142,6 +148,7 @@ export const projectsData: IProjectData[] = [
     CATEGORY: "E-Commerce",
     IMAGE: "/projects/erp-management.png",
     DEMO: "https://prepedbyzooya.com/",
+    NO_DETAILS: true,
     FEATURED: false,
     CLIENT: "zaharamashud",
     DATE: "2025",
@@ -161,6 +168,7 @@ export const projectsData: IProjectData[] = [
     CATEGORY: "EdTech",
     IMAGE: "/projects/erp-resolve.png",
     DEMO: "https://fastsalestrainingcenter.com/",
+    NO_DETAILS: true,
     FEATURED: false,
     CLIENT: "Elvis6778",
     DATE: "2025",
@@ -180,6 +188,7 @@ export const projectsData: IProjectData[] = [
     CATEGORY: "Recruitment Portal",
     IMAGE: "/projects/retail-erp-dashboard.png",
     DEMO: "https://career-sprint.com/",
+    NO_DETAILS: true,
     FEATURED: false,
     CLIENT: "mrmayed4",
     DATE: "2025",
