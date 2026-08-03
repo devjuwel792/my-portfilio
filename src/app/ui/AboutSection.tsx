@@ -167,7 +167,7 @@ export default function AboutSection() {
                     width={1200}
                     height={1600}
                     sizes="(max-width: 1024px) 100vw, 50vw"
-                    className="w-full h-auto rounded-xl"
+                    className="w-full h-auto rounded-xl "
                     priority
                   />
                 </ElectricBorder>

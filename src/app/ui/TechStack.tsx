@@ -133,7 +133,7 @@ export default function TechStack() {
   return (
     <motion.section
       ref={sectionRef}
-      className="glass-card rounded-2xl lg:max-w-7xl mx-auto py-6 md:py-7 mb-10 overflow-hidden"
+      className="glass-card rounded-2xl mx-4 sm:mx-6 lg:mx-auto lg:max-w-7xl py-6 md:py-7 mb-10 overflow-hidden"
       initial={{ opacity: 0, y: 24 }}
       animate={isInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 24 }}
       transition={{ duration: 0.6 }}
@@ -146,9 +146,9 @@ export default function TechStack() {
       {/* Marquee Track — wraps both scroll rows */}
       <div className="relative">
         {/* Left fade gradient */}
-        <div className="pointer-events-none absolute left-0 top-0 bottom-0 w-20 z-10 bg-gradient-to-r from-[#14121e] to-transparent" />
+        <div className="pointer-events-none absolute left-0 top-0 bottom-0 w-12 md:w-20 z-10 bg-gradient-to-r from-[#14121e] to-transparent" />
         {/* Right fade gradient */}
-        <div className="pointer-events-none absolute right-0 top-0 bottom-0 w-20 z-10 bg-gradient-to-l from-[#14121e] to-transparent" />
+        <div className="pointer-events-none absolute right-0 top-0 bottom-0 w-12 md:w-20 z-10 bg-gradient-to-l from-[#14121e] to-transparent" />
 
         {/* Row 1 — scrolls left */}
         <div
