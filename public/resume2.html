@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Juwel Rana - Frontend Developer Resume</title>
+    <style>
+        /* CSS Reset and Base Styles */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif;
+            background-color: #e5e7eb;
+            /* Light grey background for the screen */
+            color: #111;
+            line-height: 1.4;
+            -webkit-font-smoothing: antialiased;
+            padding: 20px;
+        }
+
+        /* Container for print alignment */
+        .page-container {
+            max-width: 8.5in;
+            margin: 0 auto;
+            background-color: #fff;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+        }
+
+        /* The actual resume content area with .5in margin inside the white box */
+        .resume {
+            padding: 0.5in;
+            padding-top: .25in;
+        }
+
+        /* Header Styles */
+        header {
+            text-align: center;
+            margin-bottom: 5px;
+            margin-top: 0px;
+        }
+
+        .name {
+            font-size: 32px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            margin-bottom: 5px;
+            color: #222;
+            line-height: 1.1;
+        }
+
+        .title {
+            font-size: 16px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 8px;
+            color: #444;
+        }
+
+        .contact-info {
+            font-size: 11px;
+            color: #444;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 5px;
+            margin-bottom: 4px;
+        }
+
+        .contact-info a {
+            color: #0066cc;
+            text-decoration: none;
+        }
+
+        .contact-info a:hover {
+            text-decoration: underline;
+        }
+
+        .address {
+            font-size: 11px;
+            color: #555;
+            text-align: center;
+            margin-bottom: 12px;
+        }
+
+        /* Section Separators */
+        .divider {
+            border-top: 1px solid #000;
+            margin: 15px 0;
+            opacity: 0.8;
+        }
+
+        /* Sections */
+        section {
+            margin-bottom: 15px;
+        }
+
+        .section-title {
+            font-size: 14px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin-bottom: 10px;
+            color: #222;
+        }
+
+        /* Paragraphs */
+        p {
+            font-size: 12px;
+            text-align: justify;
+            margin-bottom: 8px;
+        }
+
+        /* Lists */
+        ul {
+            padding-left: 25px;
+            margin-bottom: 10px;
+        }
+
+        li {
+            font-size: 12px;
+            margin-bottom: 5px;
+        }
+
+        /* Technical Skills specifically */
+        .skills-list {
+            list-style-type: disc;
+        }
+
+        .skills-list strong {
+            font-weight: 600;
+            color: #333;
+        }
+
+        /* Experience and Education entries */
+        .entry {
+            margin-bottom: 15px;
+        }
+
+        .entry-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            margin-bottom: 5px;
+        }
+
+        .entry-title {
+            font-weight: 600;
+            font-size: 13px;
+            color: #222;
+        }
+
+        .entry-company {
+            font-weight: 600;
+            font-size: 13px;
+        }
+
+        .entry-title-company-wrapper {
+            display: flex;
+            gap: 8px;
+            align-items: baseline;
+            font-weight: bold;
+        }
+
+        .entry-date {
+            font-size: 12px;
+            font-weight: 600;
+            color: #444;
+        }
+
+        .entry-subtitle {
+            font-size: 12px;
+            font-style: italic;
+            color: #555;
+            margin-bottom: 6px;
+        }
+
+        /* Download Button Styles */
+        .actions-toolbar {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .btn-download {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 12px 24px;
+            background-color: #0f172a;
+            color: white;
+            font-size: 16px;
+            font-weight: 600;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            transition: background-color 0.2s ease, transform 0.1s ease;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        .btn-download:hover {
+            background-color: #1e293b;
+        }
+
+        .btn-download:active {
+            transform: scale(0.98);
+        }
+
+        .btn-download svg {
+            width: 20px;
+            height: 20px;
+            fill: currentColor;
+        }
+
+        /* Print settings */
+        @media print {
+            body {
+                background-color: white;
+                padding: 0;
+            }
+
+            .page-container {
+                box-shadow: none;
+                max-width: 100%;
+                margin: 0;
+            }
+
+            .actions-toolbar {
+                display: none;
+            }
+
+            @page {
+                size: A4;
+                margin: 0.4in 0.5in;
+                /* Use @page margin to ensure every printed page (including page 2) has margins */
+            }
+
+            .resume {
+                padding: 0 !important;
+                /* Let @page margin handle the spacing for print */
+            }
+
+            /* Add some explicit space if printed abruptly without margins */
+            .page-container {
+                padding-top: 0;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Non-print toolbar -->
+    <div class="actions-toolbar">
+        <button class="btn-download" id="print-btn" onclick="window.print()">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                <path d="M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z" />
+            </svg>
+            <span id="print-btn-label"></span>
+        </button>
+    </div>
+
+    <!-- Resume Start -->
+    <div class="page-container">
+        <div class="resume" id="resume-root">
+        </div>
+    </div>
+
+    <script>
+        const resumeData = {
+            pageTitle: "Juwel Rana - Frontend Developer Resume",
+            printButtonLabel: "Download / Print Resume (A4)",
+            sectionTitles: {
+                summary: "SUMMARY",
+                experience: "WORK EXPERIENCE",
+                education: "EDUCATION",
+                projects: "PROJECTS",
+                skills: "SKILLS"
+            },
+            header: {
+                name: "Juwel Rana",
+                title: "Frontend Developer",
+                address: "Khilkhet Dhaka, Bangladesh",
+                contacts: [
+                    { label: "developerjuwel792@gmail.com", href: "mailto:developerjuwel792@gmail.com" },
+                    { label: "+8801314204643" },
+                    { label: "linkedin.com/in/dev-juwel", href: "https://linkedin.com/in/dev-juwel" },
+                    { label: "https://juwel.vercel.app", href: "https://juwel.vercel.app" },
+                    { label: "github.com/devjuwel792", href: "https://github.com/devjuwel792" }
+                ]
+            },
+            summary:
+                "I am a frontend developer with 2+ years of experience building fast, responsive web interfaces. My everyday toolkit is HTML, CSS, JavaScript, React, Next.js, and TypeScript, with Tailwind CSS for styling and Redux Toolkit for state. I think about the user first: I make sure layouts work on mobile before desktop, pages load quickly, and features solve a real problem rather than just looking good. I also enjoy working closely with product managers and backend developers to turn loose ideas into features that actually ship.",
+            experience: [
+                {
+                    role: "Frontend Developer",
+                    company: "Join Venture AI",
+                    date: "Sep 2025 - Present",
+                    bullets: [
+                        "Build and maintain responsive course and e-commerce interfaces with React, Next.js, and Tailwind CSS, keeping the focus on mobile-first layouts and clean, reusable components.",
+                        "Integrate REST APIs and work side-by-side with backend developers to ship new features on time without last-minute surprises.",
+                        "Improved authentication flows and dashboard speed by fixing UI bugs and reducing unnecessary re-renders.",
+                        "Turn Figma designs into pixel-consistent, accessible UI that behaves well across different screen sizes and devices."
+                    ]
+                },
+                {
+                    role: "Full Stack Web Developer",
+                    company: "Starsoft Ltd",
+                    date: "Jan 2025 - Sep 2025",
+                    bullets: [
+                        "Developed POS and e-commerce interfaces with React.js, designing the user experience around what shop staff actually do all day.",
+                        "Used React Query to make data fetching smarter and cut POS app response times by around 35%.",
+                        "Designed RESTful APIs and integrated them with PostgreSQL, connecting inventory and payment workflows into one smooth flow.",
+                        "Collaborated with product, design, and operations teams to keep inventory modules and payment gateways in sync with real user needs."
+                    ]
+                },
+                {
+                    role: "Full Stack Web Developer",
+                    company: "SoftTask",
+                    date: "Feb 2024 - Dec 2024",
+                    bullets: [
+                        "Built enterprise and hospitality web applications using C#, ASP.NET Core, and React.js, with a focus on the frontend experience.",
+                        "Partnered with product managers and designers to understand what users needed, then shipped dependable services and intuitive interfaces to match."
+                    ]
+                }
+            ],
+            education: [
+                {
+                    degree: "Bachelor of Science in Computer Science and Engineering",
+                    date: "2025 - Present",
+                    institute: "Northern University Bangladesh, Dhaka, Bangladesh"
+                },
+                {
+                    degree: "Diploma in Engineering (Computer Technology)",
+                    date: "2019 - 2023",
+                    institute: "Dinajpur Polytechnic Institute, Dinajpur, Bangladesh",
+                    gpa: "3.80 / 4.00"
+                }
+            ],
+            projects: [
+                {
+                    name: "Sakeena Institute Website",
+                    description:
+                        "Built a modern learning platform for Islamic psychology and online courses using Next.js, Tailwind CSS, and RTK Query. Handled course browsing, instructor profiles, and smooth enrollment flows with a clean, mobile-first design."
+                },
+                {
+                    name: "Centralized Inventory & Multi-Channel Sales System",
+                    description:
+                        "Worked on a full-stack PERN ERP to manage product lifecycles and track multi-channel sales in real time. My focus was the frontend: dashboards, data tables, and live updates that made the system easy to use for non-technical staff."
+                },
+                {
+                    name: "Retail ERP Dashboard System",
+                    description:
+                        "Contributed to a retail ERP dashboard using ASP.NET Core and PostgreSQL, building scalable APIs and the dashboard UI for sales reporting and inventory tracking."
+                }
+            ],
+            skills: [
+                {
+                    category: "Frontend Fundamentals",
+                    items: "HTML5, CSS3, JavaScript (ES6+), responsive & mobile-first design"
+                },
+                {
+                    category: "Frameworks & Libraries",
+                    items: "React.js, Next.js, TypeScript, Redux Toolkit, Context API"
+                },
+                {
+                    category: "Styling",
+                    items: "Tailwind CSS, Bootstrap, Sass, CSS Modules"
+                },
+                {
+                    category: "APIs & Data",
+                    items: "REST API integration, React Query, Axios"
+                },
+                {
+                    category: "Version & Tools",
+                    items: "Git, GitHub, GitLab, Postman, VS Code, Figma (basic)"
+                }
+            ]
+        };
+
+        const makeElement = (tag, className, text) => {
+            const el = document.createElement(tag);
+            if (className) {
+                el.className = className;
+            }
+            if (typeof text === "string") {
+                el.textContent = text;
+            }
+            return el;
+        };
+
+        const addDivider = (root) => {
+            root.appendChild(makeElement("div", "divider"));
+        };
+
+        const renderHeader = (root) => {
+            const header = makeElement("header");
+            header.appendChild(makeElement("div", "name", resumeData.header.name));
+            header.appendChild(makeElement("div", "title", resumeData.header.title));
+
+            const contactInfo = makeElement("div", "contact-info");
+            resumeData.header.contacts.forEach((contact, index) => {
+                const wrapper = makeElement("span");
+                if (contact.href) {
+                    const link = makeElement("a", "", contact.label);
+                    link.href = contact.href;
+                    link.target = "_blank";
+                    link.rel = "noopener noreferrer";
+                    wrapper.appendChild(link);
+                } else {
+                    wrapper.textContent = contact.label;
+                }
+
+                contactInfo.appendChild(wrapper);
+
+                if (index < resumeData.header.contacts.length - 1) {
+                    contactInfo.appendChild(makeElement("span", "", "|"));
+                }
+            });
+
+            header.appendChild(contactInfo);
+            header.appendChild(makeElement("div", "address", resumeData.header.address));
+            root.appendChild(header);
+        };
+
+        const renderSummary = (root) => {
+            const section = makeElement("section");
+            section.appendChild(makeElement("h2", "section-title", resumeData.sectionTitles.summary));
+            section.appendChild(makeElement("p", "", resumeData.summary));
+            root.appendChild(section);
+        };
+
+        const renderExperience = (root) => {
+            const section = makeElement("section");
+            section.appendChild(makeElement("h2", "section-title", resumeData.sectionTitles.experience));
+
+            resumeData.experience.forEach((job) => {
+                const entry = makeElement("div", "entry");
+                const header = makeElement("div", "entry-header");
+                const titleCompany = makeElement("div", "entry-title-company-wrapper");
+
+                titleCompany.appendChild(makeElement("span", "entry-title", job.role));
+                const separator = makeElement("span", "", "|");
+                separator.style.color = "#666";
+                titleCompany.appendChild(separator);
+                titleCompany.appendChild(makeElement("span", "entry-company", job.company));
+
+                header.appendChild(titleCompany);
+                header.appendChild(makeElement("span", "entry-date", job.date));
+                entry.appendChild(header);
+
+                const bulletList = makeElement("ul");
+                job.bullets.forEach((bullet) => {
+                    bulletList.appendChild(makeElement("li", "", bullet));
+                });
+                entry.appendChild(bulletList);
+
+                section.appendChild(entry);
+            });
+
+            root.appendChild(section);
+        };
+
+        const renderEducation = (root) => {
+            const section = makeElement("section");
+            section.appendChild(makeElement("h2", "section-title", resumeData.sectionTitles.education));
+
+            resumeData.education.forEach((item) => {
+                const entry = makeElement("div", "entry");
+                const header = makeElement("div", "entry-header");
+                header.appendChild(makeElement("span", "entry-title", item.degree));
+                header.appendChild(makeElement("span", "entry-date", item.date));
+                entry.appendChild(header);
+
+                if (item.gpa) {
+                    const secondHeader = makeElement("div", "entry-header");
+                    secondHeader.appendChild(makeElement("div", "entry-subtitle", item.institute));
+                    const gpa = makeElement("span", "entry-date", item.gpa);
+                    gpa.style.fontWeight = "bold";
+                    secondHeader.appendChild(gpa);
+                    entry.appendChild(secondHeader);
+                } else {
+                    entry.appendChild(makeElement("div", "entry-subtitle", item.institute));
+                }
+
+                section.appendChild(entry);
+            });
+
+            root.appendChild(section);
+        };
+
+        const renderProjects = (root) => {
+            const section = makeElement("section");
+            section.appendChild(makeElement("h2", "section-title", resumeData.sectionTitles.projects));
+
+            const projectList = makeElement("ul");
+            resumeData.projects.forEach((project) => {
+                const item = makeElement("li");
+                const title = makeElement("strong", "", `${project.name}:`);
+                item.appendChild(title);
+                item.appendChild(document.createTextNode(` ${project.description}`));
+                projectList.appendChild(item);
+            });
+
+            section.appendChild(projectList);
+            root.appendChild(section);
+        };
+
+        const renderSkills = (root) => {
+            const section = makeElement("section");
+            section.appendChild(makeElement("h2", "section-title", resumeData.sectionTitles.skills));
+
+            const skillsList = makeElement("ul", "skills-list");
+            resumeData.skills.forEach((skill) => {
+                const item = makeElement("li");
+                const category = makeElement("strong", "", `${skill.category}:`);
+                item.appendChild(category);
+                item.appendChild(document.createTextNode(` ${skill.items}`));
+                skillsList.appendChild(item);
+            });
+
+            section.appendChild(skillsList);
+            root.appendChild(section);
+        };
+
+        const initResume = () => {
+            document.title = resumeData.pageTitle;
+            document.getElementById("print-btn-label").textContent = resumeData.printButtonLabel;
+
+            const root = document.getElementById("resume-root");
+            renderHeader(root);
+            addDivider(root);
+            renderSummary(root);
+            addDivider(root);
+            renderEducation(root);
+            addDivider(root);
+            renderSkills(root);
+            addDivider(root);
+            renderProjects(root);
+            addDivider(root);
+
+            renderExperience(root);
+
+        };
+
+        initResume();
+    </script>
+
+</body>
+
+</html>
