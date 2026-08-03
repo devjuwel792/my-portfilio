@@ -164,9 +164,10 @@ export default function AboutSection() {
                   <Image
                     src="/profile.jpeg"
                     alt="Juwel Rana — Full Stack Web Developer"
-                    width={520}
-                    height={520}
-                    className="w-full rounded-xl"
+                    width={1200}
+                    height={1600}
+                    sizes="(max-width: 1024px) 100vw, 50vw"
+                    className="w-full h-auto rounded-xl"
                     priority
                   />
                 </ElectricBorder>
