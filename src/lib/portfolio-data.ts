@@ -98,7 +98,7 @@ export const DATA = {
         "PostgreSQL",
       ],
       GITHUB: "https://github.com/devjuwel792/erp-solution-bd",
-      DEMO: "https://erp-solution-bd.vercel.app/dashboard",
+      DEMO: "https://erp-solution-bd.vercel.app/login",
       FEATURED: true,
     },
     {

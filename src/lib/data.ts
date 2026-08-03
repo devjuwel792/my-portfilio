@@ -235,7 +235,7 @@ export const productsData: IProjectData[] = [
     CATEGORY: "Inventory Management",
     IMAGE: "/projects/erp-management.png",
     GITHUB: "https://github.com/devjuwel792/erp-solution-bd",
-    DEMO: "https://erp-solution-bd.vercel.app/dashboard",
+    DEMO: "https://erp-solution-bd.vercel.app/login",
     FEATURED: true,
   },
   {
@@ -263,7 +263,7 @@ export const productsData: IProjectData[] = [
     CATEGORY: "EdTech Software",
     IMAGE: "/projects/sakeena.png",
     GITHUB: "https://github.com/devjuwel792/sakeena-institute",
-    DEMO: "https://sakeena-institute.vercel.app/",
+    DEMO: "https://sakeenainstitute.com/",
     FEATURED: true,
   },
 ];

@@ -162,7 +162,7 @@ export const projectsData: IProjectData[] = [
     CATEGORY: "Full-Stack ERP / Business Management",
     IMAGE: "/projects/erp-management.png",
     GITHUB: "https://github.com/your-username/erp-solution-bd",
-    DEMO: "https://erp-solution-bd.vercel.app/dashboard",
+    DEMO: "https://erp-solution-bd.vercel.app/login",
     FEATURED: true,
   },
   {
