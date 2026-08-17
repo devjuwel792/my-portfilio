@@ -454,6 +454,14 @@
             display: inline-block;
         }
 
+        .signature-img {
+            display: block;
+            max-width: 150px;
+            height: auto;
+            margin-left: auto;
+            margin-bottom: 8px;
+        }
+
         /* Print Styles */
         @media print {
             body {
@@ -557,7 +565,7 @@
                 ]
             },
             summary:
-                "Technically skilled IT professional with 2+ years of hands-on experience in system administration, database management, software troubleshooting, and technical support. Proficient in SQL Server, PostgreSQL, Windows configuration, and ERP data management. Strong problem-solver with proven ability to diagnose technical issues, manage data systems, and deliver end-user support in fast-paced environments.",
+                "Results-driven IT professional with 2+ years of experience in software development, hardware and software troubleshooting, system maintenance, and IT support. Skilled in ASP.NET Core, SQL Server, PostgreSQL, network maintenance, and modern web technologies. Strong ability to diagnose and resolve technical issues, provide end-user support, and maintain reliable IT systems and infrastructure.",
             itSkills: [
                 {
                     category: "IT Support & Maintenance",
@@ -882,6 +890,10 @@
                 decSection.appendChild(makeElement("p", "summary-text", resumeData.declaration.text));
                 
                 const signature = makeElement("div", "signature-box");
+                const sigImg = makeElement("img", "signature-img");
+                sigImg.src = "/signature.png";
+                sigImg.alt = "Signature";
+                signature.appendChild(sigImg);
                 signature.appendChild(makeElement("div", "signature-name", resumeData.declaration.signature));
                 decSection.appendChild(signature);
 
