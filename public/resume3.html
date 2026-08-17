@@ -28,8 +28,14 @@
             margin: 0 auto;
             background-color: #fff;
             box-shadow: 0 10px 40px rgba(0, 0, 0, 0.12);
-            display: flex;
+            display: block;
             min-height: 11in;
+        }
+
+        .page-container::after {
+            content: "";
+            display: table;
+            clear: both;
         }
 
         /* Left Sidebar */
@@ -38,7 +44,9 @@
             background: linear-gradient(180deg, #1a365d 0%, #2c5282 100%);
             color: #fff;
             padding: 40px 25px;
-            flex-shrink: 0;
+            float: left;
+            margin-right: 35px;
+            height: 297mm;
         }
 
         .profile-section {
@@ -157,7 +165,6 @@
 
         /* Main Content */
         .main-content {
-            flex: 1;
             padding: 40px 35px;
         }
 
@@ -198,6 +205,8 @@
             padding-left: 16px;
             border-left: 2px solid #e2e8f0;
             position: relative;
+            display: flow-root;
+            break-inside: avoid;
         }
 
         .exp-entry::before {
@@ -279,6 +288,8 @@
             margin-bottom: 10px;
             padding-left: 16px;
             position: relative;
+            display: flow-root;
+            break-inside: avoid;
         }
 
         .project-item::before {
@@ -306,6 +317,8 @@
             padding-left: 16px;
             border-left: 2px solid #e2e8f0;
             position: relative;
+            display: flow-root;
+            break-inside: avoid;
         }
 
         .edu-entry::before {
@@ -319,36 +332,30 @@
             border-radius: 50%;
         }
 
-        .edu-header {
-            display: flex;
-            justify-content: space-between;
-            align-items: flex-start;
-        }
-
         .edu-degree {
             font-family: 'Poppins', sans-serif;
             font-weight: 600;
             font-size: 12px;
             color: #1a365d;
+            margin-bottom: 6px;
         }
 
-        .edu-date {
+        .edu-table {
+            width: 100%;
+            border-collapse: collapse;
             font-size: 11px;
-            font-weight: 500;
-            color: #718096;
+            color: #4a5568;
         }
-
-        .edu-institute {
-            font-size: 11px;
-            color: #718096;
-            margin-top: 3px;
+        .edu-table th {
+            text-align: left;
+            font-weight: 400;
+            padding: 2px 0;
+            width: 100px;
+            vertical-align: top;
         }
-
-        .edu-gpa {
-            font-size: 11px;
-            font-weight: 600;
-            color: #2c5282;
-            margin-top: 3px;
+        .edu-table td {
+            padding: 2px 0;
+            vertical-align: top;
         }
 
         /* Print Button */
@@ -409,6 +416,8 @@
         /* References */
         .ref-entry {
             margin-bottom: 16px;
+            display: flow-root;
+            break-inside: avoid;
         }
         .ref-name {
             font-family: 'Poppins', sans-serif;
@@ -428,6 +437,8 @@
             margin-top: 40px;
             text-align: right;
             padding-right: 20px;
+            display: flow-root;
+            break-inside: avoid;
         }
         .signature-name {
             font-family: 'Poppins', sans-serif;
@@ -468,11 +479,14 @@
 
         @media (max-width: 768px) {
             .page-container {
-                flex-direction: column;
+                display: block;
             }
 
             .sidebar {
+                float: none;
                 width: 100%;
+                height: auto;
+                margin-right: 0;
                 padding: 30px 25px;
             }
 
@@ -507,7 +521,7 @@
             pageTitle: "Juwel Rana - IT Support Professional Resume",
             printButtonLabel: "Download / Print Resume (A4)",
             sectionTitles: {
-                summary: "PROFESSIONAL SUMMARY",
+                summary: "CAREER OBJECTIVES",
                 itSkills: "CORE IT SKILLS",
                 experience: "WORK EXPERIENCE",
                 projects: "PROJECTS",
@@ -590,14 +604,30 @@
             education: [
                 {
                     degree: "Bachelor of Science in Computer Science and Engineering",
-                    date: "2025 – Present",
-                    institute: "Northern University Bangladesh, Dhaka, Bangladesh"
+                    details: [
+                        { label: "Institute", value: "Northern University Bangladesh" },
+                        { label: "Passing Year", value: "2025 (Expected)" },
+                        { label: "Result", value: "Enrolled" }
+                    ]
                 },
                 {
                     degree: "Diploma in Engineering (Computer Technology)",
-                    date: "2019 – 2023",
-                    institute: "Dinajpur Polytechnic Institute, Dinajpur, Bangladesh",
-                    gpa: "3.80 / 4.00"
+                    details: [
+                        { label: "Institute", value: "Dinajpur Polytechnic Institute" },
+                        { label: "Department", value: "Computer Technology" },
+                        { label: "Passing Year", value: "2023" },
+                        { label: "Result", value: "CGPA - 3.80 out of 4.00" }
+                    ]
+                },
+                {
+                    degree: "Secondary School Certificate (SSC)",
+                    details: [
+                        { label: "Institute", value: "Cheradangi High School" },
+                        { label: "Board", value: "Dinajpur Board" },
+                        { label: "Group", value: "Science" },
+                        { label: "Passing Year", value: "2019" },
+                        { label: "Result", value: "GPA - 4.44 out of 5.00" }
+                    ]
                 }
             ],
             languages: [
@@ -706,6 +736,31 @@
                 main.appendChild(summarySection);
             }
 
+            // Education
+            if (resumeData.education && resumeData.education.length > 0) {
+                const eduSection = makeElement("div", "section");
+                const eduTitle = makeElement("div", "section-title");
+                eduTitle.innerHTML = `<i class="fas fa-graduation-cap"></i> ${resumeData.sectionTitles.education}`;
+                eduSection.appendChild(eduTitle);
+
+                resumeData.education.forEach((item) => {
+                    const entry = makeElement("div", "edu-entry");
+                    entry.appendChild(makeElement("div", "edu-degree", item.degree));
+                    
+                    const table = makeElement("table", "edu-table");
+                    item.details.forEach(detail => {
+                        const row = makeElement("tr");
+                        row.appendChild(makeElement("th", "", detail.label));
+                        row.appendChild(makeElement("td", "", ": " + detail.value));
+                        table.appendChild(row);
+                    });
+                    
+                    entry.appendChild(table);
+                    eduSection.appendChild(entry);
+                });
+                main.appendChild(eduSection);
+            }
+
             // Experience
             if (resumeData.experience && resumeData.experience.length > 0) {
                 const expSection = makeElement("div", "section");
@@ -758,42 +813,6 @@
                 });
                 projSection.appendChild(projList);
                 main.appendChild(projSection);
-            }
-
-            // Education
-            if (resumeData.education && resumeData.education.length > 0) {
-                const eduSection = makeElement("div", "section");
-                const eduTitle = makeElement("div", "section-title");
-                eduTitle.innerHTML = `<i class="fas fa-graduation-cap"></i> ${resumeData.sectionTitles.education}`;
-                eduSection.appendChild(eduTitle);
-
-                resumeData.education.forEach((item) => {
-                    const entry = makeElement("div", "edu-entry");
-                    const header = makeElement("div", "edu-header");
-                    header.appendChild(makeElement("div", "edu-degree", item.degree));
-                    header.appendChild(makeElement("div", "edu-date", item.passingYear ? "Passing Year: " + item.passingYear : item.date));
-                    entry.appendChild(header);
-                    
-                    if (item.institute) {
-                        entry.appendChild(makeElement("div", "edu-institute", "Institute: " + item.institute));
-                    }
-                    if (item.department) {
-                        entry.appendChild(makeElement("div", "edu-institute", "Department: " + item.department));
-                    }
-                    if (item.board) {
-                        entry.appendChild(makeElement("div", "edu-institute", "Board: " + item.board));
-                    }
-                    if (item.group) {
-                        entry.appendChild(makeElement("div", "edu-institute", "Group: " + item.group));
-                    }
-                    if (item.result) {
-                        entry.appendChild(makeElement("div", "edu-gpa", "Result: " + item.result));
-                    } else if (item.gpa) {
-                        entry.appendChild(makeElement("div", "edu-gpa", "GPA: " + item.gpa));
-                    }
-                    eduSection.appendChild(entry);
-                });
-                main.appendChild(eduSection);
             }
 
             // Personal Details
