@@ -604,9 +604,31 @@
                 { name: "Bangla", level: "Native" },
                 { name: "English", level: "Basic" }
             ],
-            personalDetails: null, // Ready to be filled
-            references: [], // Ready to be filled
-            declaration: null // Ready to be filled
+            personalDetails: {
+                "Date of birth": "16 March, 1997",
+                "Father's name": "Md. Amzad Ali",
+                "Mother's name": "Arzuman Ara",
+                "Permanent address": "Vill: Nahitoir Panuapara, P.O: Cheradangi, Sadar Dinajpur",
+                "Marital status": "Single",
+                "Nationality": "Bangladeshi",
+                "Religion": "Islam",
+                "Height": "5.6\"",
+                "Blood Group": "B+",
+                "Sex": "Male"
+            },
+            references: [
+                {
+                    name: "Engr. Robiul Aoual",
+                    title: "Instructor",
+                    department: "CSE Department",
+                    institute: "Dinajpur Polytechnic Institute",
+                    cell: "01842116465"
+                }
+            ],
+            declaration: {
+                text: "I do hereby declare that the above information is true and correct to the best of my knowledge.",
+                signature: "Juwel Rana"
+            }
         };
 
         const makeElement = (tag, className, text) => {
@@ -803,13 +825,13 @@
 
                 resumeData.references.forEach((ref) => {
                     const entry = makeElement("div", "ref-entry");
-                    entry.appendChild(makeElement("div", "ref-name", ref.name));
-                    entry.appendChild(makeElement("div", "ref-detail", ref.title));
-                    entry.appendChild(makeElement("div", "ref-detail", ref.department));
-                    entry.appendChild(makeElement("div", "ref-detail", ref.degrees));
-                    entry.appendChild(makeElement("div", "ref-detail", ref.institute));
-                    entry.appendChild(makeElement("div", "ref-detail", "Cell # " + ref.cell));
-                    entry.appendChild(makeElement("div", "ref-detail", "E-mail : " + ref.email));
+                    if (ref.name) entry.appendChild(makeElement("div", "ref-name", ref.name));
+                    if (ref.title) entry.appendChild(makeElement("div", "ref-detail", ref.title));
+                    if (ref.department) entry.appendChild(makeElement("div", "ref-detail", ref.department));
+                    if (ref.degrees) entry.appendChild(makeElement("div", "ref-detail", ref.degrees));
+                    if (ref.institute) entry.appendChild(makeElement("div", "ref-detail", ref.institute));
+                    if (ref.cell) entry.appendChild(makeElement("div", "ref-detail", "Cell # " + ref.cell));
+                    if (ref.email) entry.appendChild(makeElement("div", "ref-detail", "E-mail : " + ref.email));
                     refSection.appendChild(entry);
                 });
                 main.appendChild(refSection);
