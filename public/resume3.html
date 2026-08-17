@@ -1,0 +1,851 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Juwel Rana - IT Support Professional Resume</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #e8ecf1;
+            color: #2d3748;
+            line-height: 1.5;
+            -webkit-font-smoothing: antialiased;
+            padding: 20px;
+        }
+
+        .page-container {
+            max-width: 8.5in;
+            margin: 0 auto;
+            background-color: #fff;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.12);
+            display: flex;
+            min-height: 11in;
+        }
+
+        /* Left Sidebar */
+        .sidebar {
+            width: 280px;
+            background: linear-gradient(180deg, #1a365d 0%, #2c5282 100%);
+            color: #fff;
+            padding: 40px 25px;
+            flex-shrink: 0;
+        }
+
+        .profile-section {
+            text-align: center;
+            margin-bottom: 30px;
+            padding-bottom: 25px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        .profile-photo {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid rgba(255, 255, 255, 0.3);
+            margin-bottom: 16px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+        }
+
+        .profile-name {
+            font-family: 'Poppins', sans-serif;
+            font-size: 22px;
+            font-weight: 700;
+            letter-spacing: 0.5px;
+            margin-bottom: 6px;
+        }
+
+        .profile-title {
+            font-size: 12px;
+            font-weight: 400;
+            color: #bee3f8;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+        .sidebar-section {
+            margin-bottom: 28px;
+        }
+
+        .sidebar-title {
+            font-family: 'Poppins', sans-serif;
+            font-size: 11px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            color: #bee3f8;
+            margin-bottom: 14px;
+            padding-bottom: 8px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+            margin-bottom: 12px;
+            font-size: 11px;
+            color: #e2e8f0;
+        }
+
+        .contact-item i {
+            width: 16px;
+            text-align: center;
+            color: #90cdf4;
+            margin-top: 2px;
+            flex-shrink: 0;
+        }
+
+        .contact-item a {
+            color: #e2e8f0;
+            text-decoration: none;
+            transition: color 0.2s;
+        }
+
+        .contact-item a:hover {
+            color: #fff;
+        }
+
+        .skill-category {
+            margin-bottom: 14px;
+        }
+
+        .skill-category-title {
+            font-size: 11px;
+            font-weight: 600;
+            color: #fff;
+            margin-bottom: 6px;
+        }
+
+        .skill-items {
+            font-size: 10px;
+            color: #cbd5e0;
+            line-height: 1.6;
+        }
+
+        .language-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 8px;
+            font-size: 11px;
+        }
+
+        .language-name {
+            font-weight: 500;
+            color: #fff;
+        }
+
+        .language-level {
+            font-size: 10px;
+            color: #bee3f8;
+            background: rgba(255, 255, 255, 0.1);
+            padding: 2px 8px;
+            border-radius: 10px;
+        }
+
+        /* Main Content */
+        .main-content {
+            flex: 1;
+            padding: 40px 35px;
+        }
+
+        .section {
+            margin-bottom: 28px;
+        }
+
+        .section-title {
+            font-family: 'Poppins', sans-serif;
+            font-size: 14px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: #1a365d;
+            margin-bottom: 16px;
+            padding-bottom: 8px;
+            border-bottom: 2px solid #e2e8f0;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .section-title i {
+            color: #2c5282;
+            font-size: 14px;
+        }
+
+        .summary-text {
+            font-size: 12px;
+            color: #4a5568;
+            text-align: justify;
+            line-height: 1.7;
+        }
+
+        /* Experience */
+        .exp-entry {
+            margin-bottom: 20px;
+            padding-left: 16px;
+            border-left: 2px solid #e2e8f0;
+            position: relative;
+        }
+
+        .exp-entry::before {
+            content: "";
+            position: absolute;
+            left: -6px;
+            top: 4px;
+            width: 10px;
+            height: 10px;
+            background: #2c5282;
+            border-radius: 50%;
+        }
+
+        .exp-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 6px;
+        }
+
+        .exp-role {
+            font-family: 'Poppins', sans-serif;
+            font-weight: 600;
+            font-size: 13px;
+            color: #1a365d;
+        }
+
+        .exp-company {
+            font-weight: 500;
+            font-size: 12px;
+            color: #2c5282;
+        }
+
+        .exp-meta {
+            text-align: right;
+        }
+
+        .exp-date {
+            font-size: 11px;
+            font-weight: 500;
+            color: #718096;
+        }
+
+        .exp-location {
+            font-size: 10px;
+            color: #a0aec0;
+            margin-top: 2px;
+        }
+
+        .exp-bullets {
+            list-style: none;
+            padding-left: 0;
+            margin-top: 8px;
+        }
+
+        .exp-bullets li {
+            font-size: 11px;
+            color: #4a5568;
+            padding-left: 16px;
+            position: relative;
+            margin-bottom: 5px;
+            line-height: 1.6;
+        }
+
+        .exp-bullets li::before {
+            content: "▹";
+            position: absolute;
+            left: 0;
+            color: #2c5282;
+        }
+
+        /* Projects */
+        .project-list {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .project-item {
+            margin-bottom: 10px;
+            padding-left: 16px;
+            position: relative;
+        }
+
+        .project-item::before {
+            content: "▹";
+            position: absolute;
+            left: 0;
+            color: #2c5282;
+        }
+
+        .project-name {
+            font-weight: 600;
+            font-size: 12px;
+            color: #1a365d;
+        }
+
+        .project-desc {
+            font-size: 11px;
+            color: #718096;
+            margin-top: 2px;
+        }
+
+        /* Education */
+        .edu-entry {
+            margin-bottom: 16px;
+            padding-left: 16px;
+            border-left: 2px solid #e2e8f0;
+            position: relative;
+        }
+
+        .edu-entry::before {
+            content: "";
+            position: absolute;
+            left: -6px;
+            top: 4px;
+            width: 10px;
+            height: 10px;
+            background: #2c5282;
+            border-radius: 50%;
+        }
+
+        .edu-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+        }
+
+        .edu-degree {
+            font-family: 'Poppins', sans-serif;
+            font-weight: 600;
+            font-size: 12px;
+            color: #1a365d;
+        }
+
+        .edu-date {
+            font-size: 11px;
+            font-weight: 500;
+            color: #718096;
+        }
+
+        .edu-institute {
+            font-size: 11px;
+            color: #718096;
+            margin-top: 3px;
+        }
+
+        .edu-gpa {
+            font-size: 11px;
+            font-weight: 600;
+            color: #2c5282;
+            margin-top: 3px;
+        }
+
+        /* Print Button */
+        .actions-toolbar {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .btn-download {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 12px 24px;
+            background: linear-gradient(135deg, #1a365d 0%, #2c5282 100%);
+            color: white;
+            font-size: 14px;
+            font-weight: 500;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            box-shadow: 0 4px 12px rgba(26, 54, 93, 0.3);
+        }
+
+        .btn-download:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 16px rgba(26, 54, 93, 0.4);
+        }
+
+        .btn-download:active {
+            transform: scale(0.98);
+        }
+
+        .btn-download i {
+            font-size: 14px;
+        }
+
+        /* Personal Details */
+        .pd-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 11px;
+            color: #4a5568;
+        }
+        .pd-table th {
+            text-align: left;
+            font-weight: 600;
+            padding: 4px 0;
+            width: 140px;
+            color: #1a365d;
+            vertical-align: top;
+        }
+        .pd-table td {
+            padding: 4px 0;
+            vertical-align: top;
+        }
+
+        /* References */
+        .ref-entry {
+            margin-bottom: 16px;
+        }
+        .ref-name {
+            font-family: 'Poppins', sans-serif;
+            font-weight: 700;
+            font-size: 12px;
+            color: #1a365d;
+        }
+        .ref-detail {
+            font-size: 11px;
+            color: #4a5568;
+            margin-top: 2px;
+            font-weight: 500;
+        }
+
+        /* Declaration */
+        .signature-box {
+            margin-top: 40px;
+            text-align: right;
+            padding-right: 20px;
+        }
+        .signature-name {
+            font-family: 'Poppins', sans-serif;
+            font-weight: 700;
+            font-size: 13px;
+            color: #1a365d;
+            display: inline-block;
+        }
+
+        /* Print Styles */
+        @media print {
+            body {
+                background-color: white;
+                padding: 0;
+            }
+
+            .page-container {
+                box-shadow: none;
+                max-width: 100%;
+                margin: 0;
+                min-height: auto;
+            }
+
+            .actions-toolbar {
+                display: none;
+            }
+
+            @page {
+                size: A4;
+                margin: 0;
+            }
+
+            .sidebar {
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .page-container {
+                flex-direction: column;
+            }
+
+            .sidebar {
+                width: 100%;
+                padding: 30px 25px;
+            }
+
+            .main-content {
+                padding: 30px 25px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="actions-toolbar">
+        <button class="btn-download" id="print-btn" onclick="window.print()">
+            <i class="fas fa-download"></i>
+            <span id="print-btn-label"></span>
+        </button>
+    </div>
+
+    <div class="page-container">
+        <!-- Left Sidebar -->
+        <aside class="sidebar" id="sidebar-root">
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content" id="main-root">
+        </main>
+    </div>
+
+    <script>
+        const resumeData = {
+            pageTitle: "Juwel Rana - IT Support Professional Resume",
+            printButtonLabel: "Download / Print Resume (A4)",
+            sectionTitles: {
+                summary: "PROFESSIONAL SUMMARY",
+                itSkills: "CORE IT SKILLS",
+                experience: "WORK EXPERIENCE",
+                projects: "PROJECTS",
+                education: "EDUCATION",
+                languages: "LANGUAGES",
+                personalDetails: "PERSONAL DETAILS",
+                references: "REFERENCES",
+                declaration: "DECLARATION"
+            },
+            header: {
+                name: "Juwel Rana",
+                title: "IT Support Professional",
+                contacts: [
+                    { icon: "fas fa-envelope", label: "developerjuwel792@gmail.com", href: "mailto:developerjuwel792@gmail.com" },
+                    { icon: "fas fa-phone", label: "+8801314204643" },
+                    { icon: "fab fa-linkedin", label: "linkedin.com/in/dev-juwel", href: "https://linkedin.com/in/dev-juwel" },
+                    { icon: "fas fa-globe", label: "juwel.vercel.app", href: "https://juwel.vercel.app" },
+                    { icon: "fab fa-github", label: "github.com/devjuwel792", href: "https://github.com/devjuwel792" },
+                    { icon: "fas fa-map-marker-alt", label: "Khilkhet, Dhaka, Bangladesh" }
+                ]
+            },
+            summary:
+                "Technically skilled IT professional with 2+ years of hands-on experience in system administration, database management, software troubleshooting, and technical support. Proficient in SQL Server, PostgreSQL, Windows configuration, and ERP data management. Strong problem-solver with proven ability to diagnose technical issues, manage data systems, and deliver end-user support in fast-paced environments.",
+            itSkills: [
+                {
+                    category: "IT Support & Maintenance",
+                    items: "Computer & Laptop Troubleshooting, Windows Installation & Configuration, Software Installation & Updates, Printer/Peripheral Support, IT Asset Management, Ticketing & Issue Resolution"
+                },
+                {
+                    category: "Networking",
+                    items: "LAN/Wi-Fi Configuration, Internet Connectivity Troubleshooting, Basic Router/Switch Setup, TCP/IP Basics, Network Cable Testing"
+                },
+                {
+                    category: "ERP & Data Management",
+                    items: "ERP System Data Entry & Management, Data Validation & Reporting, Database Management (SQL Server, PostgreSQL), Data Backup & Recovery Procedures, Inventory & Sales Data Tracking"
+                },
+                {
+                    category: "System Administration",
+                    items: "Windows OS Installation & Configuration, User Account Management, System Performance Monitoring, Software Deployment & Updates, Backup Management"
+                }
+            ],
+            experience: [
+                {
+                    role: "Jr. Frontend Developer",
+                    company: "Join Venture AI",
+                    date: "Sep 2025 – Present",
+                    location: "Dhaka, Bangladesh",
+                    bullets: [
+                        "Configure and maintain development environments, resolving software conflicts and system performance issues.",
+                        "Integrate REST APIs and validate data exchanges between frontend and backend services.",
+                        "Collaborate with backend teams on database queries and report generation."
+                    ]
+                },
+                {
+                    role: "Jr. Full Stack Web Developer",
+                    company: "Starsoft Ltd",
+                    date: "Jun 2024 – Sep 2025",
+                    location: "Dhaka, Bangladesh",
+                    bullets: [
+                        "Managed SQL Server and PostgreSQL databases, performed data entry, validation, and reporting.",
+                        "Troubleshooted application issues, resolved database connectivity problems, and optimized system performance.",
+                        "Provided technical support by diagnosing software issues and documenting troubleshooting procedures."
+                    ]
+                }
+            ],
+            projects: [
+                {
+                    name: "Centralized Inventory & Multi-Channel Sales System",
+                    description: "Full-stack ERP for product lifecycle and sales tracking."
+                },
+                {
+                    name: "Retail ERP Dashboard System",
+                    description: "ASP.NET Core & PostgreSQL backend for sales reporting."
+                },
+                {
+                    name: "Sakeena Institute Website",
+                    description: "Next.js learning platform with course management."
+                }
+            ],
+            education: [
+                {
+                    degree: "Bachelor of Science in Computer Science and Engineering",
+                    date: "2025 – Present",
+                    institute: "Northern University Bangladesh, Dhaka, Bangladesh"
+                },
+                {
+                    degree: "Diploma in Engineering (Computer Technology)",
+                    date: "2019 – 2023",
+                    institute: "Dinajpur Polytechnic Institute, Dinajpur, Bangladesh",
+                    gpa: "3.80 / 4.00"
+                }
+            ],
+            languages: [
+                { name: "Bangla", level: "Native" },
+                { name: "English", level: "Basic" }
+            ],
+            personalDetails: null, // Ready to be filled
+            references: [], // Ready to be filled
+            declaration: null // Ready to be filled
+        };
+
+        const makeElement = (tag, className, text) => {
+            const el = document.createElement(tag);
+            if (className) el.className = className;
+            if (typeof text === "string") el.textContent = text;
+            return el;
+        };
+
+        const renderSidebar = (sidebar) => {
+            // Profile
+            const profile = makeElement("div", "profile-section");
+
+            // Profile Photo
+            const photo = makeElement("img", "profile-photo");
+            photo.src = "/profile.jpeg";
+            photo.alt = resumeData.header.name;
+            profile.appendChild(photo);
+
+            profile.appendChild(makeElement("div", "profile-name", resumeData.header.name));
+            profile.appendChild(makeElement("div", "profile-title", resumeData.header.title));
+            sidebar.appendChild(profile);
+
+            // Contact
+            const contactSection = makeElement("div", "sidebar-section");
+            contactSection.appendChild(makeElement("div", "sidebar-title", "CONTACT"));
+            resumeData.header.contacts.forEach((contact) => {
+                const item = makeElement("div", "contact-item");
+                const icon = makeElement("i", contact.icon);
+                item.appendChild(icon);
+                if (contact.href) {
+                    const link = makeElement("a", "", contact.label);
+                    link.href = contact.href;
+                    link.target = "_blank";
+                    link.rel = "noopener noreferrer";
+                    item.appendChild(link);
+                } else {
+                    item.appendChild(document.createTextNode(contact.label));
+                }
+                contactSection.appendChild(item);
+            });
+            sidebar.appendChild(contactSection);
+
+            // Skills
+            const skillsSection = makeElement("div", "sidebar-section");
+            skillsSection.appendChild(makeElement("div", "sidebar-title", "CORE IT SKILLS"));
+            resumeData.itSkills.forEach((skill) => {
+                const cat = makeElement("div", "skill-category");
+                cat.appendChild(makeElement("div", "skill-category-title", skill.category));
+                cat.appendChild(makeElement("div", "skill-items", skill.items));
+                skillsSection.appendChild(cat);
+            });
+            sidebar.appendChild(skillsSection);
+
+            // Languages
+            const langSection = makeElement("div", "sidebar-section");
+            langSection.appendChild(makeElement("div", "sidebar-title", "LANGUAGES"));
+            resumeData.languages.forEach((lang) => {
+                const item = makeElement("div", "language-item");
+                item.appendChild(makeElement("span", "language-name", lang.name));
+                item.appendChild(makeElement("span", "language-level", lang.level));
+                langSection.appendChild(item);
+            });
+            sidebar.appendChild(langSection);
+        };
+
+        const renderMain = (main) => {
+            // Summary
+            if (resumeData.summary) {
+                const summarySection = makeElement("div", "section");
+                const summaryTitle = makeElement("div", "section-title");
+                summaryTitle.innerHTML = `<i class="fas fa-user"></i> ${resumeData.sectionTitles.summary}`;
+                summarySection.appendChild(summaryTitle);
+                summarySection.appendChild(makeElement("p", "summary-text", resumeData.summary));
+                main.appendChild(summarySection);
+            }
+
+            // Experience
+            if (resumeData.experience && resumeData.experience.length > 0) {
+                const expSection = makeElement("div", "section");
+                const expTitle = makeElement("div", "section-title");
+                expTitle.innerHTML = `<i class="fas fa-briefcase"></i> ${resumeData.sectionTitles.experience}`;
+                expSection.appendChild(expTitle);
+
+                resumeData.experience.forEach((job) => {
+                    const entry = makeElement("div", "exp-entry");
+                    const header = makeElement("div", "exp-header");
+
+                    const left = makeElement("div");
+                    left.appendChild(makeElement("div", "exp-role", job.role));
+                    left.appendChild(makeElement("div", "exp-company", job.company));
+
+                    const meta = makeElement("div", "exp-meta");
+                    meta.appendChild(makeElement("div", "exp-date", job.date));
+                    meta.appendChild(makeElement("div", "exp-location", job.location));
+
+                    header.appendChild(left);
+                    header.appendChild(meta);
+                    entry.appendChild(header);
+
+                    const bullets = makeElement("ul", "exp-bullets");
+                    job.bullets.forEach((bullet) => {
+                        bullets.appendChild(makeElement("li", "", bullet));
+                    });
+                    entry.appendChild(bullets);
+
+                    expSection.appendChild(entry);
+                });
+                main.appendChild(expSection);
+            }
+
+            // Projects
+            if (resumeData.projects && resumeData.projects.length > 0) {
+                const projSection = makeElement("div", "section");
+                const projTitle = makeElement("div", "section-title");
+                projTitle.innerHTML = `<i class="fas fa-project-diagram"></i> ${resumeData.sectionTitles.projects}`;
+                projSection.appendChild(projTitle);
+
+                const projList = makeElement("ul", "project-list");
+                resumeData.projects.forEach((project) => {
+                    const item = makeElement("li", "project-item");
+                    const name = makeElement("span", "project-name", project.name);
+                    const desc = makeElement("div", "project-desc", project.description);
+                    item.appendChild(name);
+                    item.appendChild(desc);
+                    projList.appendChild(item);
+                });
+                projSection.appendChild(projList);
+                main.appendChild(projSection);
+            }
+
+            // Education
+            if (resumeData.education && resumeData.education.length > 0) {
+                const eduSection = makeElement("div", "section");
+                const eduTitle = makeElement("div", "section-title");
+                eduTitle.innerHTML = `<i class="fas fa-graduation-cap"></i> ${resumeData.sectionTitles.education}`;
+                eduSection.appendChild(eduTitle);
+
+                resumeData.education.forEach((item) => {
+                    const entry = makeElement("div", "edu-entry");
+                    const header = makeElement("div", "edu-header");
+                    header.appendChild(makeElement("div", "edu-degree", item.degree));
+                    header.appendChild(makeElement("div", "edu-date", item.passingYear ? "Passing Year: " + item.passingYear : item.date));
+                    entry.appendChild(header);
+                    
+                    if (item.institute) {
+                        entry.appendChild(makeElement("div", "edu-institute", "Institute: " + item.institute));
+                    }
+                    if (item.department) {
+                        entry.appendChild(makeElement("div", "edu-institute", "Department: " + item.department));
+                    }
+                    if (item.board) {
+                        entry.appendChild(makeElement("div", "edu-institute", "Board: " + item.board));
+                    }
+                    if (item.group) {
+                        entry.appendChild(makeElement("div", "edu-institute", "Group: " + item.group));
+                    }
+                    if (item.result) {
+                        entry.appendChild(makeElement("div", "edu-gpa", "Result: " + item.result));
+                    } else if (item.gpa) {
+                        entry.appendChild(makeElement("div", "edu-gpa", "GPA: " + item.gpa));
+                    }
+                    eduSection.appendChild(entry);
+                });
+                main.appendChild(eduSection);
+            }
+
+            // Personal Details
+            if (resumeData.personalDetails) {
+                const pdSection = makeElement("div", "section");
+                const pdTitle = makeElement("div", "section-title");
+                pdTitle.innerHTML = `<i class="fas fa-address-card"></i> ${resumeData.sectionTitles.personalDetails}`;
+                pdSection.appendChild(pdTitle);
+
+                const table = makeElement("table", "pd-table");
+                Object.entries(resumeData.personalDetails).forEach(([key, value]) => {
+                    const row = makeElement("tr");
+                    const th = makeElement("th", "", key);
+                    const td = makeElement("td", "", ": " + value);
+                    row.appendChild(th);
+                    row.appendChild(td);
+                    table.appendChild(row);
+                });
+                pdSection.appendChild(table);
+                main.appendChild(pdSection);
+            }
+
+            // References
+            if (resumeData.references && resumeData.references.length > 0) {
+                const refSection = makeElement("div", "section");
+                const refTitle = makeElement("div", "section-title");
+                refTitle.innerHTML = `<i class="fas fa-users"></i> ${resumeData.sectionTitles.references}`;
+                refSection.appendChild(refTitle);
+
+                resumeData.references.forEach((ref) => {
+                    const entry = makeElement("div", "ref-entry");
+                    entry.appendChild(makeElement("div", "ref-name", ref.name));
+                    entry.appendChild(makeElement("div", "ref-detail", ref.title));
+                    entry.appendChild(makeElement("div", "ref-detail", ref.department));
+                    entry.appendChild(makeElement("div", "ref-detail", ref.degrees));
+                    entry.appendChild(makeElement("div", "ref-detail", ref.institute));
+                    entry.appendChild(makeElement("div", "ref-detail", "Cell # " + ref.cell));
+                    entry.appendChild(makeElement("div", "ref-detail", "E-mail : " + ref.email));
+                    refSection.appendChild(entry);
+                });
+                main.appendChild(refSection);
+            }
+
+            // Declaration
+            if (resumeData.declaration) {
+                const decSection = makeElement("div", "section");
+                const decTitle = makeElement("div", "section-title");
+                decTitle.innerHTML = `<i class="fas fa-signature"></i> ${resumeData.sectionTitles.declaration}`;
+                decSection.appendChild(decTitle);
+
+                decSection.appendChild(makeElement("p", "summary-text", resumeData.declaration.text));
+                
+                const signature = makeElement("div", "signature-box");
+                signature.appendChild(makeElement("div", "signature-name", resumeData.declaration.signature));
+                decSection.appendChild(signature);
+
+                main.appendChild(decSection);
+            }
+        };
+
+        const initResume = () => {
+            document.title = resumeData.pageTitle;
+            document.getElementById("print-btn-label").textContent = resumeData.printButtonLabel;
+
+            const sidebar = document.getElementById("sidebar-root");
+            const main = document.getElementById("main-root");
+
+            renderSidebar(sidebar);
+            renderMain(main);
+        };
+
+        initResume();
+    </script>
+
+</body>
+
+</html>
