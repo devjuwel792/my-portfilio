@@ -29,7 +29,7 @@
             background-color: #fff;
             box-shadow: 0 10px 40px rgba(0, 0, 0, 0.12);
             display: block;
-            min-height: 11in;
+            min-height: 13in;
         }
 
         .page-container::after {
@@ -46,7 +46,7 @@
             padding: 40px 25px;
             float: left;
             margin-right: 35px;
-            height: 297mm;
+            height: 296mm;
         }
 
         .profile-section {
@@ -170,6 +170,11 @@
 
         .section {
             margin-bottom: 28px;
+            margin-top: 30px;
+            
+        }
+        .section:first-child{
+            margin-top: 10px;
         }
 
         .section-title {
@@ -190,6 +195,7 @@
         .section-title i {
             color: #2c5282;
             font-size: 14px;
+            
         }
 
         .summary-text {
@@ -468,7 +474,14 @@
 
             @page {
                 size: A4;
-                margin: 0;
+                margin-top: 10px;
+                margin-bottom: 0;
+                margin-left: 0;
+                margin-right: 0;
+            }
+
+            @page :first {
+                margin-top: 0;
             }
 
             .sidebar {
@@ -572,7 +585,8 @@
                     bullets: [
                         "Configure and maintain development environments, resolving software conflicts and system performance issues.",
                         "Integrate REST APIs and validate data exchanges between frontend and backend services.",
-                        "Collaborate with backend teams on database queries and report generation."
+                        "Collaborate with backend teams on database queries and report generation",
+                        "Assist with system deployment, configuration, troubleshooting, and ongoing technical support"
                     ]
                 },
                 {
@@ -632,7 +646,7 @@
             ],
             languages: [
                 { name: "Bangla", level: "Native" },
-                { name: "English", level: "Basic" }
+                { name: "English", level: "Good" }
             ],
             personalDetails: {
                 "Date of birth": "16 March, 1997",
@@ -656,7 +670,7 @@
                 }
             ],
             declaration: {
-                text: "I do hereby declare that the above information is true and correct to the best of my knowledge.",
+                text: "I hereby declared to the best of my knowledge and believe that this CV correctly described my qualification, experiences and me. I realize that any willful misstatement described here in may result me in disqualification or dismissal, if engaged.",
                 signature: "Juwel Rana"
             }
         };
@@ -798,6 +812,8 @@
             // Projects
             if (resumeData.projects && resumeData.projects.length > 0) {
                 const projSection = makeElement("div", "section");
+                projSection.style.pageBreakBefore = "always";
+                projSection.style.breakBefore = "page";
                 const projTitle = makeElement("div", "section-title");
                 projTitle.innerHTML = `<i class="fas fa-project-diagram"></i> ${resumeData.sectionTitles.projects}`;
                 projSection.appendChild(projTitle);
