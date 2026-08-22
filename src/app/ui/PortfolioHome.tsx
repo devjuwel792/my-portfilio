@@ -10,6 +10,9 @@ import ProjectsSection from "./ProjectsSection";
 import ServicesSection from "./ServicesSection";
 import ContactSection from "./ContactSection";
 import DotBackground from "./DotBackground";
+import ScrollProgressBar from "@/components/ScrollProgressBar";
+import ScrollToTopButton from "@/components/ScrollToTopButton";
+import ParallaxSection from "@/components/ParallaxSection";
 
 export default function PortfolioHome() {
   const [activeSection, setActiveSection] = useState("home");
@@ -46,6 +49,12 @@ export default function PortfolioHome() {
 
   return (
     <div className="flex min-h-screen bg-[#060608] text-white">
+      {/* Sleek Top Scroll Progress Indicator */}
+      <ScrollProgressBar />
+
+      {/* Floating Scroll To Top Button with Circular Progress */}
+      <ScrollToTopButton />
+
       {/* ── Global dot background (fixed, covers entire page) ── */}
       {/* <DotBackground /> */}
 
@@ -61,20 +70,26 @@ export default function PortfolioHome() {
         </div>
 
         {/* Content Container */}
-        <div className="relative z-10 mx-auto  w-full flex-1 flex flex-col">
- 
-
+        <div className="relative z-10 mx-auto w-full flex-1 flex flex-col">
           {/* Hero Section */}
           <Hero onNavigate={scrollToSection} />
 
-          {/* Tech Stack Logo Loop */}
-          {/* <TechStack /> */}
+          {/* Detail sections with Parallax Scroll Motion */}
+          <ParallaxSection speed={0.06}>
+            <AboutSection />
+          </ParallaxSection>
 
-          {/* Detail sections */}
-          <AboutSection />
-          <ProjectsSection />
-          <ServicesSection />
-          <ContactSection />
+          <ParallaxSection speed={0.08}>
+            <ProjectsSection />
+          </ParallaxSection>
+
+          <ParallaxSection speed={0.06}>
+            <ServicesSection />
+          </ParallaxSection>
+
+          <ParallaxSection speed={0.05}>
+            <ContactSection />
+          </ParallaxSection>
         </div>
       </div>
     </div>
