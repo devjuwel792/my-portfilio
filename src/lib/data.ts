@@ -1,8 +1,9 @@
 import { StaticImageData } from "next/image";
 
-import { IProjectData, projectsData } from "./projects";
-export type { IProjectData };
+import { IProjectData, IProjectFeature, IProjectStat, IProjectTestimonial, projectsData } from "./projects";
+export type { IProjectData, IProjectFeature, IProjectStat, IProjectTestimonial };
 export { projectsData };
+
 
 export const heroData = {
   NAME: "Juwel Rana",
