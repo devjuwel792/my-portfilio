@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Juwel Rana - Hub Manager Resume</title>
+    <title>Juwel Rana - Monitoring Officer / Hub Inspection Officer Resume</title>
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <style>
@@ -29,7 +29,8 @@
             background-color: #fff;
             box-shadow: 0 10px 40px rgba(0, 0, 0, 0.12);
             display: block;
-            min-height: 13in;
+            position: relative;
+            overflow: hidden;
         }
 
         .page-container::after {
@@ -38,7 +39,7 @@
             clear: both;
         }
 
-        /* Left Sidebar */
+        /* Left Sidebar - ONLY FIRST PAGE */
         .sidebar {
             width: 280px;
             background: linear-gradient(180deg, #1a365d 0%, #2c5282 100%);
@@ -46,45 +47,47 @@
             padding: 40px 25px;
             float: left;
             margin-right: 35px;
-            height: 296mm;
+            height: 297mm;
+            box-sizing: border-box;
+            overflow: hidden;
         }
 
         .profile-section {
             text-align: center;
-            margin-bottom: 30px;
-            padding-bottom: 25px;
+            margin-bottom: 26px;
+            padding-bottom: 20px;
             border-bottom: 1px solid rgba(255, 255, 255, 0.2);
         }
 
         .profile-photo {
-            width: 120px;
-            height: 120px;
+            width: 110px;
+            height: 110px;
             border-radius: 50%;
             object-fit: cover;
             border: 4px solid rgba(255, 255, 255, 0.3);
-            margin-bottom: 16px;
+            margin-bottom: 14px;
             box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
         }
 
         .profile-name {
             font-family: 'Poppins', sans-serif;
-            font-size: 22px;
+            font-size: 21px;
             font-weight: 700;
             letter-spacing: 0.5px;
-            margin-bottom: 6px;
+            margin-bottom: 4px;
         }
 
         .profile-title {
-            font-size: 12px;
+            font-size: 11.5px;
             font-weight: 500;
             color: #bee3f8;
-            letter-spacing: 1px;
+            letter-spacing: 0.8px;
             text-transform: uppercase;
             line-height: 1.4;
         }
 
         .sidebar-section {
-            margin-bottom: 26px;
+            margin-bottom: 22px;
         }
 
         .sidebar-title {
@@ -94,17 +97,17 @@
             text-transform: uppercase;
             letter-spacing: 1.5px;
             color: #bee3f8;
-            margin-bottom: 14px;
-            padding-bottom: 8px;
+            margin-bottom: 12px;
+            padding-bottom: 6px;
             border-bottom: 1px solid rgba(255, 255, 255, 0.15);
         }
 
         .contact-item {
             display: flex;
             align-items: flex-start;
-            gap: 12px;
-            margin-bottom: 12px;
-            font-size: 11px;
+            gap: 10px;
+            margin-bottom: 10px;
+            font-size: 10.5px;
             color: #e2e8f0;
         }
 
@@ -127,20 +130,20 @@
         }
 
         .skill-category {
-            margin-bottom: 14px;
+            margin-bottom: 12px;
         }
 
         .skill-category-title {
-            font-size: 11px;
+            font-size: 10.5px;
             font-weight: 600;
             color: #fff;
-            margin-bottom: 6px;
+            margin-bottom: 4px;
         }
 
         .skill-items {
             font-size: 10px;
             color: #cbd5e0;
-            line-height: 1.6;
+            line-height: 1.55;
             white-space: pre-line;
         }
 
@@ -148,8 +151,8 @@
             display: flex;
             justify-content: space-between;
             align-items: center;
-            margin-bottom: 8px;
-            font-size: 11px;
+            margin-bottom: 6px;
+            font-size: 10.5px;
         }
 
         .language-name {
@@ -158,7 +161,7 @@
         }
 
         .language-level {
-            font-size: 10px;
+            font-size: 9.5px;
             color: #bee3f8;
             background: rgba(255, 255, 255, 0.1);
             padding: 2px 8px;
@@ -167,23 +170,26 @@
 
         /* Main Content */
         .main-content {
-            padding: 40px 35px;
+            padding: 40px 35px 40px 0;
+            box-sizing: border-box;
         }
 
         .section {
-            margin-bottom: 24px;
-            margin-top: 24px;
+            margin-bottom: 22px;
+            margin-top: 20px;
         }
 
         .section:first-child {
-            margin-top: 10px;
+            margin-top: 0;
         }
 
-        .page-2-start {
+        /* Page 2 Full Width Container */
+        .page-2-wrapper {
+            clear: both;
             page-break-before: always;
             break-before: page;
-            margin-top: 40px !important;
-            padding-top: 20px !important;
+            padding-left: 35px;
+            padding-top: 30px;
         }
 
         .section-title {
@@ -312,7 +318,7 @@
 
         /* Education */
         .edu-entry {
-            margin-bottom: 14px;
+            margin-bottom: 16px;
             padding-left: 16px;
             border-left: 2px solid #e2e8f0;
             position: relative;
@@ -334,28 +340,29 @@
         .edu-degree {
             font-family: 'Poppins', sans-serif;
             font-weight: 600;
-            font-size: 12px;
+            font-size: 12.5px;
             color: #1a365d;
-            margin-bottom: 4px;
+            margin-bottom: 6px;
         }
 
         .edu-table {
             width: 100%;
             border-collapse: collapse;
-            font-size: 11px;
+            font-size: 11.5px;
             color: #4a5568;
         }
 
         .edu-table th {
             text-align: left;
-            font-weight: 400;
-            padding: 2px 0;
-            width: 100px;
+            font-weight: 600;
+            padding: 3px 0;
+            width: 120px;
+            color: #1a365d;
             vertical-align: top;
         }
 
         .edu-table td {
-            padding: 2px 0;
+            padding: 3px 0;
             vertical-align: top;
         }
 
@@ -363,21 +370,21 @@
         .pd-table {
             width: 100%;
             border-collapse: collapse;
-            font-size: 11px;
+            font-size: 11.5px;
             color: #4a5568;
         }
 
         .pd-table th {
             text-align: left;
             font-weight: 600;
-            padding: 3px 0;
-            width: 140px;
+            padding: 4px 0;
+            width: 160px;
             color: #1a365d;
             vertical-align: top;
         }
 
         .pd-table td {
-            padding: 3px 0;
+            padding: 4px 0;
             vertical-align: top;
         }
 
@@ -391,12 +398,12 @@
         .ref-name {
             font-family: 'Poppins', sans-serif;
             font-weight: 700;
-            font-size: 12px;
+            font-size: 12.5px;
             color: #1a365d;
         }
 
         .ref-detail {
-            font-size: 11px;
+            font-size: 11.5px;
             color: #4a5568;
             margin-top: 2px;
             font-weight: 500;
@@ -404,7 +411,7 @@
 
         /* Declaration */
         .signature-box {
-            margin-top: 30px;
+            margin-top: 25px;
             text-align: right;
             padding-right: 20px;
             display: flow-root;
@@ -472,6 +479,7 @@
             .page-container {
                 box-shadow: none;
                 max-width: 100%;
+                width: 210mm;
                 margin: 0;
                 min-height: auto;
             }
@@ -481,20 +489,19 @@
             }
 
             @page {
-                size: A4;
-                margin-top: 20px;
-                margin-bottom: 15px;
-                margin-left: 0;
-                margin-right: 0;
-            }
-
-            @page :first {
-                margin-top: 0;
+                size: A4 portrait;
+                margin: 0;
             }
 
             .sidebar {
+                height: 297mm;
                 -webkit-print-color-adjust: exact;
                 print-color-adjust: exact;
+            }
+
+            .page-2-wrapper {
+                page-break-before: always;
+                break-before: page;
             }
         }
 
@@ -514,6 +521,11 @@
             .main-content {
                 padding: 30px 25px;
             }
+
+            .page-2-wrapper {
+                padding-left: 0;
+                padding-top: 0;
+            }
         }
     </style>
 </head>
@@ -523,383 +535,312 @@
     <div class="actions-toolbar">
         <button class="btn-download" id="print-btn" onclick="window.print()">
             <i class="fas fa-download"></i>
-            <span id="print-btn-label"></span>
+            <span>Download / Print Resume (A4)</span>
         </button>
     </div>
 
     <div class="page-container">
-        <!-- Left Sidebar -->
-        <aside class="sidebar" id="sidebar-root">
+        <!-- Left Sidebar (Page 1 Only) -->
+        <aside class="sidebar">
+            <!-- Profile Section -->
+            <div class="profile-section">
+                <img class="profile-photo" src="/profile2.jpeg" alt="Juwel Rana">
+                <div class="profile-name">Juwel Rana</div>
+                <div class="profile-title">Monitoring Officer / Hub Inspection Officer</div>
+            </div>
+
+            <!-- Contact Section -->
+            <div class="sidebar-section">
+                <div class="sidebar-title">CONTACT</div>
+                <div class="contact-item">
+                    <i class="fas fa-envelope"></i>
+                    <a href="mailto:developerjuwel792@gmail.com" target="_blank" rel="noopener noreferrer">developerjuwel792@gmail.com</a>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-phone"></i>
+                    <span>+8801314204643</span>
+                </div>
+                <div class="contact-item">
+                    <i class="fab fa-linkedin"></i>
+                    <a href="https://linkedin.com/in/dev-juwel" target="_blank" rel="noopener noreferrer">linkedin.com/in/dev-juwel</a>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-globe"></i>
+                    <a href="https://juwel.vercel.app" target="_blank" rel="noopener noreferrer">juwel.vercel.app</a>
+                </div>
+                <div class="contact-item">
+                    <i class="fab fa-github"></i>
+                    <a href="https://github.com/devjuwel792" target="_blank" rel="noopener noreferrer">github.com/devjuwel792</a>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <span>Khilkhet, Dhaka, Bangladesh</span>
+                </div>
+            </div>
+
+            <!-- IT & Technical Skills Section -->
+            <div class="sidebar-section">
+                <div class="sidebar-title">CORE IT & TECHNICAL SKILLS</div>
+                <div class="skill-category">
+                    <div class="skill-category-title">Hub & Logistics Operations</div>
+                    <div class="skill-items">• Hub Operations Monitoring
+• Parcel Scanning & Verification
+• Hub Inspection
+• Stock & Parcel Reconciliation
+• Staff & Attendance Monitoring
+• Rider/Delivery Team Coordination</div>
+                </div>
+                <div class="skill-category">
+                    <div class="skill-category-title">Software & Data Management</div>
+                    <div class="skill-items">• MS Excel & Data Reporting
+• ERP & Courier Management Software
+• Data Entry & Record Management</div>
+                </div>
+                <div class="skill-category">
+                    <div class="skill-category-title">Core Competencies</div>
+                    <div class="skill-items">• Problem Solving & Communication</div>
+                </div>
+            </div>
+
+            <!-- Languages Section -->
+            <div class="sidebar-section">
+                <div class="sidebar-title">LANGUAGES</div>
+                <div class="language-item">
+                    <span class="language-name">Bangla</span>
+                    <span class="language-level">Native</span>
+                </div>
+                <div class="language-item">
+                    <span class="language-name">English</span>
+                    <span class="language-level">Good</span>
+                </div>
+            </div>
         </aside>
 
         <!-- Main Content -->
-        <main class="main-content" id="main-root">
+        <main class="main-content">
+            <!-- PAGE 1 CONTENT -->
+            <!-- Career Objectives -->
+            <div class="section">
+                <div class="section-title">
+                    <i class="fas fa-bullseye"></i> CAREER OBJECTIVES
+                </div>
+                <p class="summary-text">
+                    To build a successful career as a Monitoring Officer / Hub Inspection Officer in the courier, logistics, and supply chain sector where I can leverage my expertise in hub monitoring, facility inspection, parcel tracking, and inventory audit. I aim to contribute to organizational growth by inspecting daily inbound/outbound parcel sorting, verifying physical inventory against ERP software records, enforcing strict SOP compliance, and utilizing my technical background in data management and software systems to maintain operational accuracy and reliability.
+                </p>
+            </div>
+
+            <!-- Core Competencies -->
+            <div class="section">
+                <div class="section-title">
+                    <i class="fas fa-star"></i> CORE COMPETENCIES
+                </div>
+                <div class="competencies-container">
+                    <span class="competency-tag">MS Excel & Data Reporting</span>
+                    <span class="competency-tag">ERP & Courier Management Software</span>
+                    <span class="competency-tag">Hub Operations Monitoring</span>
+                    <span class="competency-tag">Parcel Scanning & Verification</span>
+                    <span class="competency-tag">Hub Inspection</span>
+                    <span class="competency-tag">Stock & Parcel Reconciliation</span>
+                    <span class="competency-tag">Data Entry & Record Management</span>
+                    <span class="competency-tag">Staff & Attendance Monitoring</span>
+                    <span class="competency-tag">Rider/Delivery Team Coordination</span>
+                    <span class="competency-tag">Problem Solving & Communication</span>
+                </div>
+            </div>
+
+            <!-- Work Experience -->
+            <div class="section">
+                <div class="section-title">
+                    <i class="fas fa-briefcase"></i> WORK EXPERIENCE / RESPONSIBILITIES
+                </div>
+                <div class="exp-entry">
+                    <div class="exp-header">
+                        <div>
+                            <div class="exp-role">Jr. Frontend Developer</div>
+                            <div class="exp-company">Join Venture AI</div>
+                        </div>
+                        <div class="exp-meta">
+                            <div class="exp-date">Sep 2025 – Aug 2026</div>
+                            <div class="exp-location">Dhaka, Bangladesh</div>
+                        </div>
+                    </div>
+                    <ul class="exp-bullets">
+                        <li>Configured and maintained development & operational web systems, resolving software conflicts and system performance issues.</li>
+                        <li>Integrated REST APIs and validated data exchanges between frontend interfaces and backend ERP database services.</li>
+                        <li>Collaborated with backend teams on database queries, inventory data verification, and custom report generation.</li>
+                        <li>Assisted with system deployment, configuration, troubleshooting, and ongoing technical IT support.</li>
+                    </ul>
+                </div>
+                <div class="exp-entry">
+                    <div class="exp-header">
+                        <div>
+                            <div class="exp-role">Jr. Full Stack Web Developer</div>
+                            <div class="exp-company">Starsoft Ltd</div>
+                        </div>
+                        <div class="exp-meta">
+                            <div class="exp-date">Jan 2024 – Sep 2025</div>
+                            <div class="exp-location">Dhaka, Bangladesh</div>
+                        </div>
+                    </div>
+                    <ul class="exp-bullets">
+                        <li>Managed SQL Server and PostgreSQL databases, performed data entry, validation, and reporting.</li>
+                        <li>Troubleshooted application issues, resolved database connectivity problems, and optimized system performance.</li>
+                        <li>Provided technical support by diagnosing software issues and documenting troubleshooting procedures.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- PAGE 2 CONTENT (FULL WIDTH) -->
+            <div class="page-2-wrapper">
+                <!-- Education -->
+                <div class="section">
+                    <div class="section-title">
+                        <i class="fas fa-graduation-cap"></i> EDUCATION
+                    </div>
+                    <div class="edu-entry">
+                        <div class="edu-degree">Bachelor of Science in Computer Science and Engineering</div>
+                        <table class="edu-table">
+                            <tr>
+                                <th>Institute</th>
+                                <td>: Northern University Bangladesh</td>
+                            </tr>
+                            <tr>
+                                <th>Passing Year</th>
+                                <td>: 2025 (Expected)</td>
+                            </tr>
+                            <tr>
+                                <th>Result</th>
+                                <td>: Enrolled</td>
+                            </tr>
+                        </table>
+                    </div>
+                    <div class="edu-entry">
+                        <div class="edu-degree">Diploma in Engineering (Computer Technology)</div>
+                        <table class="edu-table">
+                            <tr>
+                                <th>Institute</th>
+                                <td>: Dinajpur Polytechnic Institute</td>
+                            </tr>
+                            <tr>
+                                <th>Department</th>
+                                <td>: Computer Technology</td>
+                            </tr>
+                            <tr>
+                                <th>Passing Year</th>
+                                <td>: 2023</td>
+                            </tr>
+                            <tr>
+                                <th>Result</th>
+                                <td>: CGPA - 3.80 out of 4.00</td>
+                            </tr>
+                        </table>
+                    </div>
+                    <div class="edu-entry">
+                        <div class="edu-degree">Secondary School Certificate (SSC)</div>
+                        <table class="edu-table">
+                            <tr>
+                                <th>Institute</th>
+                                <td>: Cheradangi High School</td>
+                            </tr>
+                            <tr>
+                                <th>Board</th>
+                                <td>: Dinajpur Board</td>
+                            </tr>
+                            <tr>
+                                <th>Group</th>
+                                <td>: Science</td>
+                            </tr>
+                            <tr>
+                                <th>Passing Year</th>
+                                <td>: 2019</td>
+                            </tr>
+                            <tr>
+                                <th>Result</th>
+                                <td>: GPA - 4.44 out of 5.00</td>
+                            </tr>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- Personal Details -->
+                <div class="section">
+                    <div class="section-title">
+                        <i class="fas fa-address-card"></i> PERSONAL DETAILS
+                    </div>
+                    <table class="pd-table">
+                        <tr>
+                            <th>Date of birth</th>
+                            <td>: 16 March, 1997</td>
+                        </tr>
+                        <tr>
+                            <th>Father's name</th>
+                            <td>: Md. Amzad Ali</td>
+                        </tr>
+                        <tr>
+                            <th>Mother's name</th>
+                            <td>: Arzuman Ara</td>
+                        </tr>
+                        <tr>
+                            <th>Permanent address</th>
+                            <td>: Vill: Nahitoir Panuapara, P.O: Cheradangi, Sadar Dinajpur</td>
+                        </tr>
+                        <tr>
+                            <th>Marital status</th>
+                            <td>: Single</td>
+                        </tr>
+                        <tr>
+                            <th>Nationality</th>
+                            <td>: Bangladeshi</td>
+                        </tr>
+                        <tr>
+                            <th>Religion</th>
+                            <td>: Islam</td>
+                        </tr>
+                        <tr>
+                            <th>Height</th>
+                            <td>: 5.6"</td>
+                        </tr>
+                        <tr>
+                            <th>Blood Group</th>
+                            <td>: B+</td>
+                        </tr>
+                        <tr>
+                            <th>Sex</th>
+                            <td>: Male</td>
+                        </tr>
+                    </table>
+                </div>
+
+                <!-- References -->
+                <div class="section">
+                    <div class="section-title">
+                        <i class="fas fa-users"></i> REFERENCES
+                    </div>
+                    <div class="ref-entry">
+                        <div class="ref-name">Engr. Robiul Aoual</div>
+                        <div class="ref-detail">Instructor</div>
+                        <div class="ref-detail">CSE Department</div>
+                        <div class="ref-detail">Dinajpur Polytechnic Institute</div>
+                        <div class="ref-detail">Cell # 01842116465</div>
+                    </div>
+                </div>
+
+                <!-- Declaration -->
+                <div class="section">
+                    <div class="section-title">
+                        <i class="fas fa-signature"></i> DECLARATION
+                    </div>
+                    <p class="summary-text">
+                        I hereby declared to the best of my knowledge and believe that this CV correctly described my qualification, experiences and me. I realize that any willful misstatement described here in may result me in disqualification or dismissal, if engaged.
+                    </p>
+                    <div class="signature-box">
+                        <img class="signature-img" src="/signature.png" alt="Signature">
+                        <div class="signature-name">Juwel Rana</div>
+                    </div>
+                </div>
+            </div>
         </main>
     </div>
-
-    <script>
-        const resumeData = {
-            pageTitle: "Juwel Rana - Monitoring Officer / Hub Inspection Officer Resume",
-            printButtonLabel: "Download / Print Resume (A4)",
-            sectionTitles: {
-                summary: "CAREER OBJECTIVES",
-                competencies: "CORE COMPETENCIES",
-                itSkills: "CORE IT & TECHNICAL SKILLS",
-                experience: "WORK EXPERIENCE / RESPONSIBILITIES",
-                education: "EDUCATION",
-                languages: "LANGUAGES",
-                personalDetails: "PERSONAL DETAILS",
-                references: "REFERENCES",
-                declaration: "DECLARATION"
-            },
-            header: {
-                name: "Juwel Rana",
-                title: "Monitoring Officer / Hub Inspection Officer",
-                contacts: [
-                    { icon: "fas fa-envelope", label: "developerjuwel792@gmail.com", href: "mailto:developerjuwel792@gmail.com" },
-                    { icon: "fas fa-phone", label: "+8801314204643" },
-                    { icon: "fab fa-linkedin", label: "linkedin.com/in/dev-juwel", href: "https://linkedin.com/in/dev-juwel" },
-                    { icon: "fas fa-globe", label: "juwel.vercel.app", href: "https://juwel.vercel.app" },
-                    { icon: "fab fa-github", label: "github.com/devjuwel792", href: "https://github.com/devjuwel792" },
-                    { icon: "fas fa-map-marker-alt", label: "Khilkhet, Dhaka, Bangladesh" }
-                ]
-            },
-            summary:
-                "To build a successful career as a Monitoring Officer / Hub Inspection Officer in the courier, logistics, and supply chain sector where I can leverage my expertise in hub monitoring, facility inspection, parcel tracking, and inventory audit. I aim to contribute to organizational growth by inspecting daily inbound/outbound parcel sorting, verifying physical inventory against ERP software records, enforcing strict SOP compliance, and utilizing my technical background in data management and software systems to maintain operational accuracy and reliability.",
-            competencies: [
-                "MS Excel & Data Reporting",
-                "ERP & Courier Management Software",
-                "Hub Operations Monitoring",
-                "Parcel Scanning & Verification",
-                "Hub Inspection",
-                "Stock & Parcel Reconciliation",
-                "Data Entry & Record Management",
-                "Staff & Attendance Monitoring",
-                "Rider/Delivery Team Coordination",
-                "Problem Solving & Communication"
-            ],
-            itSkills: [
-                {
-                    category: "Hub & Logistics Operations",
-                    items: "• Hub Operations Monitoring\n• Parcel Scanning & Verification\n• Hub Inspection\n• Stock & Parcel Reconciliation\n• Staff & Attendance Monitoring\n• Rider/Delivery Team Coordination"
-                },
-                {
-                    category: "Software & Data Management",
-                    items: "• MS Excel & Data Reporting\n• ERP & Courier Management Software\n• Data Entry & Record Management"
-                },
-                {
-                    category: "Core Competencies",
-                    items: "• Problem Solving & Communication"
-                }
-            ],
-            experience: [
-                {
-                    role: "Jr. Frontend Developer",
-                    company: "Join Venture AI",
-                    date: "Sep 2025 – Aug 2026",
-                    location: "Dhaka, Bangladesh",
-                    bullets: [
-                        "Configured and maintained development & operational web systems, resolving software conflicts and system performance issues.",
-                        "Integrated REST APIs and validated data exchanges between frontend interfaces and backend ERP database services.",
-                        "Collaborated with backend teams on database queries, inventory data verification, and custom report generation.",
-                        "Assisted with system deployment, configuration, troubleshooting, and ongoing technical IT support."
-                    ]
-                },
-                {
-                    role: "Jr. Full Stack Web Developer",
-                    company: "Starsoft Ltd",
-                    date: "Jan 2024 – Sep 2025",
-                    location: "Dhaka, Bangladesh",
-                    bullets: [
-                        "Managed SQL Server and PostgreSQL databases, performed data entry, validation, and reporting.",
-                        "Troubleshooted application issues, resolved database connectivity problems, and optimized system performance.",
-                        "Provided technical support by diagnosing software issues and documenting troubleshooting procedures."
-                    ]
-                }
-            ],
-            education: [
-                {
-                    degree: "Bachelor of Science in Computer Science and Engineering",
-                    details: [
-                        { label: "Institute", value: "Northern University Bangladesh" },
-                        { label: "Passing Year", value: "2025 (Expected)" },
-                        { label: "Result", value: "Enrolled" }
-                    ]
-                },
-                {
-                    degree: "Diploma in Engineering (Computer Technology)",
-                    details: [
-                        { label: "Institute", value: "Dinajpur Polytechnic Institute" },
-                        { label: "Department", value: "Computer Technology" },
-                        { label: "Passing Year", value: "2023" },
-                        { label: "Result", value: "CGPA - 3.80 out of 4.00" }
-                    ]
-                },
-                {
-                    degree: "Secondary School Certificate (SSC)",
-                    details: [
-                        { label: "Institute", value: "Cheradangi High School" },
-                        { label: "Board", value: "Dinajpur Board" },
-                        { label: "Group", value: "Science" },
-                        { label: "Passing Year", value: "2019" },
-                        { label: "Result", value: "GPA - 4.44 out of 5.00" }
-                    ]
-                }
-            ],
-            languages: [
-                { name: "Bangla", level: "Native" },
-                { name: "English", level: "Good" }
-            ],
-            personalDetails: {
-                "Date of birth": "16 March, 1997",
-                "Father's name": "Md. Amzad Ali",
-                "Mother's name": "Arzuman Ara",
-                "Permanent address": "Vill: Nahitoir Panuapara, P.O: Cheradangi, Sadar Dinajpur",
-                "Marital status": "Single",
-                "Nationality": "Bangladeshi",
-                "Religion": "Islam",
-                "Height": "5.6\"",
-                "Blood Group": "B+",
-                "Sex": "Male"
-            },
-            references: [
-                {
-                    name: "Engr. Robiul Aoual",
-                    title: "Instructor",
-                    department: "CSE Department",
-                    institute: "Dinajpur Polytechnic Institute",
-                    cell: "01842116465"
-                }
-            ],
-            declaration: {
-                text: "I hereby declared to the best of my knowledge and believe that this CV correctly described my qualification, experiences and me. I realize that any willful misstatement described here in may result me in disqualification or dismissal, if engaged.",
-                signature: "Juwel Rana"
-            }
-        };
-
-        const makeElement = (tag, className, text) => {
-            const el = document.createElement(tag);
-            if (className) el.className = className;
-            if (typeof text === "string") el.textContent = text;
-            return el;
-        };
-
-        const renderSidebar = (sidebar) => {
-            // Profile
-            const profile = makeElement("div", "profile-section");
-
-            // Profile Photo
-            const photo = makeElement("img", "profile-photo");
-            photo.src = "/profile.jpeg";
-            photo.alt = resumeData.header.name;
-            profile.appendChild(photo);
-
-            profile.appendChild(makeElement("div", "profile-name", resumeData.header.name));
-            profile.appendChild(makeElement("div", "profile-title", resumeData.header.title));
-            sidebar.appendChild(profile);
-
-            // Contact
-            const contactSection = makeElement("div", "sidebar-section");
-            contactSection.appendChild(makeElement("div", "sidebar-title", "CONTACT"));
-            resumeData.header.contacts.forEach((contact) => {
-                const item = makeElement("div", "contact-item");
-                const icon = makeElement("i", contact.icon);
-                item.appendChild(icon);
-                if (contact.href) {
-                    const link = makeElement("a", "", contact.label);
-                    link.href = contact.href;
-                    link.target = "_blank";
-                    link.rel = "noopener noreferrer";
-                    item.appendChild(link);
-                } else {
-                    item.appendChild(document.createTextNode(contact.label));
-                }
-                contactSection.appendChild(item);
-            });
-            sidebar.appendChild(contactSection);
-
-            // Skills
-            const skillsSection = makeElement("div", "sidebar-section");
-            skillsSection.appendChild(makeElement("div", "sidebar-title", "CORE IT & TECHNICAL SKILLS"));
-            resumeData.itSkills.forEach((skill) => {
-                const cat = makeElement("div", "skill-category");
-                cat.appendChild(makeElement("div", "skill-category-title", skill.category));
-                cat.appendChild(makeElement("div", "skill-items", skill.items));
-                skillsSection.appendChild(cat);
-            });
-            sidebar.appendChild(skillsSection);
-
-            // Languages
-            const langSection = makeElement("div", "sidebar-section");
-            langSection.appendChild(makeElement("div", "sidebar-title", "LANGUAGES"));
-            resumeData.languages.forEach((lang) => {
-                const item = makeElement("div", "language-item");
-                item.appendChild(makeElement("span", "language-name", lang.name));
-                item.appendChild(makeElement("span", "language-level", lang.level));
-                langSection.appendChild(item);
-            });
-            sidebar.appendChild(langSection);
-        };
-
-        const renderMain = (main) => {
-            // Summary / Objective
-            if (resumeData.summary) {
-                const summarySection = makeElement("div", "section");
-                const summaryTitle = makeElement("div", "section-title");
-                summaryTitle.innerHTML = `<i class="fas fa-bullseye"></i> ${resumeData.sectionTitles.summary}`;
-                summarySection.appendChild(summaryTitle);
-                summarySection.appendChild(makeElement("p", "summary-text", resumeData.summary));
-                main.appendChild(summarySection);
-            }
-
-            // Core Competencies
-            if (resumeData.competencies && resumeData.competencies.length > 0) {
-                const compSection = makeElement("div", "section");
-                const compTitle = makeElement("div", "section-title");
-                compTitle.innerHTML = `<i class="fas fa-star"></i> ${resumeData.sectionTitles.competencies}`;
-                compSection.appendChild(compTitle);
-
-                const compContainer = makeElement("div", "competencies-container");
-                resumeData.competencies.forEach((comp) => {
-                    compContainer.appendChild(makeElement("span", "competency-tag", comp));
-                });
-                compSection.appendChild(compContainer);
-                main.appendChild(compSection);
-            }
-
-            // Experience / Target Responsibilities
-            if (resumeData.experience && resumeData.experience.length > 0) {
-                const expSection = makeElement("div", "section");
-                const expTitle = makeElement("div", "section-title");
-                expTitle.innerHTML = `<i class="fas fa-briefcase"></i> ${resumeData.sectionTitles.experience}`;
-                expSection.appendChild(expTitle);
-
-                resumeData.experience.forEach((job) => {
-                    const entry = makeElement("div", "exp-entry");
-                    const header = makeElement("div", "exp-header");
-
-                    const left = makeElement("div");
-                    left.appendChild(makeElement("div", "exp-role", job.role));
-                    left.appendChild(makeElement("div", "exp-company", job.company));
-
-                    const meta = makeElement("div", "exp-meta");
-                    meta.appendChild(makeElement("div", "exp-date", job.date));
-                    meta.appendChild(makeElement("div", "exp-location", job.location));
-
-                    header.appendChild(left);
-                    header.appendChild(meta);
-                    entry.appendChild(header);
-
-                    const bullets = makeElement("ul", "exp-bullets");
-                    job.bullets.forEach((bullet) => {
-                        bullets.appendChild(makeElement("li", "", bullet));
-                    });
-                    entry.appendChild(bullets);
-
-                    expSection.appendChild(entry);
-                });
-                main.appendChild(expSection);
-            }
-
-            // Education
-            if (resumeData.education && resumeData.education.length > 0) {
-                const eduSection = makeElement("div", "section page-2-start");
-                const eduTitle = makeElement("div", "section-title");
-                eduTitle.innerHTML = `<i class="fas fa-graduation-cap"></i> ${resumeData.sectionTitles.education}`;
-                eduSection.appendChild(eduTitle);
-
-                resumeData.education.forEach((item) => {
-                    const entry = makeElement("div", "edu-entry");
-                    entry.appendChild(makeElement("div", "edu-degree", item.degree));
-
-                    const table = makeElement("table", "edu-table");
-                    item.details.forEach(detail => {
-                        const row = makeElement("tr");
-                        row.appendChild(makeElement("th", "", detail.label));
-                        row.appendChild(makeElement("td", "", ": " + detail.value));
-                        table.appendChild(row);
-                    });
-
-                    entry.appendChild(table);
-                    eduSection.appendChild(entry);
-                });
-                main.appendChild(eduSection);
-            }
-
-            // Personal Details
-            if (resumeData.personalDetails) {
-                const pdSection = makeElement("div", "section");
-                const pdTitle = makeElement("div", "section-title");
-                pdTitle.innerHTML = `<i class="fas fa-address-card"></i> ${resumeData.sectionTitles.personalDetails}`;
-                pdSection.appendChild(pdTitle);
-
-                const table = makeElement("table", "pd-table");
-                Object.entries(resumeData.personalDetails).forEach(([key, value]) => {
-                    const row = makeElement("tr");
-                    const th = makeElement("th", "", key);
-                    const td = makeElement("td", "", ": " + value);
-                    row.appendChild(th);
-                    row.appendChild(td);
-                    table.appendChild(row);
-                });
-                pdSection.appendChild(table);
-                main.appendChild(pdSection);
-            }
-
-            // References
-            if (resumeData.references && resumeData.references.length > 0) {
-                const refSection = makeElement("div", "section");
-                const refTitle = makeElement("div", "section-title");
-                refTitle.innerHTML = `<i class="fas fa-users"></i> ${resumeData.sectionTitles.references}`;
-                refSection.appendChild(refTitle);
-
-                resumeData.references.forEach((ref) => {
-                    const entry = makeElement("div", "ref-entry");
-                    if (ref.name) entry.appendChild(makeElement("div", "ref-name", ref.name));
-                    if (ref.title) entry.appendChild(makeElement("div", "ref-detail", ref.title));
-                    if (ref.department) entry.appendChild(makeElement("div", "ref-detail", ref.department));
-                    if (ref.institute) entry.appendChild(makeElement("div", "ref-detail", ref.institute));
-                    if (ref.cell) entry.appendChild(makeElement("div", "ref-detail", "Cell # " + ref.cell));
-                    if (ref.email) entry.appendChild(makeElement("div", "ref-detail", "E-mail : " + ref.email));
-                    refSection.appendChild(entry);
-                });
-                main.appendChild(refSection);
-            }
-
-            // Declaration
-            if (resumeData.declaration) {
-                const decSection = makeElement("div", "section");
-                const decTitle = makeElement("div", "section-title");
-                decTitle.innerHTML = `<i class="fas fa-signature"></i> ${resumeData.sectionTitles.declaration}`;
-                decSection.appendChild(decTitle);
-
-                decSection.appendChild(makeElement("p", "summary-text", resumeData.declaration.text));
-
-                const signature = makeElement("div", "signature-box");
-                const sigImg = makeElement("img", "signature-img");
-                sigImg.src = "/signature.png";
-                sigImg.alt = "Signature";
-                signature.appendChild(sigImg);
-                signature.appendChild(makeElement("div", "signature-name", resumeData.declaration.signature));
-                decSection.appendChild(signature);
-
-                main.appendChild(decSection);
-            }
-        };
-
-        const initResume = () => {
-            document.title = resumeData.pageTitle;
-            document.getElementById("print-btn-label").textContent = resumeData.printButtonLabel;
-
-            const sidebar = document.getElementById("sidebar-root");
-            const main = document.getElementById("main-root");
-
-            renderSidebar(sidebar);
-            renderMain(main);
-        };
-
-        initResume();
-    </script>
 
 </body>
 

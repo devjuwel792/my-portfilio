@@ -60,7 +60,7 @@ export const DATA = {
       WEBSITE: "https://softtask.com.bd",
       ROLES: [
         {
-          POSITION: "Full Stack Web Developer",
+          POSITION: "Full Stack Web Developer Intern",
           LOCATION: "Dhaka, Bangladesh",
           DURATION: "February 2024 – December 2024",
           DESCRIPTION: [

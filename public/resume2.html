@@ -4,9 +4,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Juwel Rana - Frontend Developer Resume</title>
+    <title>Juwel Rana - Frontend Developer Resume </title>
+    <meta name="description" content="Resume of Juwel Rana, Frontend Developer specializing in React.js, Next.js, TypeScript, and Tailwind CSS with 2+ years of experience.">
     <style>
-        /* CSS Reset and Base Styles */
+        /* Base Reset & Variables */
         * {
             box-sizing: border-box;
             margin: 0;
@@ -14,192 +15,35 @@
         }
 
         body {
-            font-family: 'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif;
-            background-color: #e5e7eb;
-            /* Light grey background for the screen */
-            color: #111;
-            line-height: 1.4;
+            font-family: Arial, Helvetica, 'Segoe UI', sans-serif;
+            background-color: #f3f4f6;
+            color: #111111;
+            line-height: 1.45;
+            font-size: 11pt;
             -webkit-font-smoothing: antialiased;
             padding: 20px;
         }
 
-        /* Container for print alignment */
-        .page-container {
-            max-width: 8.5in;
-            margin: 0 auto;
-            background-color: #fff;
-            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
-        }
-
-        /* The actual resume content area with .5in margin inside the white box */
-        .resume {
-            padding: 0.5in;
-            padding-top: .25in;
-        }
-
-        /* Header Styles */
-        header {
-            text-align: center;
-            margin-bottom: 5px;
-            margin-top: 0px;
-        }
-
-        .name {
-            font-size: 32px;
-            font-weight: 700;
-            text-transform: uppercase;
-            letter-spacing: 1.5px;
-            margin-bottom: 5px;
-            color: #222;
-            line-height: 1.1;
-        }
-
-        .title {
-            font-size: 16px;
-            font-weight: 600;
-            text-transform: uppercase;
-            letter-spacing: 1px;
-            margin-bottom: 8px;
-            color: #444;
-        }
-
-        .contact-info {
-            font-size: 11px;
-            color: #444;
-            display: flex;
-            flex-wrap: wrap;
-            justify-content: center;
-            gap: 5px;
-            margin-bottom: 4px;
-        }
-
-        .contact-info a {
-            color: #0066cc;
-            text-decoration: none;
-        }
-
-        .contact-info a:hover {
-            text-decoration: underline;
-        }
-
-        .address {
-            font-size: 11px;
-            color: #555;
-            text-align: center;
-            margin-bottom: 12px;
-        }
-
-        /* Section Separators */
-        .divider {
-            border-top: 1px solid #000;
-            margin: 15px 0;
-            opacity: 0.8;
-        }
-
-        /* Sections */
-        section {
-            margin-bottom: 15px;
-        }
-
-        .section-title {
-            font-size: 14px;
-            font-weight: 700;
-            text-transform: uppercase;
-            letter-spacing: 0.5px;
-            margin-bottom: 10px;
-            color: #222;
-        }
-
-        /* Paragraphs */
-        p {
-            font-size: 12px;
-            text-align: justify;
-            margin-bottom: 8px;
-        }
-
-        /* Lists */
-        ul {
-            padding-left: 25px;
-            margin-bottom: 10px;
-        }
-
-        li {
-            font-size: 12px;
-            margin-bottom: 5px;
-        }
-
-        /* Technical Skills specifically */
-        .skills-list {
-            list-style-type: disc;
-        }
-
-        .skills-list strong {
-            font-weight: 600;
-            color: #333;
-        }
-
-        /* Experience and Education entries */
-        .entry {
-            margin-bottom: 15px;
-        }
-
-        .entry-header {
-            display: flex;
-            justify-content: space-between;
-            align-items: baseline;
-            margin-bottom: 5px;
-        }
-
-        .entry-title {
-            font-weight: 600;
-            font-size: 13px;
-            color: #222;
-        }
-
-        .entry-company {
-            font-weight: 600;
-            font-size: 13px;
-        }
-
-        .entry-title-company-wrapper {
-            display: flex;
-            gap: 8px;
-            align-items: baseline;
-            font-weight: bold;
-        }
-
-        .entry-date {
-            font-size: 12px;
-            font-weight: 600;
-            color: #444;
-        }
-
-        .entry-subtitle {
-            font-size: 12px;
-            font-style: italic;
-            color: #555;
-            margin-bottom: 6px;
-        }
-
-        /* Download Button Styles */
+        /* Toolbar for download/print (Screen only) */
         .actions-toolbar {
             text-align: center;
-            margin-bottom: 30px;
+            margin-bottom: 20px;
         }
 
         .btn-download {
             display: inline-flex;
             align-items: center;
             gap: 8px;
-            padding: 12px 24px;
+            padding: 10px 20px;
             background-color: #0f172a;
-            color: white;
-            font-size: 16px;
+            color: #ffffff;
+            font-size: 14px;
             font-weight: 600;
             border: none;
             border-radius: 6px;
             cursor: pointer;
-            transition: background-color 0.2s ease, transform 0.1s ease;
+            text-decoration: none;
+            transition: background-color 0.2s ease;
             box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
         }
 
@@ -207,47 +51,234 @@
             background-color: #1e293b;
         }
 
-        .btn-download:active {
-            transform: scale(0.98);
-        }
-
         .btn-download svg {
-            width: 20px;
-            height: 20px;
+            width: 18px;
+            height: 18px;
             fill: currentColor;
         }
 
-        /* Print settings */
+        /* Container for print alignment & ATS flow */
+        .page-container {
+            max-width: 8.5in;
+            margin: 0 auto;
+            background-color: #ffffff;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+            padding: 0.5in;
+        }
+
+        /* Header Section */
+        header {
+            text-align: center;
+            margin-bottom: 12px;
+            border-bottom: 1.5px solid #111111;
+            padding-bottom: 10px;
+        }
+
+        h1.candidate-name {
+            font-size: 24pt;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: #000000;
+            margin-bottom: 4px;
+        }
+
+        .candidate-title {
+            font-size: 12pt;
+            font-weight: bold;
+            color: #333333;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin-bottom: 6px;
+        }
+
+        .contact-line {
+            font-size: 9.5pt;
+            color: #222222;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            align-items: center;
+            gap: 6px;
+            margin-bottom: 2px;
+        }
+
+        .contact-line a {
+            color: #0056b3;
+            text-decoration: none;
+        }
+
+        .contact-line a:hover {
+            text-decoration: underline;
+        }
+
+        .separator {
+            color: #666666;
+        }
+
+        /* Main Section Headers */
+        section {
+            margin-top: 12px;
+            margin-bottom: 12px;
+        }
+
+        h2.section-header {
+            font-size: 12pt;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            color: #000000;
+            border-bottom: 1px solid #111111;
+            padding-bottom: 3px;
+            margin-bottom: 8px;
+        }
+
+        /* Summary Text */
+        .summary-text {
+            font-size: 10pt;
+            text-align: justify;
+            color: #222222;
+            line-height: 1.4;
+        }
+
+        /* Bullet Lists */
+        ul.bullet-list {
+            list-style-type: disc;
+            padding-left: 18px;
+            margin-top: 4px;
+            margin-bottom: 6px;
+        }
+
+        ul.bullet-list li {
+            font-size: 10pt;
+            color: #222222;
+            margin-bottom: 4px;
+            line-height: 1.35;
+        }
+
+        /* Skills Matrix */
+        .skills-group {
+            font-size: 10pt;
+            margin-bottom: 5px;
+            line-height: 1.4;
+        }
+
+        .skills-group strong {
+            color: #000000;
+            font-weight: bold;
+        }
+
+        /* Experience & Education Entries */
+        .entry {
+            margin-bottom: 10px;
+            page-break-inside: avoid;
+            break-inside: avoid;
+        }
+
+        .entry-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            margin-bottom: 2px;
+        }
+
+        .entry-title {
+            font-size: 10.5pt;
+            font-weight: bold;
+            color: #000000;
+        }
+
+        .entry-company {
+            font-size: 10.5pt;
+            font-weight: bold;
+            color: #222222;
+        }
+
+        .entry-company a {
+            color: #0056b3;
+            text-decoration: none;
+        }
+
+        .entry-date {
+            font-size: 9.5pt;
+            font-weight: bold;
+            color: #333333;
+            white-space: nowrap;
+        }
+
+        .entry-location {
+            font-size: 9.5pt;
+            font-style: italic;
+            color: #555555;
+        }
+
+        /* Projects Section */
+        .project-item {
+            margin-bottom: 8px;
+            page-break-inside: avoid;
+            break-inside: avoid;
+        }
+
+        .project-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+        }
+
+        .project-title {
+            font-size: 10.5pt;
+            font-weight: bold;
+            color: #000000;
+        }
+
+        .project-tech {
+            font-size: 9.5pt;
+            font-style: italic;
+            color: #444444;
+            margin-bottom: 2px;
+        }
+
+        .project-links {
+            font-size: 9pt;
+            margin-left: 6px;
+        }
+
+        .project-links a {
+            color: #0056b3;
+            text-decoration: none;
+        }
+
+        /* Print Settings */
         @media print {
             body {
-                background-color: white;
+                background-color: #ffffff;
                 padding: 0;
+                color: #000000;
+            }
+
+            .actions-toolbar {
+                display: none !important;
             }
 
             .page-container {
                 box-shadow: none;
                 max-width: 100%;
+                padding: 0;
                 margin: 0;
-            }
-
-            .actions-toolbar {
-                display: none;
             }
 
             @page {
                 size: A4;
-                margin: 0.4in 0.5in;
-                /* Use @page margin to ensure every printed page (including page 2) has margins */
+                margin: 0.5in;
             }
 
-            .resume {
-                padding: 0 !important;
-                /* Let @page margin handle the spacing for print */
+            a {
+                color: #000000 !important;
+                text-decoration: none !important;
             }
 
-            /* Add some explicit space if printed abruptly without margins */
-            .page-container {
-                padding-top: 0;
+            .contact-line a {
+                color: #000000 !important;
             }
         }
     </style>
@@ -255,309 +286,199 @@
 
 <body>
 
-    <!-- Non-print toolbar -->
+    <!-- Non-printable Actions Toolbar -->
     <div class="actions-toolbar">
-        <button class="btn-download" id="print-btn" onclick="window.print()">
+        <button class="btn-download" onclick="window.print()">
             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
                 <path d="M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z" />
             </svg>
-            <span id="print-btn-label"></span>
+            <span>Download / Print Resume (PDF)</span>
         </button>
     </div>
 
-    <!-- Resume Start -->
-    <div class="page-container">
-        <div class="resume" id="resume-root">
-        </div>
-    </div>
+    <!-- Resume Start (100% ATS Friendly Pure Static HTML) -->
+    <main class="page-container" id="resume-root">
 
-    <script>
-        const resumeData = {
-            pageTitle: "Juwel Rana - Frontend Developer Resume",
-            printButtonLabel: "Download / Print Resume (A4)",
-            sectionTitles: {
-                summary: "SUMMARY",
-                experience: "WORK EXPERIENCE",
-                education: "EDUCATION",
-                projects: "PROJECTS",
-                skills: "SKILLS"
-            },
-            header: {
-                name: "Juwel Rana",
-                title: "Frontend Developer",
-                address: "Khilkhet Dhaka, Bangladesh",
-                contacts: [
-                    { label: "developerjuwel792@gmail.com", href: "mailto:developerjuwel792@gmail.com" },
-                    { label: "+8801314204643" },
-                    { label: "linkedin.com/in/dev-juwel", href: "https://linkedin.com/in/dev-juwel" },
-                    { label: "https://juwel.vercel.app", href: "https://juwel.vercel.app" },
-                    { label: "github.com/devjuwel792", href: "https://github.com/devjuwel792" }
-                ]
-            },
-            summary:
-                "I am a frontend developer with 2+ years of experience building fast, responsive web interfaces. My everyday toolkit is HTML, CSS, JavaScript, React, Next.js, and TypeScript, with Tailwind CSS for styling and Redux Toolkit for state. I think about the user first: I make sure layouts work on mobile before desktop, pages load quickly, and features solve a real problem rather than just looking good. I also enjoy working closely with product managers and backend developers to turn loose ideas into features that actually ship.",
-            experience: [
-                {
-                    role: "Frontend Developer",
-                    company: "Join Venture AI",
-                    date: "Sep 2025 - Present",
-                    bullets: [
-                        "Build and maintain responsive course and e-commerce interfaces with React, Next.js, and Tailwind CSS, keeping the focus on mobile-first layouts and clean, reusable components.",
-                        "Integrate REST APIs and work side-by-side with backend developers to ship new features on time without last-minute surprises.",
-                        "Improved authentication flows and dashboard speed by fixing UI bugs and reducing unnecessary re-renders.",
-                        "Turn Figma designs into pixel-consistent, accessible UI that behaves well across different screen sizes and devices."
-                    ]
-                },
-                {
-                    role: "Full Stack Web Developer",
-                    company: "Starsoft Ltd",
-                    date: "Jan 2025 - Sep 2025",
-                    bullets: [
-                        "Developed POS and e-commerce interfaces with React.js, designing the user experience around what shop staff actually do all day.",
-                        "Used React Query to make data fetching smarter and cut POS app response times by around 35%.",
-                        "Designed RESTful APIs and integrated them with PostgreSQL, connecting inventory and payment workflows into one smooth flow.",
-                        "Collaborated with product, design, and operations teams to keep inventory modules and payment gateways in sync with real user needs."
-                    ]
-                },
-                {
-                    role: "Full Stack Web Developer",
-                    company: "SoftTask",
-                    date: "Feb 2024 - Dec 2024",
-                    bullets: [
-                        "Built enterprise and hospitality web applications using C#, ASP.NET Core, and React.js, with a focus on the frontend experience.",
-                        "Partnered with product managers and designers to understand what users needed, then shipped dependable services and intuitive interfaces to match."
-                    ]
-                }
-            ],
-            education: [
-                {
-                    degree: "Bachelor of Science in Computer Science and Engineering",
-                    date: "2025 - Present",
-                    institute: "Northern University Bangladesh, Dhaka, Bangladesh"
-                },
-                {
-                    degree: "Diploma in Engineering (Computer Technology)",
-                    date: "2019 - 2023",
-                    institute: "Dinajpur Polytechnic Institute, Dinajpur, Bangladesh",
-                    gpa: "3.80 / 4.00"
-                }
-            ],
-            projects: [
-                {
-                    name: "Sakeena Institute Website",
-                    description:
-                        "Built a modern learning platform for Islamic psychology and online courses using Next.js, Tailwind CSS, and RTK Query. Handled course browsing, instructor profiles, and smooth enrollment flows with a clean, mobile-first design."
-                },
-                {
-                    name: "Centralized Inventory & Multi-Channel Sales System",
-                    description:
-                        "Worked on a full-stack PERN ERP to manage product lifecycles and track multi-channel sales in real time. My focus was the frontend: dashboards, data tables, and live updates that made the system easy to use for non-technical staff."
-                },
-                {
-                    name: "Retail ERP Dashboard System",
-                    description:
-                        "Contributed to a retail ERP dashboard using ASP.NET Core and PostgreSQL, building scalable APIs and the dashboard UI for sales reporting and inventory tracking."
-                }
-            ],
-            skills: [
-                {
-                    category: "Frontend Fundamentals",
-                    items: "HTML5, CSS3, JavaScript (ES6+), responsive & mobile-first design"
-                },
-                {
-                    category: "Frameworks & Libraries",
-                    items: "React.js, Next.js, TypeScript, Redux Toolkit, Context API"
-                },
-                {
-                    category: "Styling",
-                    items: "Tailwind CSS, Bootstrap, Sass, CSS Modules"
-                },
-                {
-                    category: "APIs & Data",
-                    items: "REST API integration, React Query, Axios"
-                },
-                {
-                    category: "Back-End Development",
-                    items: "Node.js, Express.js, C#, ASP.NET Core, Prisma, Entity Framework Core, RESTful APIs"
-                },
-                {
-                    category: "Database Management",
-                    items: "PostgreSQL, Microsoft SQL Server"
-                },
-                {
-                    category: "Version & Tools",
-                    items: "Git, GitHub, GitLab, Postman, VS Code, Figma (basic)"
-                }
-            ]
-        };
+        <!-- HEADER -->
+        <header>
+            <h1 class="candidate-name">Juwel Rana</h1>
+            <div class="candidate-title">Frontend Developer</div>
+            <div class="contact-line">
+                <span>Khilkhet, Dhaka, Bangladesh</span>
+                <span class="separator">|</span>
+                <span>+8801314204643</span>
+                <span class="separator">|</span>
+                <a href="mailto:developerjuwel792@gmail.com">developerjuwel792@gmail.com</a>
+            </div>
+            <div class="contact-line">
+                <span>Portfolio: <a href="https://juwel.vercel.app" target="_blank" rel="noopener">juwel.vercel.app</a></span>
+                <span class="separator">|</span>
+                <span>LinkedIn: <a href="https://linkedin.com/in/dev-juwel" target="_blank" rel="noopener">linkedin.com/in/dev-juwel</a></span>
+                <span class="separator">|</span>
+                <span>GitHub: <a href="https://github.com/devjuwel792" target="_blank" rel="noopener">github.com/devjuwel792</a></span>
+            </div>
+        </header>
 
-        const makeElement = (tag, className, text) => {
-            const el = document.createElement(tag);
-            if (className) {
-                el.className = className;
-            }
-            if (typeof text === "string") {
-                el.textContent = text;
-            }
-            return el;
-        };
+        <!-- PROFESSIONAL SUMMARY -->
+        <section>
+            <h2 class="section-header">PROFESSIONAL SUMMARY</h2>
+            <p class="summary-text">
+                Results-driven <strong>Frontend Developer</strong> with 2+ years of experience engineering responsive, performance-optimized web applications. Specialized in <strong>JavaScript (ES6+)</strong>, <strong>TypeScript</strong>, <strong>React.js</strong>, <strong>Next.js</strong>, <strong>Redux Toolkit</strong>, and <strong>Tailwind CSS</strong>, with additional full-stack expertise in <strong>Node.js</strong>, <strong>Express.js</strong>, <strong>C#</strong>, <strong>ASP.NET Core</strong>, and <strong>PostgreSQL</strong>. Proven track record of improving web app performance by 35%, integrating RESTful APIs, and translating Figma designs into pixel-perfect, accessible user interfaces.
+            </p>
+        </section>
 
-        const addDivider = (root) => {
-            root.appendChild(makeElement("div", "divider"));
-        };
+        <!-- TECHNICAL SKILLS -->
+        <section>
+            <h2 class="section-header">TECHNICAL SKILLS</h2>
+            <div class="skills-group">
+                <strong>Frontend Development:</strong> React.js, Next.js, JavaScript (ES6+), TypeScript, Redux Toolkit, React Query, Context API, HTML5, CSS3, Tailwind CSS, Bootstrap, Sass, CSS Modules, Responsive & Mobile-First Design
+            </div>
+            <div class="skills-group">
+                <strong>Backend & APIs:</strong> Node.js, Express.js, C#, ASP.NET Core, RESTful APIs, Prisma ORM, Entity Framework Core
+            </div>
+            <div class="skills-group">
+                <strong>Databases & Storage:</strong> PostgreSQL, Microsoft SQL Server, MongoDB
+            </div>
+            <div class="skills-group">
+                <strong>Tools & Methodologies:</strong> Git, GitHub, GitLab, Postman, VS Code, Figma, Vercel, Agile/Scrum Workflow
+            </div>
+        </section>
 
-        const renderHeader = (root) => {
-            const header = makeElement("header");
-            header.appendChild(makeElement("div", "name", resumeData.header.name));
-            header.appendChild(makeElement("div", "title", resumeData.header.title));
+        <!-- WORK EXPERIENCE -->
+        <section>
+            <h2 class="section-header">WORK EXPERIENCE</h2>
 
-            const contactInfo = makeElement("div", "contact-info");
-            resumeData.header.contacts.forEach((contact, index) => {
-                const wrapper = makeElement("span");
-                if (contact.href) {
-                    const link = makeElement("a", "", contact.label);
-                    link.href = contact.href;
-                    link.target = "_blank";
-                    link.rel = "noopener noreferrer";
-                    wrapper.appendChild(link);
-                } else {
-                    wrapper.textContent = contact.label;
-                }
+            <!-- Experience 1 -->
+            <article class="entry">
+                <div class="entry-header">
+                    <div>
+                        <span class="entry-title">Frontend Developer</span>
+                        <span class="separator">|</span>
+                        <span class="entry-company"><a href="https://joinventureai.com/" target="_blank" rel="noopener">Join Venture AI</a></span>
+                    </div>
+                    <span class="entry-date">Sep 2025 – Present</span>
+                </div>
+                <div class="entry-location">Dhaka, Bangladesh</div>
+                <ul class="bullet-list">
+                    <li>Architected and maintained mobile-first, responsive e-commerce and course-selling web interfaces using <strong>React.js</strong>, <strong>Next.js</strong>, <strong>TypeScript</strong>, and <strong>Tailwind CSS</strong>.</li>
+                    <li>Integrated REST APIs and collaborated closely with backend engineers to ship features on time without post-release regression bugs.</li>
+                    <li>Optimized authentication flows and dashboard loading speed by refactoring UI components and eliminating redundant re-renders.</li>
+                    <li>Translated complex Figma wireframes into pixel-perfect, accessible UI components compatible across major web browsers and mobile devices.</li>
+                </ul>
+            </article>
 
-                contactInfo.appendChild(wrapper);
+            <!-- Experience 2 -->
+            <article class="entry">
+                <div class="entry-header">
+                    <div>
+                        <span class="entry-title">Full Stack Web Developer</span>
+                        <span class="separator">|</span>
+                        <span class="entry-company"><a href="https://starsoft-bd.com/" target="_blank" rel="noopener">Starsoft Ltd</a></span>
+                    </div>
+                    <span class="entry-date">Jan 2025 – Sep 2025</span>
+                </div>
+                <div class="entry-location">Dhaka, Bangladesh</div>
+                <ul class="bullet-list">
+                    <li>Developed Point of Sale (POS) and e-commerce web applications with <strong>React.js</strong>, tailoring UX design around real-world retail workflows.</li>
+                    <li>Implemented <strong>React Query</strong> for intelligent data fetching and caching, reducing POS app response times by approximately <strong>35%</strong>.</li>
+                    <li>Engineered RESTful APIs with <strong>ASP.NET Core</strong> connected to <strong>PostgreSQL</strong> databases, unifying inventory and transaction tracking.</li>
+                    <li>Partnered with product managers and operational teams to keep real-time payment gateway and inventory modules seamlessly synchronized.</li>
+                </ul>
+            </article>
 
-                if (index < resumeData.header.contacts.length - 1) {
-                    contactInfo.appendChild(makeElement("span", "", "|"));
-                }
-            });
+            <!-- Experience 3 -->
+            <article class="entry">
+                <div class="entry-header">
+                    <div>
+                        <span class="entry-title">Full Stack Web Developer Intern</span>
+                        <span class="separator">|</span>
+                        <span class="entry-company"><a href="https://softtask.com.bd" target="_blank" rel="noopener">SoftTask</a></span>
+                    </div>
+                    <span class="entry-date">Feb 2024 – Dec 2024</span>
+                </div>
+                <div class="entry-location">Dhaka, Bangladesh</div>
+                <ul class="bullet-list">
+                    <li>Engineered scalable enterprise and hospitality web solutions using <strong>C#</strong>, <strong>ASP.NET Core</strong>, and <strong>React.js</strong>, focusing on intuitive frontend features.</li>
+                    <li>Collaborated with design and management teams to convert business rules into user-friendly interfaces and dependable API services.</li>
+                </ul>
+            </article>
+        </section>
 
-            header.appendChild(contactInfo);
-            header.appendChild(makeElement("div", "address", resumeData.header.address));
-            root.appendChild(header);
-        };
+        <!-- KEY PROJECTS -->
+        <section>
+            <h2 class="section-header">KEY PROJECTS</h2>
 
-        const renderSummary = (root) => {
-            const section = makeElement("section");
-            section.appendChild(makeElement("h2", "section-title", resumeData.sectionTitles.summary));
-            section.appendChild(makeElement("p", "", resumeData.summary));
-            root.appendChild(section);
-        };
+            <!-- Project 1 -->
+            <article class="project-item">
+                <div class="project-header">
+                    <span class="project-title">Sakeena Institute Website</span>
+                </div>
+                <div class="project-tech">Tech Stack: React, Next.js, RTK Query, Shadcn UI, Tailwind CSS, TypeScript, Vercel</div>
+                <ul class="bullet-list">
+                    <li>Developed an educational web platform for Islamic psychology courses featuring mobile-first course browsing, instructor management, and smooth enrollment flows.</li>
+                </ul>
+            </article>
 
-        const renderExperience = (root) => {
-            const section = makeElement("section");
-            section.appendChild(makeElement("h2", "section-title", resumeData.sectionTitles.experience));
+            <!-- Project 2 -->
+            <article class="project-item">
+                <div class="project-header">
+                    <span class="project-title">Centralized Inventory & Multi-Channel Sales System (PERN ERP)</span>
+                </div>
+                <div class="project-tech">Tech Stack: React.js, Next.js, Express.js, PostgreSQL, Tailwind CSS</div>
+                <ul class="bullet-list">
+                    <li>Built full-stack ERP features for product lifecycles and real-time multi-channel sales analytics, focusing on high-usability dashboards and data tables.</li>
+                </ul>
+            </article>
 
-            resumeData.experience.forEach((job) => {
-                const entry = makeElement("div", "entry");
-                const header = makeElement("div", "entry-header");
-                const titleCompany = makeElement("div", "entry-title-company-wrapper");
+            <!-- Project 3 -->
+            <article class="project-item">
+                <div class="project-header">
+                    <span class="project-title">Retail ERP Dashboard System (ERP RESOLVE)</span>
+                </div>
+                <div class="project-tech">Tech Stack: ASP.NET Core, React.js, Redux Toolkit, SQL Server</div>
+                <ul class="bullet-list">
+                    <li>Created retail ERP UI dashboard modules and backend APIs for real-time sales reporting, stock management, and operational analytics.</li>
+                </ul>
+            </article>
+        </section>
 
-                titleCompany.appendChild(makeElement("span", "entry-title", job.role));
-                const separator = makeElement("span", "", "|");
-                separator.style.color = "#666";
-                titleCompany.appendChild(separator);
-                titleCompany.appendChild(makeElement("span", "entry-company", job.company));
+        <!-- CERTIFICATIONS & TRAINING -->
+        <section>
+            <h2 class="section-header">CERTIFICATIONS & TRAINING</h2>
+            <div class="entry">
+                <div class="entry-header">
+                    <span class="entry-title">Certified ASP.NET Core Developer</span>
+                    <span class="entry-date">2023</span>
+                </div>
+                <div class="entry-location">Tachsoft Ltd</div>
+                <ul class="bullet-list">
+                    <li>Comprehensive training and certification focused on enterprise web application architecture using .NET Core & ASP.NET Core.</li>
+                </ul>
+            </div>
+        </section>
 
-                header.appendChild(titleCompany);
-                header.appendChild(makeElement("span", "entry-date", job.date));
-                entry.appendChild(header);
+        <!-- EDUCATION -->
+        <section>
+            <h2 class="section-header">EDUCATION</h2>
 
-                const bulletList = makeElement("ul");
-                job.bullets.forEach((bullet) => {
-                    bulletList.appendChild(makeElement("li", "", bullet));
-                });
-                entry.appendChild(bulletList);
+            <div class="entry">
+                <div class="entry-header">
+                    <span class="entry-title">Bachelor of Science in Computer Science and Engineering (B.Sc. in CSE)</span>
+                    <span class="entry-date">2025 – Present</span>
+                </div>
+                <div class="entry-location">Northern University Bangladesh, Dhaka, Bangladesh</div>
+            </div>
 
-                section.appendChild(entry);
-            });
+            <div class="entry">
+                <div class="entry-header">
+                    <span class="entry-title">Diploma in Engineering (Computer Technology)</span>
+                    <span class="entry-date">2019 – 2023</span>
+                </div>
+                <div class="entry-location">Dinajpur Polytechnic Institute, Dinajpur, Bangladesh (CGPA: 3.80 / 4.00)</div>
+            </div>
+        </section>
 
-            root.appendChild(section);
-        };
-
-        const renderEducation = (root) => {
-            const section = makeElement("section");
-            section.appendChild(makeElement("h2", "section-title", resumeData.sectionTitles.education));
-
-            resumeData.education.forEach((item) => {
-                const entry = makeElement("div", "entry");
-                const header = makeElement("div", "entry-header");
-                header.appendChild(makeElement("span", "entry-title", item.degree));
-                header.appendChild(makeElement("span", "entry-date", item.date));
-                entry.appendChild(header);
-
-                if (item.gpa) {
-                    const secondHeader = makeElement("div", "entry-header");
-                    secondHeader.appendChild(makeElement("div", "entry-subtitle", item.institute));
-                    const gpa = makeElement("span", "entry-date", item.gpa);
-                    gpa.style.fontWeight = "bold";
-                    secondHeader.appendChild(gpa);
-                    entry.appendChild(secondHeader);
-                } else {
-                    entry.appendChild(makeElement("div", "entry-subtitle", item.institute));
-                }
-
-                section.appendChild(entry);
-            });
-
-            root.appendChild(section);
-        };
-
-        const renderProjects = (root) => {
-            const section = makeElement("section");
-            section.appendChild(makeElement("h2", "section-title", resumeData.sectionTitles.projects));
-
-            const projectList = makeElement("ul");
-            resumeData.projects.forEach((project) => {
-                const item = makeElement("li");
-                const title = makeElement("strong", "", `${project.name}:`);
-                item.appendChild(title);
-                item.appendChild(document.createTextNode(` ${project.description}`));
-                projectList.appendChild(item);
-            });
-
-            section.appendChild(projectList);
-            root.appendChild(section);
-        };
-
-        const renderSkills = (root) => {
-            const section = makeElement("section");
-            section.appendChild(makeElement("h2", "section-title", resumeData.sectionTitles.skills));
-
-            const skillsList = makeElement("ul", "skills-list");
-            resumeData.skills.forEach((skill) => {
-                const item = makeElement("li");
-                const category = makeElement("strong", "", `${skill.category}:`);
-                item.appendChild(category);
-                item.appendChild(document.createTextNode(` ${skill.items}`));
-                skillsList.appendChild(item);
-            });
-
-            section.appendChild(skillsList);
-            root.appendChild(section);
-        };
-
-        const initResume = () => {
-            document.title = resumeData.pageTitle;
-            document.getElementById("print-btn-label").textContent = resumeData.printButtonLabel;
-
-            const root = document.getElementById("resume-root");
-            renderHeader(root);
-            addDivider(root);
-            renderSummary(root);
-            addDivider(root);
-            renderEducation(root);
-            addDivider(root);
-            renderSkills(root);
-            addDivider(root);
-            renderProjects(root);
-            addDivider(root);
-
-            renderExperience(root);
-
-        };
-
-        initResume();
-    </script>
+    </main>
 
 </body>
 

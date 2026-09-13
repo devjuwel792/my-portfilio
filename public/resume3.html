@@ -4,8 +4,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Juwel Rana - IT Support Professional Resume</title>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <title>Juwel Rana - IT Executive Resume</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <style>
         * {
@@ -171,9 +173,10 @@
         .section {
             margin-bottom: 28px;
             margin-top: 30px;
-            
+
         }
-        .section:first-child{
+
+        .section:first-child {
             margin-top: 10px;
         }
 
@@ -195,7 +198,7 @@
         .section-title i {
             color: #2c5282;
             font-size: 14px;
-            
+
         }
 
         .summary-text {
@@ -352,6 +355,7 @@
             font-size: 11px;
             color: #4a5568;
         }
+
         .edu-table th {
             text-align: left;
             font-weight: 400;
@@ -359,6 +363,7 @@
             width: 100px;
             vertical-align: top;
         }
+
         .edu-table td {
             padding: 2px 0;
             vertical-align: top;
@@ -406,6 +411,7 @@
             font-size: 11px;
             color: #4a5568;
         }
+
         .pd-table th {
             text-align: left;
             font-weight: 600;
@@ -414,6 +420,7 @@
             color: #1a365d;
             vertical-align: top;
         }
+
         .pd-table td {
             padding: 4px 0;
             vertical-align: top;
@@ -425,12 +432,14 @@
             display: flow-root;
             break-inside: avoid;
         }
+
         .ref-name {
             font-family: 'Poppins', sans-serif;
             font-weight: 700;
             font-size: 12px;
             color: #1a365d;
         }
+
         .ref-detail {
             font-size: 11px;
             color: #4a5568;
@@ -446,6 +455,7 @@
             display: flow-root;
             break-inside: avoid;
         }
+
         .signature-name {
             font-family: 'Poppins', sans-serif;
             font-weight: 700;
@@ -539,7 +549,7 @@
 
     <script>
         const resumeData = {
-            pageTitle: "Juwel Rana - IT Support Professional Resume",
+            pageTitle: "Juwel Rana - IT Executive Resume",
             printButtonLabel: "Download / Print Resume (A4)",
             sectionTitles: {
                 summary: "CAREER OBJECTIVES",
@@ -554,7 +564,7 @@
             },
             header: {
                 name: "Juwel Rana",
-                title: "IT Support Professional",
+                title: "IT Executive",
                 contacts: [
                     { icon: "fas fa-envelope", label: "developerjuwel792@gmail.com", href: "mailto:developerjuwel792@gmail.com" },
                     { icon: "fas fa-phone", label: "+8801314204643" },
@@ -768,7 +778,7 @@
                 resumeData.education.forEach((item) => {
                     const entry = makeElement("div", "edu-entry");
                     entry.appendChild(makeElement("div", "edu-degree", item.degree));
-                    
+
                     const table = makeElement("table", "edu-table");
                     item.details.forEach(detail => {
                         const row = makeElement("tr");
@@ -776,7 +786,7 @@
                         row.appendChild(makeElement("td", "", ": " + detail.value));
                         table.appendChild(row);
                     });
-                    
+
                     entry.appendChild(table);
                     eduSection.appendChild(entry);
                 });
@@ -888,7 +898,7 @@
                 decSection.appendChild(decTitle);
 
                 decSection.appendChild(makeElement("p", "summary-text", resumeData.declaration.text));
-                
+
                 const signature = makeElement("div", "signature-box");
                 const sigImg = makeElement("img", "signature-img");
                 sigImg.src = "/signature.png";
