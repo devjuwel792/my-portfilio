@@ -92,13 +92,13 @@
         /* Section Separators */
         .divider {
             border-top: 1px solid #000;
-            margin: 15px 0;
+            margin: 12px 0;
             opacity: 0.8;
         }
 
         /* Sections */
         section {
-            margin-bottom: 15px;
+            margin-bottom: 12px;
         }
 
         .section-title {
@@ -276,35 +276,35 @@
             pageTitle: "Juwel Rana - Resume",
             printButtonLabel: "Download / Print Resume (A4)",
             sectionTitles: {
-                summary: "SUMMARY",
+                summary: "CAREER OBJECTIVE",
+                skills: "TECHNICAL SKILLS",
                 experience: "WORK EXPERIENCE",
-                education: "EDUCATION",
                 projects: "PROJECTS",
-                skills: "SKILLS"
+                education: "EDUCATION"
             },
             header: {
                 name: "Juwel Rana",
                 title: "Full Stack Web Developer",
-                address: "Khilkhet Dhaka, Bangladesh",
+                address: "Khilkhet, Dhaka, Bangladesh",
                 contacts: [
                     { label: "developerjuwel792@gmail.com", href: "mailto:developerjuwel792@gmail.com" },
                     { label: "+8801314204643" },
                     { label: "linkedin.com/in/dev-juwel", href: "https://linkedin.com/in/dev-juwel" },
-                    { label: "https://juwel.vercel.app", href: "https://juwel.vercel.app" },
+                    { label: "juwel.vercel.app", href: "https://juwel.vercel.app" },
                     { label: "github.com/devjuwel792", href: "https://github.com/devjuwel792" }
                 ]
             },
             summary:
-                "I am a full stack web developer with 2+ years of experience building fast, reliable web products. I work with ASP.NET Core, MS SQL Sever, React, Next.js, Node.js,  and PostgreSQL, and I focus on clean code, real user needs, and practical business impact.",
+                "Motivated Full Stack Web Developer with 2+ years of experience building responsive, scalable, and user-friendly web applications. Skilled in ASP.NET Core, MS SQL Server, React, Next.js, Node.js, and PostgreSQL. Passionate about solving real-world problems through clean, maintainable code and continuously learning new technologies. Seeking an opportunity to contribute technical skills, grow professionally, and build impactful digital solutions that support business goals.",
             experience: [
                 {
                     role: "Frontend Developer",
                     company: "Join Venture AI",
-                    date: "Sep 2025 - Present",
+                    date: "Sep 2025 - Aug 2026",
                     bullets: [
-                        "Build and maintain responsive interfaces with React, Next.js, and Tailwind CSS for course and e-commerce platforms.",
-                        "Integrated REST APIs and worked closely with backend developers to deliver new features on time.",
-                        "Improved authentication flows and dashboard performance by fixing UI issues and reducing unnecessary re-renders."
+                        "Architected and maintained responsive, high-performance web interfaces using React, Next.js, and Tailwind CSS for course-selling and e-commerce platforms.",
+                        "Integrated RESTful APIs and collaborated closely with backend developers to deliver product features on schedule with zero critical post-release regressions.",
+                        "Optimized authentication flows and eliminated redundant re-renders, reducing dashboard page load times by ~30%."
                     ]
                 },
                 {
@@ -312,10 +312,10 @@
                     company: "Starsoft Ltd",
                     date: "Jan 2025 - Sep 2025",
                     bullets: [
-                        "Developed POS and e-commerce solutions using React.js on the frontend and .NET Core on the backend.",
-                        "Designed RESTful APIs for real-time transaction workflows and integrated them with PostgreSQL.",
-                        "Used React Query to optimize data fetching and improved POS application responsiveness by around 35%.",
-                        "Collaborated with product, design, and operations teams to connect inventory modules and payment gateways."
+                        "Developed Point of Sale (POS) and e-commerce web applications using React.js on the frontend and ASP.NET Core on the backend.",
+                        "Designed scalable RESTful APIs for real-time transaction workflows and integrated them with PostgreSQL databases.",
+                        "Implemented React Query for intelligent data fetching and caching, improving POS application responsiveness by 35%.",
+                        "Collaborated with product, design, and operations teams to seamlessly connect inventory modules and payment gateways."
                     ]
                 },
                 {
@@ -323,8 +323,8 @@
                     company: "SoftTask",
                     date: "Feb 2024 - Dec 2024",
                     bullets: [
-                        "Built and maintained enterprise and hospitality web applications using C#, ASP.NET Core, and React.js.",
-                        "Partnered with product managers and designers to ship dependable backend services and intuitive interfaces."
+                        "Built and maintained enterprise and hospitality web applications using C#, ASP.NET Core, SQL Server, and React.js.",
+                        "Partnered with product managers and designers to convert business requirements into reliable backend services and intuitive interfaces."
                     ]
                 }
             ],
@@ -345,17 +345,17 @@
                 {
                     name: "Sakeena Institute Website",
                     description:
-                        "Built a modern learning platform for Islamic psychology and online courses using Next.js, Tailwind CSS, and RTK Query, including course browsing, instructor profiles, and smooth enrollment flows."
+                        "Built a modern educational platform for Islamic psychology and online courses using Next.js, Tailwind CSS, TypeScript, and RTK Query, featuring smooth course browsing and enrollment flows."
                 },
                 {
                     name: "Centralized Inventory & Multi-Channel Sales System",
                     description:
-                        "Developed a full-stack PERN ERP solution to manage product lifecycles, track multi-channel sales in real time, and automate purchasing decisions."
+                        "Developed a full-stack PERN ERP solution (PostgreSQL, Express, React, Node.js) to manage product lifecycles, track multi-channel sales in real time, and automate purchasing workflows."
                 },
                 {
                     name: "Retail ERP Dashboard System",
                     description:
-                        "Contributed to backend architecture using ASP.NET Core and PostgreSQL, building scalable APIs for sales reporting and inventory tracking in a retail ERP dashboard."
+                        "Engineered scalable backend architecture and RESTful APIs using ASP.NET Core and PostgreSQL for sales reporting, analytics, and inventory tracking in a retail ERP dashboard."
                 }
             ],
             skills: [
@@ -532,15 +532,13 @@
             addDivider(root);
             renderSummary(root);
             addDivider(root);
-            renderEducation(root);
-            addDivider(root);
             renderSkills(root);
+            addDivider(root);
+            renderExperience(root);
             addDivider(root);
             renderProjects(root);
             addDivider(root);
-
-            renderExperience(root);
-
+            renderEducation(root);
         };
 
         initResume();

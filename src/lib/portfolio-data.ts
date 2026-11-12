@@ -19,7 +19,7 @@ export const DATA = {
         {
           POSITION: "Frontend Developer",
           LOCATION: "Dhaka, Bangladesh",
-          DURATION: "Sep 2025 – Present",
+          DURATION: "Sep 2025 – Aug 2026",
           DESCRIPTION: [
             "Built responsive, user-friendly interfaces using modern UI practices",
             "Developed and maintained frontend for course selling and e-commerce websites",
