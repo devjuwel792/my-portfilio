@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Juwel Rana - Resume</title>
+    <style>
+        /* CSS Reset and Base Styles */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif;
+            background-color: #e5e7eb;
+            color: #111;
+            line-height: 1.35;
+            -webkit-font-smoothing: antialiased;
+            padding: 20px;
+        }
+
+        /* Container for print alignment */
+        .page-container {
+            width: 210mm;
+            min-height: 297mm;
+            max-width: 210mm;
+            margin: 0 auto;
+            background-color: #fff;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+            box-sizing: border-box;
+        }
+
+        /* The actual resume content area */
+        .resume {
+            padding: 0.35in 0.45in;
+        }
+
+        /* Header Styles */
+        header {
+            text-align: center;
+            margin-bottom: 2px;
+            margin-top: 0;
+        }
+
+        .name {
+            font-size: 26px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1.2px;
+            margin-bottom: 3px;
+            color: #111;
+            line-height: 1.1;
+        }
+
+        .title {
+            font-size: 13px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.8px;
+            margin-bottom: 6px;
+            color: #374151;
+        }
+
+        .contact-info {
+            font-size: 10.5px;
+            color: #444;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 5px;
+            margin-bottom: 3px;
+        }
+
+        .contact-info a {
+            color: #0066cc;
+            text-decoration: none;
+        }
+
+        .contact-info a:hover {
+            text-decoration: underline;
+        }
+
+        .address {
+            font-size: 10.5px;
+            color: #555;
+            text-align: center;
+            margin-bottom: 4px;
+        }
+
+        /* Section Separators */
+        .divider {
+            border-top: 1px solid #222;
+            margin: 8px 0;
+            opacity: 0.75;
+        }
+
+        /* Sections */
+        section {
+            margin-bottom: 8px;
+        }
+
+        .section-title {
+            font-size: 12.5px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.6px;
+            margin-bottom: 5px;
+            color: #111;
+        }
+
+        /* Paragraphs */
+        p {
+            font-size: 11px;
+            text-align: justify;
+            margin-bottom: 4px;
+            line-height: 1.38;
+        }
+
+        /* Lists */
+        ul {
+            padding-left: 20px;
+            margin-bottom: 4px;
+        }
+
+        li {
+            font-size: 11px;
+            margin-bottom: 3px;
+            line-height: 1.36;
+        }
+
+        /* Technical Skills specifically */
+        .skills-list {
+            list-style-type: disc;
+        }
+
+        .skills-list strong {
+            font-weight: 600;
+            color: #222;
+        }
+
+        /* Experience and Education entries */
+        .entry {
+            margin-bottom: 7px;
+        }
+
+        .entry:last-child {
+            margin-bottom: 0;
+        }
+
+        .entry-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            margin-bottom: 3px;
+        }
+
+        .entry-title {
+            font-weight: 700;
+            font-size: 11.5px;
+            color: #111;
+        }
+
+        .entry-company {
+            font-weight: 600;
+            font-size: 11.5px;
+            color: #222;
+        }
+
+        .entry-title-company-wrapper {
+            display: flex;
+            gap: 6px;
+            align-items: baseline;
+        }
+
+        .entry-date {
+            font-size: 10.5px;
+            font-weight: 600;
+            color: #444;
+            white-space: nowrap;
+        }
+
+        .entry-subtitle {
+            font-size: 10.5px;
+            font-style: italic;
+            color: #555;
+            margin-bottom: 2px;
+        }
+
+        /* Download Button Styles */
+        .actions-toolbar {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .btn-download {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 10px 20px;
+            background-color: #0f172a;
+            color: white;
+            font-size: 14px;
+            font-weight: 600;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            transition: background-color 0.2s ease, transform 0.1s ease;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        .btn-download:hover {
+            background-color: #1e293b;
+        }
+
+        .btn-download:active {
+            transform: scale(0.98);
+        }
+
+        .btn-download svg {
+            width: 18px;
+            height: 18px;
+            fill: currentColor;
+        }
+
+        /* Print settings */
+        @media print {
+            body {
+                background-color: white;
+                padding: 0;
+            }
+
+            .page-container {
+                box-shadow: none;
+                width: 100%;
+                max-width: 100%;
+                min-height: auto;
+                margin: 0;
+            }
+
+            .actions-toolbar {
+                display: none;
+            }
+
+            @page {
+                size: A4 portrait;
+                margin: 0.3in 0.45in;
+            }
+
+            .resume {
+                padding: 0 !important;
+            }
+
+            section,
+            .entry,
+            header {
+                break-inside: avoid;
+                page-break-inside: avoid;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Non-print toolbar -->
+    <div class="actions-toolbar">
+        <button class="btn-download" id="print-btn" onclick="window.print()">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                <path d="M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z" />
+            </svg>
+            <span id="print-btn-label"></span>
+        </button>
+    </div>
+
+    <!-- Resume Start -->
+    <div class="page-container">
+        <div class="resume" id="resume-root">
+        </div>
+    </div>
+
+    <script>
+        const resumeData = {
+            pageTitle: "Juwel Rana - Resume",
+            printButtonLabel: "Download / Print Resume (A4)",
+            sectionTitles: {
+                summary: "SUMMARY",
+                skills: "TECHNICAL SKILLS",
+                experience: "WORK EXPERIENCE",
+                projects: "KEY PROJECTS",
+                education: "EDUCATION"
+            },
+            header: {
+                name: "Juwel Rana",
+                title: "Full Stack Web Developer & AI Agent Developer",
+                address: "Khilkhet, Dhaka, Bangladesh",
+                contacts: [
+                    { label: "developerjuwel792@gmail.com", href: "mailto:developerjuwel792@gmail.com" },
+                    { label: "+8801314204643", href: "tel:+8801314204643" },
+                    { label: "linkedin.com/in/dev-juwel", href: "https://linkedin.com/in/dev-juwel" },
+                    { label: "juwel.vercel.app", href: "https://juwel.vercel.app" },
+                    { label: "github.com/devjuwel792", href: "https://github.com/devjuwel792" }
+                ]
+            },
+            summary:
+                "Full Stack Web Developer with 2+ years of experience building scalable, high-performance web applications and intelligent AI solutions. Proficient in React, Next.js, TypeScript, Node.js, and ASP.NET Core, with specialized expertise in developing autonomous AI Agents using LangChain, LLM APIs, and RAG architectures. Focused on clean code, robust system design, and practical business impact.",
+            skills: [
+                {
+                    category: "AI & Autonomous Agents",
+                    items: "Autonomous AI Agents, Agentic Workflows, LangChain, LlamaIndex, CrewAI, OpenAI / Gemini / Claude API, Function Calling & Tool Use, RAG (Retrieval-Augmented Generation), Prompt Engineering"
+                },
+                {
+                    category: "Front-End Development",
+                    items: "JavaScript (ES6+), TypeScript, React.js, Next.js, Tailwind CSS, Bootstrap, Sass, Redux Toolkit, Context API, HTML5/CSS3"
+                },
+                {
+                    category: "Back-End Development",
+                    items: "Node.js, Express.js, C#, ASP.NET Core, Prisma, Entity Framework Core, RESTful APIs, JWT Auth"
+                },
+                {
+                    category: "Databases & Tools",
+                    items: "PostgreSQL, Microsoft SQL Server, MongoDB, Git, GitHub, Docker, Postman, VS Code"
+                }
+            ],
+            experience: [
+                {
+                    role: "Frontend Developer",
+                    company: "Join Venture AI",
+                    date: "Sep 2025 – Aug 2026",
+                    bullets: [
+                        "Architected and maintained responsive, high-performance web interfaces with React, Next.js, and Tailwind CSS for course and e-commerce platforms.",
+                        "Integrated RESTful APIs and collaborated closely with backend engineers to ship features on schedule with zero critical post-release defects.",
+                        "Integrated AI Agent workflows and LLM-assisted functionalities to enhance user engagement and automate dynamic platform processes.",
+                        "Optimized authentication flows and state management, resolving UI bottlenecks and improving overall platform responsiveness by 35%."
+                    ]
+                }
+            ],
+            projects: [
+                {
+                    name: "Autonomous AI Agent Workflow Platform",
+                    description:
+                        "Engineered autonomous multi-agent task pipelines using LangChain, CrewAI, and OpenAI APIs with custom tool calling, RAG knowledge retrieval, and automated multi-step execution."
+                },
+                {
+                    name: "Sakeena Institute E-Learning Platform",
+                    description:
+                        "Built a modern educational platform using Next.js, Tailwind CSS, and RTK Query with course browsing, instructor management, and smooth enrollment flows."
+                },
+                {
+                    name: "Retail ERP & Centralized Inventory System",
+                    description:
+                        "Developed full-stack business management software with ASP.NET Core and PostgreSQL for real-time sales reporting, stock reconciliation, and transaction workflows."
+                }
+            ],
+            education: [
+                {
+                    degree: "Bachelor of Science in Computer Science and Engineering",
+                    date: "2025 – Present",
+                    institute: "Northern University Bangladesh, Dhaka, Bangladesh"
+                },
+                {
+                    degree: "Diploma in Engineering (Computer Technology)",
+                    date: "2019 – 2023",
+                    institute: "Dinajpur Polytechnic Institute, Dinajpur, Bangladesh",
+                    gpa: "CGPA: 3.80 / 4.00"
+                }
+            ]
+        };
+
+        const makeElement = (tag, className, text) => {
+            const el = document.createElement(tag);
+            if (className) {
+                el.className = className;
+            }
+            if (typeof text === "string") {
+                el.textContent = text;
+            }
+            return el;
+        };
+
+        const addDivider = (root) => {
+            root.appendChild(makeElement("div", "divider"));
+        };
+
+        const renderHeader = (root) => {
+            const header = makeElement("header");
+            header.appendChild(makeElement("div", "name", resumeData.header.name));
+            header.appendChild(makeElement("div", "title", resumeData.header.title));
+
+            const contactInfo = makeElement("div", "contact-info");
+            resumeData.header.contacts.forEach((contact, index) => {
+                const wrapper = makeElement("span");
+                if (contact.href) {
+                    const link = makeElement("a", "", contact.label);
+                    link.href = contact.href;
+                    link.target = "_blank";
+                    link.rel = "noopener noreferrer";
+                    wrapper.appendChild(link);
+                } else {
+                    wrapper.textContent = contact.label;
+                }
+
+                contactInfo.appendChild(wrapper);
+
+                if (index < resumeData.header.contacts.length - 1) {
+                    contactInfo.appendChild(makeElement("span", "", "|"));
+                }
+            });
+
+            header.appendChild(contactInfo);
+            header.appendChild(makeElement("div", "address", resumeData.header.address));
+            root.appendChild(header);
+        };
+
+        const renderSummary = (root) => {
+            const section = makeElement("section");
+            section.appendChild(makeElement("h2", "section-title", resumeData.sectionTitles.summary));
+            section.appendChild(makeElement("p", "", resumeData.summary));
+            root.appendChild(section);
+        };
+
+        const renderSkills = (root) => {
+            const section = makeElement("section");
+            section.appendChild(makeElement("h2", "section-title", resumeData.sectionTitles.skills));
+
+            const skillsList = makeElement("ul", "skills-list");
+            resumeData.skills.forEach((skill) => {
+                const item = makeElement("li");
+                const category = makeElement("strong", "", `${skill.category}:`);
+                item.appendChild(category);
+                item.appendChild(document.createTextNode(` ${skill.items}`));
+                skillsList.appendChild(item);
+            });
+
+            section.appendChild(skillsList);
+            root.appendChild(section);
+        };
+
+        const renderExperience = (root) => {
+            const section = makeElement("section");
+            section.appendChild(makeElement("h2", "section-title", resumeData.sectionTitles.experience));
+
+            resumeData.experience.forEach((job) => {
+                const entry = makeElement("div", "entry");
+                const header = makeElement("div", "entry-header");
+                const titleCompany = makeElement("div", "entry-title-company-wrapper");
+
+                titleCompany.appendChild(makeElement("span", "entry-title", job.role));
+                const separator = makeElement("span", "", "|");
+                separator.style.color = "#666";
+                titleCompany.appendChild(separator);
+                titleCompany.appendChild(makeElement("span", "entry-company", job.company));
+
+                header.appendChild(titleCompany);
+                header.appendChild(makeElement("span", "entry-date", job.date));
+                entry.appendChild(header);
+
+                const bulletList = makeElement("ul");
+                job.bullets.forEach((bullet) => {
+                    bulletList.appendChild(makeElement("li", "", bullet));
+                });
+                entry.appendChild(bulletList);
+
+                section.appendChild(entry);
+            });
+
+            root.appendChild(section);
+        };
+
+        const renderProjects = (root) => {
+            const section = makeElement("section");
+            section.appendChild(makeElement("h2", "section-title", resumeData.sectionTitles.projects));
+
+            const projectList = makeElement("ul");
+            resumeData.projects.forEach((project) => {
+                const item = makeElement("li");
+                const title = makeElement("strong", "", `${project.name}:`);
+                item.appendChild(title);
+                item.appendChild(document.createTextNode(` ${project.description}`));
+                projectList.appendChild(item);
+            });
+
+            section.appendChild(projectList);
+            root.appendChild(section);
+        };
+
+        const renderEducation = (root) => {
+            const section = makeElement("section");
+            section.appendChild(makeElement("h2", "section-title", resumeData.sectionTitles.education));
+
+            resumeData.education.forEach((item) => {
+                const entry = makeElement("div", "entry");
+                const header = makeElement("div", "entry-header");
+                header.appendChild(makeElement("span", "entry-title", item.degree));
+                header.appendChild(makeElement("span", "entry-date", item.date));
+                entry.appendChild(header);
+
+                if (item.gpa) {
+                    const secondHeader = makeElement("div", "entry-header");
+                    secondHeader.appendChild(makeElement("div", "entry-subtitle", item.institute));
+                    const gpa = makeElement("span", "entry-date", item.gpa);
+                    gpa.style.fontWeight = "bold";
+                    secondHeader.appendChild(gpa);
+                    entry.appendChild(secondHeader);
+                } else {
+                    entry.appendChild(makeElement("div", "entry-subtitle", item.institute));
+                }
+
+                section.appendChild(entry);
+            });
+
+            root.appendChild(section);
+        };
+
+        const initResume = () => {
+            document.title = resumeData.pageTitle;
+            document.getElementById("print-btn-label").textContent = resumeData.printButtonLabel;
+
+            const root = document.getElementById("resume-root");
+            renderHeader(root);
+            addDivider(root);
+            renderSummary(root);
+            addDivider(root);
+            renderSkills(root);
+            addDivider(root);
+            renderExperience(root);
+            addDivider(root);
+            renderProjects(root);
+            addDivider(root);
+            renderEducation(root);
+        };
+
+        initResume();
+    </script>
+
+</body>
+
+</html>

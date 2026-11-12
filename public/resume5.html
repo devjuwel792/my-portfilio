@@ -1,0 +1,722 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Juwel Rana - IT Operator / IT Support Specialist Resume</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #e8ecf1;
+            color: #2d3748;
+            line-height: 1.45;
+            -webkit-font-smoothing: antialiased;
+            padding: 100px;
+        }
+
+        /* Actions Toolbar */
+        .actions-toolbar {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .btn-download {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 10px 22px;
+            background: linear-gradient(135deg, #1a365d 0%, #2c5282 100%);
+            color: white;
+            font-size: 13.5px;
+            font-weight: 500;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            box-shadow: 0 4px 12px rgba(26, 54, 93, 0.3);
+        }
+
+        .btn-download:hover {
+            transform: translateY(-1px);
+            box-shadow: 0 6px 16px rgba(26, 54, 93, 0.4);
+        }
+
+        .btn-download:active {
+            transform: scale(0.98);
+        }
+
+        .btn-download i {
+            font-size: 14px;
+        }
+
+        /* 1-Page A4 Container */
+        .page-container {
+            width: 210mm;
+            height: 297mm;
+            max-height: 297mm;
+            margin: 0 auto;
+            padding: 30px;
+            background-color: #fff;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.12);
+            display: flex;
+            position: relative;
+            overflow: hidden;
+            box-sizing: border-box;
+        }
+
+        /* Left Sidebar */
+        .sidebar {
+            width: 250px;
+            min-width: 250px;
+            background: linear-gradient(180deg, #1a365d 0%, #234574 60%, #2c5282 100%);
+            color: #fff;
+            padding: 24px 18px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            box-sizing: border-box;
+        }
+
+        .profile-section {
+            text-align: center;
+            margin-bottom: 14px;
+            padding-bottom: 12px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        .profile-photo {
+            width: 86px;
+            height: 86px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 3.5px solid rgba(255, 255, 255, 0.3);
+            margin-bottom: 8px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+        }
+
+        .profile-name {
+            font-family: 'Poppins', sans-serif;
+            font-size: 17.5px;
+            font-weight: 700;
+            letter-spacing: 0.4px;
+            margin-bottom: 2px;
+            line-height: 1.2;
+        }
+
+        .profile-title {
+            font-size: 9.5px;
+            font-weight: 600;
+            color: #bee3f8;
+            letter-spacing: 0.6px;
+            text-transform: uppercase;
+            line-height: 1.35;
+        }
+
+        .sidebar-section {
+            margin-bottom: 14px;
+        }
+
+        .sidebar-section:last-child {
+            margin-bottom: 0;
+        }
+
+        .sidebar-title {
+            font-family: 'Poppins', sans-serif;
+            font-size: 9.5px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1.2px;
+            color: #bee3f8;
+            margin-bottom: 8px;
+            padding-bottom: 4px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.18);
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            margin-bottom: 6px;
+            font-size: 9.5px;
+            color: #e2e8f0;
+            line-height: 1.3;
+        }
+
+        .contact-item i {
+            width: 14px;
+            text-align: center;
+            color: #90cdf4;
+            flex-shrink: 0;
+            font-size: 10px;
+        }
+
+        .contact-item a {
+            color: #e2e8f0;
+            text-decoration: none;
+            transition: color 0.2s;
+            word-break: break-all;
+        }
+
+        .contact-item a:hover {
+            color: #fff;
+        }
+
+        .skill-category {
+            margin-bottom: 8px;
+        }
+
+        .skill-category:last-child {
+            margin-bottom: 0;
+        }
+
+        .skill-category-title {
+            font-size: 9.5px;
+            font-weight: 600;
+            color: #fff;
+            margin-bottom: 2px;
+        }
+
+        .skill-items {
+            font-size: 8.8px;
+            color: #cbd5e0;
+            line-height: 1.45;
+            white-space: pre-line;
+        }
+
+        .language-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 5px;
+            font-size: 9.5px;
+        }
+
+        .language-item:last-child {
+            margin-bottom: 0;
+        }
+
+        .language-name {
+            font-weight: 500;
+            color: #fff;
+        }
+
+        .language-level {
+            font-size: 8.8px;
+            color: #bee3f8;
+            background: rgba(255, 255, 255, 0.12);
+            padding: 1.5px 7px;
+            border-radius: 8px;
+        }
+
+        /* Main Content */
+        .main-content {
+            flex: 1;
+            padding: 22px 24px 20px 22px;
+            box-sizing: border-box;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            height: 100%;
+        }
+
+        .section {
+            margin-bottom: 11px;
+        }
+
+        .section:last-child {
+            margin-bottom: 0;
+        }
+
+        .section-title {
+            font-family: 'Poppins', sans-serif;
+            font-size: 11px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.8px;
+            color: #1a365d;
+            margin-bottom: 6px;
+            padding-bottom: 4px;
+            border-bottom: 1.5px solid #e2e8f0;
+            display: flex;
+            align-items: center;
+            gap: 7px;
+        }
+
+        .section-title i {
+            color: #2c5282;
+            font-size: 11.5px;
+        }
+
+        .summary-text {
+            font-size: 10px;
+            color: #4a5568;
+            text-align: justify;
+            line-height: 1.5;
+        }
+
+        /* Core Competencies */
+        .competencies-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 4px 6px;
+        }
+
+        .competency-tag {
+            background-color: #ebf8ff;
+            color: #2b6cb0;
+            border: 1px solid #bee3f8;
+            padding: 2.5px 7px;
+            border-radius: 3px;
+            font-size: 9px;
+            font-weight: 500;
+            line-height: 1.25;
+        }
+
+        /* Education */
+        .edu-entry {
+            margin-bottom: 8px;
+            padding-left: 11px;
+            border-left: 2px solid #2b6cb0;
+            position: relative;
+        }
+
+        .edu-entry:last-child {
+            margin-bottom: 0;
+        }
+
+        .edu-entry::before {
+            content: "";
+            position: absolute;
+            left: -5px;
+            top: 3px;
+            width: 8px;
+            height: 8px;
+            background: #2c5282;
+            border-radius: 50%;
+        }
+
+        .edu-degree {
+            font-family: 'Poppins', sans-serif;
+            font-weight: 600;
+            font-size: 10.5px;
+            color: #1a365d;
+            margin-bottom: 2px;
+            line-height: 1.3;
+        }
+
+        .edu-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 9.8px;
+            color: #4a5568;
+        }
+
+        .edu-table th {
+            text-align: left;
+            font-weight: 600;
+            padding: 1.5px 0;
+            width: 100px;
+            color: #2c5282;
+            vertical-align: top;
+        }
+
+        .edu-table td {
+            padding: 1.5px 0;
+            vertical-align: top;
+        }
+
+        /* Personal Details (List Table) */
+        .pd-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 9.8px;
+            color: #4a5568;
+        }
+
+        .pd-table th {
+            text-align: left;
+            font-weight: 600;
+            padding: 2.2px 0;
+            width: 140px;
+            color: #2c5282;
+            vertical-align: top;
+        }
+
+        .pd-table td {
+            padding: 2.2px 0;
+            vertical-align: top;
+        }
+
+        /* References */
+        .ref-entry {
+            margin-bottom: 4px;
+        }
+
+        .ref-name {
+            font-family: 'Poppins', sans-serif;
+            font-weight: 600;
+            font-size: 10.5px;
+            color: #1a365d;
+            margin-bottom: 2px;
+        }
+
+        .ref-detail {
+            font-size: 9.4px;
+            color: #4a5568;
+            line-height: 1.45;
+        }
+
+        /* Declaration */
+        .declaration-text {
+            font-size: 9.4px;
+            color: #4a5568;
+            text-align: justify;
+            line-height: 1.45;
+        }
+
+        .signature-box {
+            margin-top: 6px;
+            text-align: right;
+        }
+
+        .signature-img {
+            display: block;
+            max-width: 95px;
+            height: auto;
+            margin-left: auto;
+            margin-bottom: 2px;
+        }
+
+        .signature-name {
+            font-family: 'Poppins', sans-serif;
+            font-weight: 600;
+            font-size: 10.5px;
+            color: #1a365d;
+        }
+
+        /* Print Styles */
+        @media print {
+            body {
+                background-color: white;
+                padding: 0;
+                margin: 0;
+            }
+
+            .actions-toolbar {
+                display: none;
+            }
+
+            @page {
+                size: A4 portrait;
+                margin: 0;
+            }
+
+            .page-container {
+                box-shadow: none;
+                width: 210mm;
+                height: 297mm;
+                max-height: 297mm;
+                margin: 0;
+                overflow: hidden;
+                page-break-after: avoid;
+                page-break-inside: avoid;
+            }
+
+            .sidebar {
+                height: 297mm;
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .page-container {
+                display: block;
+                width: 100%;
+                height: auto;
+                max-height: none;
+            }
+
+            .sidebar {
+                width: 100%;
+                min-width: 100%;
+                padding: 24px 20px;
+            }
+
+            .main-content {
+                padding: 24px 20px;
+            }
+
+            .bottom-row {
+                grid-template-columns: 1fr;
+                row-gap: 12px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="actions-toolbar">
+        <button class="btn-download" id="print-btn" onclick="window.print()">
+            <i class="fas fa-download"></i>
+            <span>Download / Print Resume (1 Page A4)</span>
+        </button>
+    </div>
+
+    <div class="page-container bg-blackpp">
+        <!-- Left Sidebar -->
+        <aside class="sidebar">
+            <div>
+                <!-- Profile Section -->
+                <div class="profile-section">
+                    <img class="profile-photo" src="/juwel.jpeg" alt="Juwel Rana">
+                    <div class="profile-name">Juwel Rana</div>
+                    <div class="profile-title">IT Operator / IT Support Specialist</div>
+                </div>
+
+                <!-- Contact Section -->
+                <div class="sidebar-section">
+                    <div class="sidebar-title">CONTACT</div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <a href="mailto:developerjuwel792@gmail.com" target="_blank"
+                            rel="noopener noreferrer">developerjuwel792@gmail.com</a>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <span>+8801314204643</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fab fa-linkedin"></i>
+                        <a href="https://linkedin.com/in/dev-juwel" target="_blank"
+                            rel="noopener noreferrer">linkedin.com/in/dev-juwel</a>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>Khilkhet, Dhaka, Bangladesh</span>
+                    </div>
+                </div>
+
+                <!-- Core IT & Technical Skills -->
+                <div class="sidebar-section">
+                    <div class="sidebar-title">CORE IT & TECHNICAL SKILLS</div>
+                    <div class="skill-category">
+                        <div class="skill-category-title">Hardware & Peripherals</div>
+                        <div class="skill-items">• Computer Assembly & Setup
+                            • Hardware Troubleshooting & Repair
+                            • Printer, Scanner & Barcode Setup
+                            • Preventive Hardware Maintenance</div>
+                    </div>
+                    <div class="skill-category">
+                        <div class="skill-category-title">Operating Systems & Software</div>
+                        <div class="skill-items">• Windows 10/11 & Server Basics
+                            • Linux (Ubuntu/Debian) CLI Basics
+                            • OS Installation, Patching & Drivers
+                            • Antivirus & Endpoint Security</div>
+                    </div>
+                    <div class="skill-category">
+                        <div class="skill-category-title">Office, Data & Operations</div>
+                        <div class="skill-items">• Advanced MS Excel & Word
+                            • ERP Software Operations & Entry
+                            • Data Backup & Disaster Recovery
+                            • Fast Typing & Record Reconciliation</div>
+                    </div>
+                    <div class="skill-category">
+                        <div class="skill-category-title">Networking & Remote Support</div>
+                        <div class="skill-items">• LAN/Wi-Fi Setup & IP Config
+                            • Router, Switch & Cable Crimping
+                            • Remote Support (AnyDesk/TeamViewer)</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Languages Section -->
+            <div class="sidebar-section">
+                <div class="sidebar-title">LANGUAGES</div>
+                <div class="language-item">
+                    <span class="language-name">Bangla</span>
+                    <span class="language-level">Native</span>
+                </div>
+                <div class="language-item">
+                    <span class="language-name">English</span>
+                    <span class="language-level">Good</span>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Content (Right Column) -->
+        <main class="main-content">
+            <!-- Career Objectives -->
+            <div class="section">
+                <div class="section-title">
+                    <i class="fas fa-bullseye"></i> CAREER OBJECTIVES
+                </div>
+                <p class="summary-text">
+                    Proactive and detail-oriented IT Operator / IT Support Specialist with an academic background in
+                    Computer Technology and hands-on expertise in computer hardware, operating systems deployment,
+                    network troubleshooting, and data management. Adept at configuring workstations, servicing
+                    peripheral devices (printers, scanners, barcode readers), executing regular data backups, and
+                    operating ERP and office software. Seeking to leverage my technical diagnostic skills, operational
+                    discipline, and prompt troubleshooting capabilities to ensure high system uptime, secure data flow,
+                    and optimal IT operations.
+                </p>
+            </div>
+
+            <!-- Core Competencies -->
+            <div class="section">
+                <div class="section-title">
+                    <i class="fas fa-star"></i> CORE COMPETENCIES
+                </div>
+                <div class="competencies-container">
+                    <span class="competency-tag">PC Assembly & Hardware Diagnostics</span>
+                    <span class="competency-tag">Windows & Linux OS Deployment</span>
+                    <span class="competency-tag">Network (LAN/Wi-Fi) Setup & IP Config</span>
+                    <span class="competency-tag">Printers, Scanners & Peripherals</span>
+                    <span class="competency-tag">MS Excel & Data Reporting</span>
+                    <span class="competency-tag">ERP Software & Database Operations</span>
+                    <span class="competency-tag">Routine Data Backup & Recovery</span>
+                    <span class="competency-tag">IT Helpdesk & Remote Assistance</span>
+                    <span class="competency-tag">System Security & Antivirus Updates</span>
+                    <span class="competency-tag">IT Asset Inventory Management</span>
+                    <span class="competency-tag">Preventive Maintenance & SOPs</span>
+                    <span class="competency-tag">Fast & Accurate Data Entry</span>
+                </div>
+            </div>
+
+            <!-- Education -->
+            <div class="section">
+                <div class="section-title">
+                    <i class="fas fa-graduation-cap"></i> EDUCATION
+                </div>
+                <div class="edu-entry">
+                    <div class="edu-degree">Diploma in Engineering (Computer Technology)</div>
+                    <table class="edu-table">
+                        <tr>
+                            <th>Institute</th>
+                            <td>: Dinajpur Polytechnic Institute</td>
+                            <th>Passing Year</th>
+                            <td>: 2023</td>
+                        </tr>
+                        <tr>
+                            <th>Department</th>
+                            <td>: Computer Technology</td>
+                            <th>Result</th>
+                            <td>: CGPA - 3.80 out of 4.00</td>
+                        </tr>
+                    </table>
+                </div>
+                <div class="edu-entry">
+                    <div class="edu-degree">Secondary School Certificate (SSC)</div>
+                    <table class="edu-table">
+                        <tr>
+                            <th>Institute</th>
+                            <td>: Cheradangi High School</td>
+                            <th>Board / Group</th>
+                            <td>: Dinajpur Board (Science)</td>
+                        </tr>
+                        <tr>
+                            <th>Passing Year</th>
+                            <td>: 2019</td>
+                            <th>Result</th>
+                            <td>: GPA - 4.44 out of 5.00</td>
+                        </tr>
+                    </table>
+                </div>
+            </div>
+
+            <!-- Personal Details -->
+            <div class="section">
+                <div class="section-title">
+                    <i class="fas fa-address-card"></i> PERSONAL DETAILS
+                </div>
+                <table class="pd-table">
+                    <tr>
+                        <th>Date of birth</th>
+                        <td>: 16 March, 1997</td>
+                    </tr>
+                    <tr>
+                        <th>Father's name</th>
+                        <td>: Md. Amzad Ali</td>
+                    </tr>
+                    <tr>
+                        <th>Mother's name</th>
+                        <td>: Arzuman Ara</td>
+                    </tr>
+                    <tr>
+                        <th>Permanent address</th>
+                        <td>: Vill: Nahitoir Panuapara, P.O: Cheradangi, Sadar Dinajpur</td>
+                    </tr>
+                    <tr>
+                        <th>Marital status</th>
+                        <td>: Single</td>
+                    </tr>
+                    <tr>
+                        <th>Nationality</th>
+                        <td>: Bangladeshi</td>
+                    </tr>
+                    <tr>
+                        <th>Religion</th>
+                        <td>: Islam</td>
+                    </tr>
+                    <tr>
+                        <th>Height</th>
+                        <td>: 5.6"</td>
+                    </tr>
+                    <tr>
+                        <th>Blood Group</th>
+                        <td>: B+</td>
+                    </tr>
+                    <tr>
+                        <th>Sex</th>
+                        <td>: Male</td>
+                    </tr>
+                </table>
+            </div>
+
+            <!-- References -->
+            <div class="section">
+                <div class="section-title">
+                    <i class="fas fa-users"></i> REFERENCES
+                </div>
+                <div class="ref-entry">
+                    <div class="ref-name">Engr. Robiul Aoual</div>
+                    <div class="ref-detail">Instructor</div>
+                    <div class="ref-detail">CSE Department</div>
+                    <div class="ref-detail">Dinajpur Polytechnic Institute</div>
+                    <div class="ref-detail">Cell # 01842116465</div>
+                </div>
+            </div>
+
+            <!-- Declaration -->
+            <div class="section" style="margin-bottom: 0;">
+                <div class="section-title">
+                    <i class="fas fa-signature"></i> DECLARATION
+                </div>
+                <p class="declaration-text">
+                    I hereby declare to the best of my knowledge and belief that this resume correctly describes my
+                    qualifications, experience, and character. I realize that any willful misstatement described herein
+                    may result in my disqualification or dismissal, if engaged.
+                </p>
+                <div class="signature-box">
+                    <img class="signature-img" src="/signature.png" alt="Signature">
+                    <div class="signature-name">Juwel Rana</div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+</body>
+
+</html>
